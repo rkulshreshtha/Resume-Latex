@@ -1,0 +1,62 @@
+{
+  "name": "Rajat Kulshreshtha",
+  "origin": "Bengaluru, India",
+  "target_roles": ["Engineering Manager", "Senior Engineering Manager"],
+  "source_resume": "/Users/gurudev122/Desktop/Resume/LaTex/rkulshreshtha_resume_EM_2page.tex",
+  "summary": "11+ years at PayPal (4+ years managing 10+ engineers, leading 30+ across product). Strong in fintech/payments, high-scale Java/Spring Boot microservices, APIs, GraphQL, Kafka, observability (Datadog/Splunk), legacy modernisation, security, cross-geo delivery, and AI-assisted/agentic engineering.",
+  "scoring_buckets": [
+    {
+      "name": "Leadership & Delivery",
+      "weight": 25,
+      "keywords": [
+        "engineering manager", "people management", "coaching", "mentoring", "hiring",
+        "performance management", "cross-functional", "cross-geo", "distributed team",
+        "roadmap", "roadmapping", "okr", "okrs", "stakeholder", "agile", "scrum",
+        "delivery", "career growth", "1:1", "one-on-one", "autonomous", "empathy",
+        "technical leadership", "product partnership", "engineering excellence"
+      ]
+    },
+    {
+      "name": "Domain (Fintech / Consumer / Platform)",
+      "weight": 25,
+      "keywords": [
+        "fintech", "payments", "payment", "banking", "bank", "merchant", "checkout",
+        "ledger", "transaction", "transactions", "rewards", "credit", "cashback",
+        "fraud", "anti-spam", "trust", "safety", "risk", "compliance", "audit",
+        "regulatory", "financial", "identity", "consumer", "marketplace", "wallet",
+        "billing", "payout", "settlement", "ecommerce", "e-commerce", "saas"
+      ]
+    },
+    {
+      "name": "Architecture & Scale",
+      "weight": 25,
+      "keywords": [
+        "distributed systems", "microservices", "microservice", "scalability", "scalable",
+        "high-scale", "high scale", "low latency", "latency", "reliability", "availability",
+        "sre", "observability", "monitoring", "alerting", "incident", "datadog", "splunk",
+        "legacy", "modernisation", "modernization", "migration", "re-architecture",
+        "caching", "cache", "rest", "graphql", "api", "apis", "platform", "security",
+        "encryption", "event-driven", "backend", "full-stack", "fullstack", "cloud"
+      ]
+    },
+    {
+      "name": "Tech Stack",
+      "weight": 15,
+      "keywords": [
+        "java", "spring", "spring boot", "kafka", "sql", "postgres", "postgresql",
+        "mysql", "nosql", "redis", "docker", "kubernetes", "k8s", "aws", "gcp",
+        "ci/cd", "jenkins", "git", "openapi", "swagger", "go", "golang", "python",
+        "typescript", "react", "mobile", "ios", "android"
+      ]
+    },
+    {
+      "name": "AI & Agentic Engineering",
+      "weight": 10,
+      "keywords": [
+        "ai", "llm", "llms", "agentic", "ai agent", "agents", "claude", "genai",
+        "generative ai", "copilot", "developer productivity", "automation",
+        "machine learning", "ml", "ai-assisted", "ai-enabled", "ai tools", "sdlc"
+      ]
+    }
+  ]
+}

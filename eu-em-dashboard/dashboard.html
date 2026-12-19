@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EU EM Relocation Radar</title>
+<style>
+  :root {
+    --bg: #0a0f18;
+    --bg-elev: #111827;
+    --bg-card: #131c2b;
+    --bg-card-hover: #172235;
+    --bg-input: #0e1522;
+    --border: #1f2d42;
+    --border-strong: #2d405c;
+    --text: #eef2f7;
+    --text-muted: #93a4bd;
+    --text-faint: #64748b;
+    --accent: #10b981;
+    --accent-soft: rgba(16, 185, 129, 0.13);
+    --accent-border: rgba(16, 185, 129, 0.35);
+    --sky: #38bdf8;
+    --sky-soft: rgba(56, 189, 248, 0.13);
+    --sky-border: rgba(56, 189, 248, 0.35);
+    --violet: #a78bfa;
+    --violet-soft: rgba(167, 139, 250, 0.13);
+    --violet-border: rgba(167, 139, 250, 0.35);
+    --amber: #f59e0b;
+    --amber-soft: rgba(245, 158, 11, 0.12);
+    --amber-border: rgba(245, 158, 11, 0.35);
+    --rose: #fb7185;
+    --rose-soft: rgba(251, 113, 133, 0.12);
+    --shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+    --radius: 14px;
+    --radius-sm: 9px;
+  }
+
+  html[data-theme="light"] {
+    --bg: #f4f6fa;
+    --bg-elev: #ffffff;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f9fbff;
+    --bg-input: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --text-faint: #64748b;
+    --accent: #059669;
+    --accent-soft: rgba(5, 150, 105, 0.1);
+    --accent-border: rgba(5, 150, 105, 0.32);
+    --sky: #0284c7;
+    --sky-soft: rgba(2, 132, 199, 0.09);
+    --sky-border: rgba(2, 132, 199, 0.3);
+    --violet: #7c3aed;
+    --violet-soft: rgba(124, 58, 237, 0.09);
+    --violet-border: rgba(124, 58, 237, 0.3);
+    --amber: #d97706;
+    --amber-soft: rgba(217, 119, 6, 0.1);
+    --amber-border: rgba(217, 119, 6, 0.3);
+    --rose: #e11d48;
+    --rose-soft: rgba(225, 29, 72, 0.08);
+    --shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.48;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  button, input, select, textarea { font-family: inherit; }
+
+  .container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Header */
+  header.topbar {
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-elev);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+  }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #10b981, #0ea5e9);
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-weight: 800;
+    font-size: 16px;
+    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+    flex-shrink: 0;
+  }
+  .brand h1 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .brand p {
+    margin: 1px 0 0;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .top-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .meta-pill {
+    font-size: 12px;
+    color: var(--text-muted);
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    padding: 6px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    color: var(--text);
+    padding: 7px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 12.5px;
+    font-weight: 550;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.15s, border-color 0.15s, transform 0.1s;
+    white-space: nowrap;
+  }
+  .btn:hover { background: var(--bg-card-hover); border-color: var(--border-strong); }
+  .btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .btn-primary:hover { filter: brightness(1.06); background: var(--accent); }
+  .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 7px; }
+
+  /* Tabs */
+  .tabs {
+    display: flex;
+    gap: 4px;
+    margin-top: 2px;
+    overflow-x: auto;
+  }
+  .tab {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--text-muted);
+    padding: 9px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+  }
+  .tab:hover { color: var(--text); }
+  .tab.active { color: var(--text); border-bottom-color: var(--accent); }
+  .tab .count {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: var(--bg-input);
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+  }
+  .tab.active .count { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+
+  main { padding: 20px 0 60px; }
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  /* KPI Strip */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .kpi {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    cursor: pointer;
+    transition: border-color 0.15s, transform 0.12s, background 0.15s;
+    text-align: left;
+  }
+  .kpi:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+  .kpi.active-kpi { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent-border); }
+  .kpi-label { font-size: 11.5px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+  .kpi-val { font-size: 28px; font-weight: 760; letter-spacing: -0.03em; margin: 4px 0 2px; }
+  .kpi-sub { font-size: 11.5px; color: var(--text-faint); }
+  .c-accent { color: var(--accent); }
+  .c-sky { color: var(--sky); }
+  .c-violet { color: var(--violet); }
+  .c-amber { color: var(--amber); }
+
+  /* Filter Toolbar */
+  .filters-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .filter-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .search-wrap {
+    flex: 1 1 280px;
+    position: relative;
+  }
+  .search-wrap input {
+    width: 100%;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 9px 12px 9px 34px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-wrap input:focus { border-color: var(--accent); }
+  .search-icon {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-faint);
+    font-size: 14px;
+    pointer-events: none;
+  }
+  select.ctrl {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    font-size: 12.5px;
+    outline: none;
+    cursor: pointer;
+  }
+  select.ctrl:focus { border-color: var(--accent); }
+
+  .chip-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .chip {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 560;
+    cursor: pointer;
+    transition: all 0.14s;
+  }
+  .chip:hover { color: var(--text); border-color: var(--border-strong); }
+  .chip.active {
+    background: var(--accent-soft);
+    border-color: var(--accent-border);
+    color: var(--accent);
+  }
+  .chip.active-sky { background: var(--sky-soft); border-color: var(--sky-border); color: var(--sky); }
+  .chip.active-violet { background: var(--violet-soft); border-color: var(--violet-border); color: var(--violet); }
+  .chip.active-amber { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+
+  .toggle-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 5px 8px;
+    border-radius: 7px;
+    user-select: none;
+  }
+  .toggle-label input { accent-color: var(--accent); cursor: pointer; }
+
+  .results-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Job Cards */
+  .jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
+    gap: 14px;
+  }
+  @media (max-width: 520px) {
+    .jobs-grid { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    position: relative;
+  }
+  .card:hover { border-color: var(--border-strong); box-shadow: var(--shadow); }
+  .card.is-closed { opacity: 0.62; }
+  .card.is-dismissed { opacity: 0.5; }
+
+  .card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .company-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-weight: 760;
+    font-size: 13px;
+    color: #fff;
+    flex-shrink: 0;
+    letter-spacing: 0.02em;
+  }
+  .co-meta { min-width: 0; }
+  .co-name {
+    font-weight: 680;
+    font-size: 13.5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .co-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 1px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 280px;
+  }
+
+  .score-badge {
+    min-width: 48px;
+    text-align: center;
+    padding: 5px 8px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg-input);
+    flex-shrink: 0;
+  }
+  .score-badge .sv { font-size: 15px; font-weight: 780; line-height: 1.05; }
+  .score-badge .sl { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-faint); }
+  .score-high { border-color: var(--accent-border); background: var(--accent-soft); }
+  .score-high .sv { color: var(--accent); }
+  .score-mid { border-color: var(--sky-border); background: var(--sky-soft); }
+  .score-mid .sv { color: var(--sky); }
+
+  .job-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.3;
+  }
+  .job-title a:hover { color: var(--accent); text-decoration: underline; }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 620;
+    padding: 3px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-input);
+    color: var(--text-muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .b-reloc-visa { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+  .b-reloc { background: var(--sky-soft); border-color: var(--sky-border); color: var(--sky); }
+  .b-visa { background: var(--violet-soft); border-color: var(--violet-border); color: var(--violet); }
+  .b-verify { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+  .b-new { background: var(--rose-soft); border-color: rgba(251,113,133,0.4); color: var(--rose); }
+  .b-sal { color: var(--text); border-color: var(--border-strong); font-weight: 660; }
+  .b-ats { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-faint); }
+
+  .evidence-box {
+    background: var(--bg-input);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    padding: 9px 11px;
+    font-size: 12px;
+    color: var(--text);
+  }
+  .evidence-box.ev-reloc { border-left-color: var(--sky); }
+  .evidence-box.ev-visa { border-left-color: var(--violet); }
+  .evidence-box.ev-verify { border-left-color: var(--amber); }
+  .evidence-title {
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-faint);
+    margin-bottom: 4px;
+  }
+  .evidence-line {
+    margin: 2px 0;
+    color: var(--text-muted);
+    word-break: break-word;
+  }
+  .neg-warn {
+    margin-top: 5px;
+    font-size: 11.5px;
+    color: var(--rose);
+  }
+
+  .kw-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .kw {
+    font-size: 11px;
+    color: var(--text-muted);
+    background: transparent;
+    border: 1px dashed var(--border-strong);
+    padding: 2px 7px;
+    border-radius: 6px;
+  }
+
+  .card-foot {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .foot-left, .foot-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  select.status-sel {
+    padding: 5px 8px;
+    font-size: 12px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--bg-input);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .status-saved { border-color: var(--sky-border) !important; color: var(--sky) !important; }
+  .status-applied { border-color: var(--accent-border) !important; color: var(--accent) !important; }
+  .status-interviewing { border-color: var(--violet-border) !important; color: var(--violet) !important; }
+
+  .notes-area {
+    display: none;
+    margin-top: 4px;
+  }
+  .notes-area.open { display: block; }
+  .notes-area textarea {
+    width: 100%;
+    min-height: 62px;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+    color: var(--text);
+    font-size: 12.5px;
+    resize: vertical;
+  }
+
+  /* Table view */
+  .table-wrap {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.8px;
+  }
+  th, td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-faint);
+    background: var(--bg-input);
+    position: sticky;
+    top: 0;
+  }
+  tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: var(--bg-card-hover); }
+
+  /* Discovery & Watchlist cards */
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .info-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .info-card h3 { margin: 0; font-size: 14.5px; }
+  .info-card p { margin: 0; font-size: 12.5px; color: var(--text-muted); }
+  .callout {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--sky);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .callout strong { color: var(--text); }
+  pre.code-box {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 12px;
+    overflow-x: auto;
+    color: var(--text);
+    white-space: pre-wrap;
+    margin: 8px 0 0;
+  }
+  .empty {
+    background: var(--bg-card);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+    padding: 46px 20px;
+    text-align: center;
+    color: var(--text-muted);
+  }
+  .toast {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: var(--text);
+    color: var(--bg);
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.2s;
+    pointer-events: none;
+    z-index: 100;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon">EU</div>
+        <div>
+          <h1>EU EM Relocation Radar</h1>
+          <p id="subtitle">Engineering Manager &amp; Senior EM · Relocation / Visa Sponsorship · Bengaluru → Europe</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span class="meta-pill" id="lastUpdated">Updated —</span>
+        <button class="btn" id="themeBtn" title="Toggle theme">☀️ Light</button>
+        <button class="btn" id="exportBtn" title="Export saved statuses & notes">⬇ Export State</button>
+        <button class="btn" id="importBtn" title="Import saved statuses & notes">⬆ Import</button>
+        <input type="file" id="importFile" accept=".json" style="display:none" />
+      </div>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="jobs">Jobs Feed <span class="count" id="tabJobsCount">0</span></button>
+      <button class="tab" data-tab="watchlist">Watchlist &amp; Health <span class="count" id="tabSourcesCount">0</span></button>
+      <button class="tab" data-tab="linkedin">LinkedIn &amp; Prompts</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- JOBS TAB -->
+  <section class="panel active" id="panel-jobs">
+    <div class="kpi-grid" id="kpiGrid"></div>
+
+    <div class="filters-box">
+      <div class="filter-row">
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="text" id="searchInput" placeholder="Search title, company, city, tech stack, or relocation quote..." />
+        </div>
+        <select class="ctrl" id="countryFilter"><option value="all">All Countries</option></select>
+        <select class="ctrl" id="modeFilter">
+          <option value="all">Any Work Mode</option>
+          <option value="Hybrid">Hybrid</option>
+          <option value="Remote">Remote</option>
+          <option value="Onsite">Onsite</option>
+        </select>
+        <select class="ctrl" id="statusFilter">
+          <option value="all">All Statuses</option>
+          <option value="unreviewed">Unreviewed</option>
+          <option value="saved">Saved</option>
+          <option value="applied">Applied</option>
+          <option value="interviewing">Interviewing</option>
+          <option value="dismissed">Dismissed</option>
+        </select>
+        <select class="ctrl" id="sortSelect">
+          <option value="best">Sort: Tier &amp; Match</option>
+          <option value="match">Sort: Highest Match</option>
+          <option value="newest">Sort: Newest Posted</option>
+          <option value="company">Sort: Company A–Z</option>
+        </select>
+      </div>
+
+      <div class="filter-row" style="justify-content:space-between;">
+        <div class="chip-group" id="tierChips">
+          <button class="chip active" data-tier="confirmed">All Confirmed</button>
+          <button class="chip" data-tier="relocation_and_visa">✈️✅ Reloc + Visa</button>
+          <button class="chip" data-tier="relocation">✈️ Relocation</button>
+          <button class="chip" data-tier="visa_only">✅ Visa Only</button>
+          <button class="chip" data-tier="verify">⚠️ Needs Verify</button>
+          <button class="chip" data-tier="closed">Closed</button>
+        </div>
+
+        <div class="chip-group" id="levelChips">
+          <button class="chip active" data-level="all">All Levels</button>
+          <button class="chip" data-level="EM">EM</button>
+          <button class="chip" data-level="Senior EM">Senior EM</button>
+          <button class="chip" data-level="leader">Head / Director</button>
+        </div>
+      </div>
+
+      <div class="filter-row" style="justify-content:space-between;">
+        <div class="chip-group">
+          <label class="toggle-label"><input type="checkbox" id="salaryOnly" /> Salary disclosed only</label>
+          <label class="toggle-label"><input type="checkbox" id="newOnly" /> New (last 3 days)</label>
+          <label class="toggle-label"><input type="checkbox" id="hideDismissed" checked /> Hide dismissed</label>
+        </div>
+        <div class="chip-group">
+          <button class="btn btn-sm" id="viewCardsBtn">Cards</button>
+          <button class="btn btn-sm" id="viewTableBtn">Table</button>
+          <button class="btn btn-sm" id="resetBtn">Reset Filters</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-bar">
+      <div id="resultsSummary">Showing 0 roles</div>
+      <div id="scanNoiseInfo"></div>
+    </div>
+
+    <div id="jobsContainer"></div>
+  </section>
+
+  <!-- WATCHLIST TAB -->
+  <section class="panel" id="panel-watchlist">
+    <div class="callout">
+      <strong>Direct ATS Monitoring (Zero Subscriptions):</strong> Every row below is queried straight from its public company ATS API or pinned career URL. Add any new company in <code>eu-em-dashboard/config/companies.json</code> or pin a single posting URL with:
+      <pre class="code-box">python3 eu-em-dashboard/scripts/fetch_jobs.py --add-url "https://join.com/..." --company "Acme" --hub "DE"
+python3 eu-em-dashboard/scripts/fetch_jobs.py</pre>
+    </div>
+    <div class="filter-row" style="margin-bottom:12px;">
+      <div class="search-wrap" style="max-width:420px;">
+        <span class="search-icon">⌕</span>
+        <input type="text" id="sourceSearch" placeholder="Filter company, ATS, or status..." />
+      </div>
+      <select class="ctrl" id="atsFilter"><option value="all">All Sources</option></select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Company / Feed</th>
+            <th>ATS</th>
+            <th>Status</th>
+            <th>Total Postings</th>
+            <th>EU EM Roles</th>
+            <th>Confirmed Reloc/Visa</th>
+          </tr>
+        </thead>
+        <tbody id="watchlistBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- LINKEDIN & PROMPTS TAB -->
+  <section class="panel" id="panel-linkedin">
+    <div class="callout">
+      <strong>Why LinkedIn isn't auto-scraped:</strong> LinkedIn gates job listings behind login walls, rate limits, and anti-bot checks, and prohibits automated scraping. Instead, use these pre-built Boolean search links (and turn on LinkedIn's free email alert once per hub). When you spot a great posting, pin its direct company ATS link into this dashboard so it gets tracked automatically.
+    </div>
+
+    <h2 style="font-size:16px;margin:0 0 12px;">1-Click LinkedIn Boolean Searches (Past Week)</h2>
+    <div class="info-grid" id="linkedinGrid"></div>
+
+    <h2 style="font-size:16px;margin:24px 0 12px;">Quick Refresh &amp; Add-Company Prompt</h2>
+    <div class="info-card">
+      <p>Paste this into Antigravity or Gemini anytime to trigger an immediate web-discovery + ATS refresh and rebuild this dashboard:</p>
+      <pre class="code-box" id="refreshPromptBox"></pre>
+      <div style="margin-top:8px;">
+        <button class="btn btn-primary btn-sm" id="copyRefreshPrompt">Copy Refresh Prompt</button>
+      </div>
+    </div>
+
+    <h2 style="font-size:16px;margin:24px 0 12px;">Public Relocation Boards (Cross-Check Without Paying)</h2>
+    <div class="info-grid" id="boardsGrid"></div>
+  </section>
+
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = {"meta": {"generated_at": "2026-12-19T09:20:13+00:00", "generated_ist": "2026-12-19 14:50 IST", "scan_count": 1, "companies_scanned": 116, "companies_ok": 116, "total_raw_jobs": 18794, "eu_em_total": 75, "rejected_no_reloc": 69, "profile_name": "Rajat Kulshreshtha", "profile_origin": "Bengaluru, India", "profile_summary": "11+ years at PayPal (4+ years managing 10+ engineers, leading 30+ across product). Strong in fintech/payments, high-scale Java/Spring Boot microservices, APIs, GraphQL, Kafka, observability (Datadog/Splunk), legacy modernisation, security, cross-geo delivery, and AI-assisted/agentic engineering.", "source_resume": "/Users/gurudev122/Desktop/Resume/LaTex/rkulshreshtha_resume_EM_2page.tex"}, "jobs": [{"id": "018c4df941cf", "company": "Monzo", "title": "Engineering Manager", "level": "EM", "department": "Engineering", "location": "Cardiff, London or Remote (UK)", "countries": ["UK"], "flag": "🇬🇧", "work_mode": "Remote", "salary": "£112,000 - £145,000", "url": "https://job-boards.greenhouse.io/monzo/jobs/5018066", "source": "greenhouse", "posted_at": "2026-12-17", "tier": "relocation_and_visa", "has_relocation": true, "has_visa": true, "evidence": ["✈️ We can help you relocate to the UK", "✅ We can sponsor visas"], "negative_notes": [], "match_score": 69, "matched_keywords": ["engineering manager", "hiring", "cross-functional", "stakeholder", "delivery", "autonomous", "technical leadership", "engineering excellence", "banking", "bank", "credit", "trust"], "score_breakdown": {"Leadership & Delivery": 25, "Domain (Fintech / Consumer / Platform)": 25, "Architecture & Scale": 17, "Tech Stack": 2, "AI & Agentic Engineering": 0}, "excerpt": "We’re waving goodbye to the complicated and confusing ways of traditional banking.", "tags": ["fintech", "banking"], "status": "active", "first_seen": "2026-12-19", "last_seen": "2026-12-19", "is_new": false, "closed_at": null}, {"id": "28462c2a6ad5", "company": "Monzo", "title": "Senior Engineering Manager", "level": "Senior EM", "department": "Engineering", "location": "Cardiff, London or Remote (UK)", "countries": ["UK"], "flag": "🇬🇧", "work_mode": "Remote", "salary": "£138,000 - £175,000", "url": "https://job-boards.greenhouse.io/monzo/jobs/6394676", "source": "greenhouse", "posted_at": "2026-12-17", "tier": "relocation_and_visa", "has_relocation": true, "has_visa": true, "evidence": ["✈️ We can help you relocate to the UK", "✅ We can sponsor visas"], "negative_notes": [], "match_score": 67, "matched_keywords": ["engineering manager", "hiring", "cross-functional", "stakeholder", "delivery", "autonomous", "technical leadership", "engineering excellence", "banking", "bank", "credit", "trust"], "score_breakdown": {"Leadership & Delivery": 25, "Domain (Fintech / Consumer / Platform)": 25, "Architecture & Scale": 12, "Tech Stack": 5, "AI & Agentic Engineering": 0}, "excerpt": "We’re waving goodbye to the complicated and confusing ways of traditional banking.", "tags": ["fintech", "banking"], "status": "active", "first_seen": "2026-12-19", "last_seen": "2026-12-19", "is_new": false, "closed_at": null}, {"id": "7a6063cbac3b", "company": "Monzo", "title": "Engineering Director, EU", "level": "Director", "department": "Engineering", "location": "Barcelona; Cardiff, London or Remote (UK)", "countries": ["Spain", "UK"], "flag": "🇪🇸", "work_mode": "Remote", "salary": "", "url": "https://job-boards.greenhouse.io/monzo/jobs/8025854", "source": "greenhouse", "posted_at": "2026-12-17", "tier": "relocation_and_visa", "has_relocation": true, "has_visa": true, "evidence": ["✈️ We can help you relocate to the UK or Spain", "✅ We can sponsor visas for the UK (not Spain)"], "negative_notes": [], "match_score": 54, "matched_keywords": ["engineering manager", "hiring", "stakeholder", "delivery", "technical leadership", "payments", "payment", "banking", "bank", "credit", "trust", "risk"], "score_breakdown": {"Leadership & Delivery": 21, "Domain (Fintech / Consumer / Platform)": 25, "Architecture & Scale": 8, "Tech Stack": 0, "AI & Agentic Engineering": 0}, "excerpt": "We’re waving goodbye to the complicated and confusing ways of traditional banking.", "tags": ["fintech", "banking"], "status": "active", "first_seen": "2026-12-19", "last_seen": "2026-12-19", "is_new": false, "closed_at": null}, {"id": "7c33144a0f13", "company": "JOIN", "title": "Engineering Manager (m/f/d)", "level": "EM", "department": "", "location": "Berlin, Germany", "countries": ["Germany"], "flag": "🇩🇪", "work_mode": "Unspecified", "salary": "", "url": "https://join.com/companies/join/17037028-engineering-manager-m-f-d", "source": "join.com", "posted_at": "2026-05-04", "tier": "relocation", "has_relocation": true, "has_visa": false, "evidence": ["🏠 Relocation support – Assistance with paperwork, travel, and one month of furnished accommodation."], "negative_notes": [], "match_score": 51, "matched_keywords": ["engineering manager", "mentoring", "hiring", "cross-functional", "distributed team", "delivery", "one-on-one", "saas", "graphql", "platform", "cloud", "sql"], "score_breakdown": {"Leadership & Delivery": 25, "Domain (Fintech / Consumer / Platform)": 4, "Architecture & Scale": 12, "Tech Stack": 10, "AI & Agentic Engineering": 0}, "excerpt": "JOIN helps thousands of businesses find the right people – faster, fairer, and with less friction. Our platform handles millions of candidate interactions, and our clients praise JOIN’s attention to detail and unmatched user experience.", "tags": [], "status": "active", "first_seen": "2026-12-19", "last_seen": "2026-12-19", "is_new": false, "closed_at": null}, {"id": "bb3014f32a46", "company": "Anthropic", "title": "Engineering Manager, Connectivity - London", "level": "EM", "department": "Engineering & Design - Product", "location": "London, UK", "countries": ["UK"], "flag": "🇬🇧", "work_mode": "Unspecified", "salary": "£255,000 — £325,000", "url": "https://job-boards.greenhouse.io/anthropic/jobs/5309805008", "source": "greenhouse", "posted_at": "2026-12-10", "tier": "visa_only", "has_relocation": false, "has_visa": true, "evidence": ["Visa sponsorship: We do sponsor visas!", "However, we aren't able to successfully sponsor visas for every role and every candidate."], "negative_notes": [], "match_score": 90, "matched_keywords": ["engineering manager", "coaching", "hiring", "performance management", "roadmap", "engineering excellence", "banking", "bank", "trust", "safety", "compliance", "identity"], "score_breakdown": {"Leadership & Delivery": 25, "Domain (Fintech / Consumer / Platform)": 25, "Architecture & Scale": 25, "Tech Stack": 5, "AI & Agentic Engineering": 10}, "excerpt": "Anthropic’s mission is to create reliable, interpretable, and steerable AI systems.", "tags": ["ai"], "status": "active", "first_seen": "2026-12-19", "last_seen": "2026-12-19", "is_new": false, "closed_at": null}, {"id": "66bf91b99a85", "company": "n8n", "title": "Engineering Manager | Remote | Europe", "level": "EM", "department": "Engineering", "location": "Germany; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece", "countries": ["Germany", "Norway", "Estonia", "Latvia", "Slovenia", "Netherlands", "Hungary", "Portugal", "Poland", "Serbia", "Austria", "Finland", "Lithuania", "Slovakia", "Ireland", "Bulgaria", "Denmark", "Belgium", "Czechia", "UK", "Croatia", "Spain", "Greece"], "flag": "🇩🇪", "work_mode": "Remote", "salary": "€108.6K – €149.3K • Offers Equity • Multiple Ranges", "url": "https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423", "source": "ashby", "posted_at": "2026-10-20", "tier": "visa_only", "has_relocation": false, "has_visa": true, "evidence": ["We can sponsor visas to Germany; for any other country, you need to have existing right to work."], "negative_notes": [], "match_score": 80, "matched_keywords": ["engineering manager", "coaching", "mentoring", "hiring", "cross-functional", "stakeholder", "delivery", "career growth", "empathy", "engineering excellence", "trust", "financial"], "score_breakdown": {"Leadership & Delivery": 25, "Domain (Fintech / Consumer / Platform)": 17, "Architecture & Scale": 25, "Tech Stack": 8, "AI & Agentic Engineering": 5}, "excerpt": "n8n is the open workflow orchestration platform built for the new era of AI.", "tags": ["ai", "automation"], "status": "active", "first_seen": "2026-12-19", "last_seen": "2026-12-19", "is_new": false, "closed_at": null}], "sources": [{"company": "Monzo", "ats": "greenhouse", "slug": "monzo", "status": "ok", "total_jobs": 58, "eu_em_jobs": 3, "confirmed_reloc": 3}, {"company": "Arbeitnow (EU Feed)", "ats": "arbeitnow", "slug": "5 pages", "status": "ok", "total_jobs": 1500, "eu_em_jobs": 9, "confirmed_reloc": 1}, {"company": "Anthropic", "ats": "greenhouse", "slug": "anthropic", "status": "ok", "total_jobs": 726, "eu_em_jobs": 1, "confirmed_reloc": 1}, {"company": "JOIN", "ats": "join.com", "slug": "https://join.com/companies/join/17037028-engineering-manager-m-f-d", "status": "ok", "total_jobs": 1, "eu_em_jobs": 1, "confirmed_reloc": 1}, {"company": "Monzo", "ats": "pinned", "slug": "https://job-boards.greenhouse.io/monzo/jobs/5018066", "status": "ok", "total_jobs": 1, "eu_em_jobs": 1, "confirmed_reloc": 1}, {"company": "Monzo", "ats": "pinned", "slug": "https://job-boards.greenhouse.io/monzo/jobs/6394676", "status": "ok", "total_jobs": 1, "eu_em_jobs": 1, "confirmed_reloc": 1}, {"company": "n8n", "ats": "ashby", "slug": "n8n", "status": "ok", "total_jobs": 78, "eu_em_jobs": 1, "confirmed_reloc": 1}, {"company": "Tide", "ats": "greenhouse", "slug": "tide", "status": "ok", "total_jobs": 91, "eu_em_jobs": 15, "confirmed_reloc": 0}, {"company": "MongoDB", "ats": "greenhouse", "slug": "mongodb", "status": "ok", "total_jobs": 455, "eu_em_jobs": 7, "confirmed_reloc": 0}, {"company": "Intercom", "ats": "greenhouse", "slug": "intercom", "status": "ok", "total_jobs": 160, "eu_em_jobs": 5, "confirmed_reloc": 0}, {"company": "Deliveroo", "ats": "greenhouse", "slug": "deliveroo", "status": "ok", "total_jobs": 188, "eu_em_jobs": 4, "confirmed_reloc": 0}, {"company": "GitLab", "ats": "greenhouse", "slug": "gitlab", "status": "ok", "total_jobs": 228, "eu_em_jobs": 4, "confirmed_reloc": 0}, {"company": "Legora", "ats": "ashby", "slug": "legora", "status": "ok", "total_jobs": 320, "eu_em_jobs": 4, "confirmed_reloc": 0}, {"company": "Cloudflare", "ats": "greenhouse", "slug": "cloudflare", "status": "ok", "total_jobs": 561, "eu_em_jobs": 3, "confirmed_reloc": 0}, {"company": "Elastic", "ats": "greenhouse", "slug": "elastic", "status": "ok", "total_jobs": 324, "eu_em_jobs": 3, "confirmed_reloc": 0}, {"company": "H&M Group", "ats": "smartrecruiters", "slug": "HMGroup", "status": "ok", "total_jobs": 1399, "eu_em_jobs": 3, "confirmed_reloc": 0}, {"company": "OpenAI", "ats": "ashby", "slug": "openai", "status": "ok", "total_jobs": 908, "eu_em_jobs": 3, "confirmed_reloc": 0}, {"company": "Wolt", "ats": "greenhouse", "slug": "wolt", "status": "ok", "total_jobs": 184, "eu_em_jobs": 3, "confirmed_reloc": 0}, {"company": "Alan", "ats": "ashby", "slug": "alan", "status": "ok", "total_jobs": 122, "eu_em_jobs": 2, "confirmed_reloc": 0}, {"company": "HelloFresh", "ats": "greenhouse", "slug": "hellofresh", "status": "ok", "total_jobs": 340, "eu_em_jobs": 2, "confirmed_reloc": 0}, {"company": "Mollie", "ats": "ashby", "slug": "mollie", "status": "ok", "total_jobs": 41, "eu_em_jobs": 2, "confirmed_reloc": 0}, {"company": "Reddit", "ats": "greenhouse", "slug": "reddit", "status": "ok", "total_jobs": 175, "eu_em_jobs": 2, "confirmed_reloc": 0}, {"company": "Stripe", "ats": "greenhouse", "slug": "stripe", "status": "ok", "total_jobs": 741, "eu_em_jobs": 2, "confirmed_reloc": 0}, {"company": "Toast", "ats": "greenhouse", "slug": "toast", "status": "ok", "total_jobs": 306, "eu_em_jobs": 2, "confirmed_reloc": 0}, {"company": "Truecaller", "ats": "greenhouse", "slug": "truecaller", "status": "ok", "total_jobs": 38, "eu_em_jobs": 2, "confirmed_reloc": 0}, {"company": "Zego", "ats": "ashby", "slug": "zego", "status": "ok", "total_jobs": 9, "eu_em_jobs": 2, "confirmed_reloc": 0}, {"company": "Adyen", "ats": "greenhouse", "slug": "adyen", "status": "ok", "total_jobs": 206, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "Airbnb", "ats": "greenhouse", "slug": "airbnb", "status": "ok", "total_jobs": 189, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "Channable", "ats": "recruitee", "slug": "channable", "status": "ok", "total_jobs": 8, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "DeepL", "ats": "ashby", "slug": "deepl", "status": "ok", "total_jobs": 6, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "GoCardless", "ats": "greenhouse", "slug": "gocardless", "status": "ok", "total_jobs": 27, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "Graphcore", "ats": "greenhouse", "slug": "graphcore", "status": "ok", "total_jobs": 135, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "Okta", "ats": "greenhouse", "slug": "okta", "status": "ok", "total_jobs": 332, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "Pennylane", "ats": "ashby", "slug": "pennylane", "status": "ok", "total_jobs": 208, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "TrueLayer", "ats": "ashby", "slug": "truelayer", "status": "ok", "total_jobs": 4, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "Wise", "ats": "smartrecruiters", "slug": "Wise", "status": "ok", "total_jobs": 319, "eu_em_jobs": 1, "confirmed_reloc": 0}, {"company": "Algolia", "ats": "greenhouse", "slug": "algolia", "status": "ok", "total_jobs": 25, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Apaleo", "ats": "greenhouse", "slug": "apaleo", "status": "ok", "total_jobs": 11, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Attio", "ats": "ashby", "slug": "attio", "status": "ok", "total_jobs": 23, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Auto1", "ats": "greenhouse", "slug": "auto1group", "status": "ok", "total_jobs": 512, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Bitpanda", "ats": "greenhouse", "slug": "bitpanda", "status": "ok", "total_jobs": 24, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "BlaBlaCar", "ats": "lever", "slug": "blablacar", "status": "ok", "total_jobs": 9, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Braze", "ats": "greenhouse", "slug": "braze", "status": "ok", "total_jobs": 377, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Brex", "ats": "greenhouse", "slug": "brex", "status": "ok", "total_jobs": 283, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Cabify", "ats": "greenhouse", "slug": "cabify", "status": "ok", "total_jobs": 24, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Catawiki", "ats": "greenhouse", "slug": "catawiki", "status": "ok", "total_jobs": 22, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Celonis", "ats": "greenhouse", "slug": "celonis", "status": "ok", "total_jobs": 251, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Cleo", "ats": "greenhouse", "slug": "cleo", "status": "ok", "total_jobs": 11, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Cockroach Labs", "ats": "greenhouse", "slug": "cockroachlabs", "status": "ok", "total_jobs": 7, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Cohere", "ats": "ashby", "slug": "cohere", "status": "ok", "total_jobs": 135, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Coinbase", "ats": "greenhouse", "slug": "coinbase", "status": "ok", "total_jobs": 221, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Collibra", "ats": "greenhouse", "slug": "collibra", "status": "ok", "total_jobs": 20, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Contentful", "ats": "greenhouse", "slug": "contentful", "status": "ok", "total_jobs": 44, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Databricks", "ats": "greenhouse", "slug": "databricks", "status": "ok", "total_jobs": 745, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Datadog", "ats": "greenhouse", "slug": "datadog", "status": "ok", "total_jobs": 392, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Delivery Hero", "ats": "smartrecruiters", "slug": "DeliveryHero", "status": "ok", "total_jobs": 800, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Discord", "ats": "greenhouse", "slug": "discord", "status": "ok", "total_jobs": 23, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "DoorDash", "ats": "greenhouse", "slug": "doordashusa", "status": "ok", "total_jobs": 389, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "ElevenLabs", "ats": "ashby", "slug": "elevenlabs", "status": "ok", "total_jobs": 87, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Figma", "ats": "greenhouse", "slug": "figma", "status": "ok", "total_jobs": 152, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Form3", "ats": "greenhouse", "slug": "form3", "status": "ok", "total_jobs": 6, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "FreeNow", "ats": "greenhouse", "slug": "freenow", "status": "ok", "total_jobs": 18, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Grafana Labs", "ats": "greenhouse", "slug": "grafanalabs", "status": "ok", "total_jobs": 111, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Gymshark", "ats": "greenhouse", "slug": "gymshark", "status": "ok", "total_jobs": 6, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "JetBrains", "ats": "greenhouse", "slug": "jetbrains", "status": "ok", "total_jobs": 7, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Jobandtalent", "ats": "lever", "slug": "jobandtalent", "status": "ok", "total_jobs": 30, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "LaunchDarkly", "ats": "greenhouse", "slug": "launchdarkly", "status": "ok", "total_jobs": 32, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Linear", "ats": "ashby", "slug": "linear", "status": "ok", "total_jobs": 32, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Lottie", "ats": "ashby", "slug": "lottie", "status": "ok", "total_jobs": 1, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Lovable", "ats": "ashby", "slug": "lovable", "status": "ok", "total_jobs": 78, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Lyft", "ats": "greenhouse", "slug": "lyft", "status": "ok", "total_jobs": 141, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Marshmallow", "ats": "ashby", "slug": "marshmallow", "status": "ok", "total_jobs": 11, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "MessageBird", "ats": "greenhouse", "slug": "bird", "status": "ok", "total_jobs": 1, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Mirakl", "ats": "greenhouse", "slug": "mirakl", "status": "ok", "total_jobs": 24, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Miro", "ats": "greenhouse", "slug": "realtimeboardglobal", "status": "ok", "total_jobs": 10, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "N26", "ats": "greenhouse", "slug": "n26", "status": "ok", "total_jobs": 22, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Neon", "ats": "ashby", "slug": "neon", "status": "ok", "total_jobs": 1, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Netskope", "ats": "greenhouse", "slug": "netskope", "status": "ok", "total_jobs": 132, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "New Relic", "ats": "greenhouse", "slug": "newrelic", "status": "ok", "total_jobs": 41, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Notion", "ats": "ashby", "slug": "notion", "status": "ok", "total_jobs": 173, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "PagerDuty", "ats": "greenhouse", "slug": "pagerduty", "status": "ok", "total_jobs": 43, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Palantir", "ats": "lever", "slug": "palantir", "status": "ok", "total_jobs": 315, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Perplexity", "ats": "ashby", "slug": "perplexity", "status": "ok", "total_jobs": 152, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Personio", "ats": "recruitee", "slug": "personio", "status": "ok", "total_jobs": 1, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Pinterest", "ats": "greenhouse", "slug": "pinterest", "status": "ok", "total_jobs": 129, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Plane", "ats": "ashby", "slug": "plane", "status": "ok", "total_jobs": 37, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "PlanetScale", "ats": "greenhouse", "slug": "planetscale", "status": "ok", "total_jobs": 4, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Pleo", "ats": "ashby", "slug": "pleo", "status": "ok", "total_jobs": 22, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "PostHog", "ats": "ashby", "slug": "posthog", "status": "ok", "total_jobs": 6, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Primer", "ats": "ashby", "slug": "primer", "status": "ok", "total_jobs": 12, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Raisin", "ats": "greenhouse", "slug": "raisin", "status": "ok", "total_jobs": 30, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Ramp", "ats": "ashby", "slug": "ramp", "status": "ok", "total_jobs": 183, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Resend", "ats": "ashby", "slug": "resend", "status": "ok", "total_jobs": 11, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Robinhood", "ats": "greenhouse", "slug": "robinhood", "status": "ok", "total_jobs": 214, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Samsara", "ats": "greenhouse", "slug": "samsara", "status": "ok", "total_jobs": 312, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Scout24", "ats": "greenhouse", "slug": "scout24", "status": "ok", "total_jobs": 13, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Sentry", "ats": "ashby", "slug": "sentry", "status": "ok", "total_jobs": 36, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Skroutz", "ats": "workable", "slug": "skroutz", "status": "ok", "total_jobs": 9, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Solaris", "ats": "greenhouse", "slug": "solarisbank", "status": "ok", "total_jobs": 13, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Squarespace", "ats": "greenhouse", "slug": "squarespace", "status": "ok", "total_jobs": 20, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Stability AI", "ats": "greenhouse", "slug": "stabilityai", "status": "ok", "total_jobs": 5, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Staffbase", "ats": "greenhouse", "slug": "staffbase", "status": "ok", "total_jobs": 26, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "SumUp", "ats": "greenhouse", "slug": "sumup", "status": "ok", "total_jobs": 326, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Sumo Logic", "ats": "greenhouse", "slug": "sumologic", "status": "ok", "total_jobs": 25, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Supabase", "ats": "ashby", "slug": "supabase", "status": "ok", "total_jobs": 83, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Synthesia", "ats": "ashby", "slug": "synthesia", "status": "ok", "total_jobs": 11, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "TransferGo", "ats": "greenhouse", "slug": "transfergo", "status": "ok", "total_jobs": 14, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Tripadvisor", "ats": "greenhouse", "slug": "tripadvisor", "status": "ok", "total_jobs": 25, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Trustpilot", "ats": "greenhouse", "slug": "trustpilot", "status": "ok", "total_jobs": 41, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Twilio", "ats": "greenhouse", "slug": "twilio", "status": "ok", "total_jobs": 103, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Typeform", "ats": "greenhouse", "slug": "typeform", "status": "ok", "total_jobs": 6, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Vanta", "ats": "ashby", "slug": "vanta", "status": "ok", "total_jobs": 37, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Wayflyer", "ats": "ashby", "slug": "wayflyer", "status": "ok", "total_jobs": 16, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Western Digital", "ats": "smartrecruiters", "slug": "WesternDigital", "status": "ok", "total_jobs": 371, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "Xometry", "ats": "greenhouse", "slug": "xometry", "status": "ok", "total_jobs": 270, "eu_em_jobs": 0, "confirmed_reloc": 0}, {"company": "bunq", "ats": "recruitee", "slug": "bunq", "status": "ok", "total_jobs": 20, "eu_em_jobs": 0, "confirmed_reloc": 0}], "pinned_count": 3};
+const STORE_KEY = "eu_em_reloc_radar_v1";
+
+let userState = loadUserState();
+let ui = {
+  tab: "jobs",
+  tier: "confirmed",
+  level: "all",
+  country: "all",
+  mode: "all",
+  status: "all",
+  sort: "best",
+  search: "",
+  salaryOnly: false,
+  newOnly: false,
+  hideDismissed: true,
+  view: userState.view || "cards",
+};
+
+function loadUserState() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return { statuses: parsed.statuses || {}, notes: parsed.notes || {}, theme: parsed.theme || "dark", view: parsed.view || "cards" };
+    }
+  } catch (e) {}
+  return { statuses: {}, notes: {}, theme: "dark", view: "cards" };
+}
+function saveUserState() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(userState)); } catch (e) {}
+}
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => el.classList.remove("show"), 2200);
+}
+function esc(str) {
+  return String(str ?? "").replace(/[&<>"']/g, s => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[s]));
+}
+function avatarColor(name) {
+  const palette = ["#0ea5e9","#10b981","#6366f1","#8b5cf6","#ec4899","#f59e0b","#14b8a6","#3b82f6","#ef4444","#84cc16"];
+  let h = 0;
+  for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) | 0;
+  return palette[Math.abs(h) % palette.length];
+}
+function initials(name) {
+  const parts = String(name || "?").trim().split(/\s+/);
+  return (parts.length >= 2 ? parts[0][0] + parts[1][0] : parts[0].slice(0, 2)).toUpperCase();
+}
+function tierMeta(tier) {
+  return {
+    relocation_and_visa: { label: "✈️✅ Reloc + Visa", cls: "b-reloc-visa", evCls: "", rank: 4 },
+    relocation:          { label: "✈️ Relocation",    cls: "b-reloc",      evCls: "ev-reloc", rank: 3 },
+    visa_only:           { label: "✅ Visa Sponsor",   cls: "b-visa",       evCls: "ev-visa", rank: 2 },
+    verify:              { label: "⚠️ Needs Verify",   cls: "b-verify",     evCls: "ev-verify", rank: 1 },
+  }[tier] || { label: tier, cls: "", evCls: "", rank: 0 };
+}
+function isConfirmed(j) {
+  return j.tier === "relocation_and_visa" || j.tier === "relocation" || j.tier === "visa_only";
+}
+
+function getJobStatus(id) {
+  return userState.statuses[id] || "unreviewed";
+}
+
+function initTheme() {
+  document.documentElement.setAttribute("data-theme", userState.theme || "dark");
+  document.getElementById("themeBtn").textContent = userState.theme === "light" ? "🌙 Dark" : "☀️ Light";
+}
+document.getElementById("themeBtn").addEventListener("click", () => {
+  userState.theme = userState.theme === "light" ? "dark" : "light";
+  saveUserState();
+  initTheme();
+});
+
+// Header metadata
+const m = DATA.meta || {};
+document.getElementById("lastUpdated").textContent = `Updated ${m.generated_ist || m.generated_at || "—"} · Scan #${m.scan_count || 1}`;
+document.getElementById("scanNoiseInfo").textContent =
+  `${m.companies_ok || 0}/${m.companies_scanned || 0} sources OK · ${(m.total_raw_jobs || 0).toLocaleString()} scanned · ${m.rejected_no_reloc || 0} EU EM roles filtered out (no reloc/visa)`;
+document.getElementById("tabSourcesCount").textContent = (DATA.sources || []).length;
+
+// Country dropdown
+const countryCounts = {};
+(DATA.jobs || []).filter(j => j.status === "active").forEach(j => {
+  (j.countries || []).forEach(c => { countryCounts[c] = (countryCounts[c] || 0) + 1; });
+});
+const countrySel = document.getElementById("countryFilter");
+Object.entries(countryCounts).sort((a, b) => b[1] - a[1]).forEach(([c, cnt]) => {
+  const opt = document.createElement("option");
+  opt.value = c;
+  opt.textContent = `${c} (${cnt})`;
+  countrySel.appendChild(opt);
+});
+
+// ATS dropdown
+const atsSet = new Set((DATA.sources || []).map(s => s.ats));
+const atsSel = document.getElementById("atsFilter");
+[...atsSet].sort().forEach(a => {
+  const opt = document.createElement("option");
+  opt.value = a;
+  opt.textContent = a;
+  atsSel.appendChild(opt);
+});
+
+// Render KPIs
+function renderKPIs() {
+  const active = (DATA.jobs || []).filter(j => j.status === "active");
+  const rv = active.filter(j => j.tier === "relocation_and_visa").length;
+  const rOnly = active.filter(j => j.tier === "relocation").length;
+  const vOnly = active.filter(j => j.tier === "visa_only").length;
+  const newCnt = active.filter(j => isConfirmed(j) && j.is_new).length;
+  const savedCnt = active.filter(j => ["saved","applied","interviewing"].includes(getJobStatus(j.id))).length;
+  const countries = new Set(active.filter(isConfirmed).flatMap(j => j.countries || [])).size;
+
+  const cards = [
+    { label: "Reloc + Visa", val: rv, sub: "Explicit dual support", cls: "c-accent", action: () => setTier("relocation_and_visa"), active: ui.tier === "relocation_and_visa" },
+    { label: "Relocation Support", val: rOnly, sub: "Moving / housing / help", cls: "c-sky", action: () => setTier("relocation"), active: ui.tier === "relocation" },
+    { label: "Visa Sponsorship", val: vOnly, sub: "Work permit / Blue Card", cls: "c-violet", action: () => setTier("visa_only"), active: ui.tier === "visa_only" },
+    { label: "New Roles", val: newCnt, sub: "Seen in last 3 days", cls: "c-amber", action: () => { ui.tier = "confirmed"; ui.newOnly = true; document.getElementById("newOnly").checked = true; syncChips(); render(); }, active: ui.newOnly },
+    { label: "Countries", val: countries, sub: "Confirmed hubs covered", cls: "", action: () => setTier("confirmed"), active: false },
+    { label: "Tracked", val: savedCnt, sub: "Saved / Applied / Interview", cls: "c-sky", action: () => { ui.tier = "confirmed"; ui.status = "all"; ui.hideDismissed = true; syncChips(); render(); }, active: false },
+  ];
+  const grid = document.getElementById("kpiGrid");
+  grid.innerHTML = "";
+  cards.forEach(c => {
+    const btn = document.createElement("button");
+    btn.className = "kpi" + (c.active ? " active-kpi" : "");
+    btn.innerHTML = `<div class="kpi-label">${esc(c.label)}</div><div class="kpi-val ${c.cls}">${c.val}</div><div class="kpi-sub">${esc(c.sub)}</div>`;
+    btn.addEventListener("click", c.action);
+    grid.appendChild(btn);
+  });
+  document.getElementById("tabJobsCount").textContent = rv + rOnly + vOnly;
+}
+
+function setTier(t) {
+  ui.tier = t;
+  ui.newOnly = false;
+  document.getElementById("newOnly").checked = false;
+  syncChips();
+  render();
+}
+
+function syncChips() {
+  document.querySelectorAll("#tierChips .chip").forEach(ch => {
+    ch.classList.remove("active","active-sky","active-violet","active-amber");
+    if (ch.dataset.tier === ui.tier) {
+      if (ui.tier === "relocation") ch.classList.add("active-sky");
+      else if (ui.tier === "visa_only") ch.classList.add("active-violet");
+      else if (ui.tier === "verify") ch.classList.add("active-amber");
+      else ch.classList.add("active");
+    }
+  });
+  document.querySelectorAll("#levelChips .chip").forEach(ch => {
+    ch.classList.toggle("active", ch.dataset.level === ui.level);
+  });
+  document.getElementById("viewCardsBtn").classList.toggle("btn-primary", ui.view === "cards");
+  document.getElementById("viewTableBtn").classList.toggle("btn-primary", ui.view === "table");
+}
+
+function filterJobs() {
+  const q = ui.search.trim().toLowerCase();
+  return (DATA.jobs || []).filter(j => {
+    // Active vs Closed
+    if (ui.tier === "closed") {
+      if (j.status !== "closed") return false;
+    } else {
+      if (j.status !== "active") return false;
+      if (ui.tier === "confirmed" && !isConfirmed(j)) return false;
+      if (["relocation_and_visa","relocation","visa_only","verify"].includes(ui.tier) && j.tier !== ui.tier) return false;
+    }
+    if (ui.level === "EM" && j.level !== "EM") return false;
+    if (ui.level === "Senior EM" && j.level !== "Senior EM") return false;
+    if (ui.level === "leader" && !["Head of Eng","Director"].includes(j.level)) return false;
+    if (ui.country !== "all" && !(j.countries || []).includes(ui.country)) return false;
+    if (ui.mode !== "all" && j.work_mode !== ui.mode) return false;
+
+    const st = getJobStatus(j.id);
+    if (ui.hideDismissed && st === "dismissed" && ui.status !== "dismissed") return false;
+    if (ui.status !== "all" && st !== ui.status) return false;
+
+    if (ui.salaryOnly && !j.salary) return false;
+    if (ui.newOnly && !j.is_new) return false;
+
+    if (q) {
+      const hay = [
+        j.title, j.company, j.location, (j.countries || []).join(" "),
+        (j.evidence || []).join(" "), (j.matched_keywords || []).join(" "),
+        (j.tags || []).join(" "), j.excerpt, j.salary, userState.notes[j.id] || ""
+      ].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }).sort((a, b) => {
+    if (ui.sort === "match") return (b.match_score || 0) - (a.match_score || 0);
+    if (ui.sort === "company") return String(a.company).localeCompare(String(b.company));
+    if (ui.sort === "newest") return String(b.posted_at || b.first_seen || "").localeCompare(String(a.posted_at || a.first_seen || ""));
+    const ra = tierMeta(a.tier).rank, rb = tierMeta(b.tier).rank;
+    if (rb !== ra) return rb - ra;
+    if ((b.match_score || 0) !== (a.match_score || 0)) return (b.match_score || 0) - (a.match_score || 0);
+    return String(b.posted_at || b.first_seen || "").localeCompare(String(a.posted_at || a.first_seen || ""));
+  });
+}
+
+function makeTailorPrompt(j) {
+  return `Tailor my 2-page Engineering Manager LaTeX CV (${m.source_resume || "rkulshreshtha_resume_EM_2page.tex"}) for this role:\n- Company: ${j.company}\n- Role: ${j.title}\n- Location: ${j.location}\n- URL: ${j.url}\n- Relocation evidence: ${(j.evidence || []).join(" | ")}\n- Focus keywords matched: ${(j.matched_keywords || []).join(", ")}\nKeep all facts strictly truthful to my master CV (rkulshreshtha_resume.tex), highlight relocation readiness from Bengaluru, India, and output a new .tex file + summary of changes.`;
+}
+
+function renderJobs(list) {
+  const container = document.getElementById("jobsContainer");
+  document.getElementById("resultsSummary").textContent = `Showing ${list.length} role${list.length === 1 ? "" : "s"}`;
+
+  if (!list.length) {
+    container.innerHTML = `<div class="empty"><strong>No roles match your current filters.</strong><br/>Try switching to <em>Needs Verify</em>, clearing country/search filters, or running a fresh scan.</div>`;
+    return;
+  }
+
+  if (ui.view === "table") {
+    let rows = list.map(j => {
+      const tm = tierMeta(j.tier);
+      const st = getJobStatus(j.id);
+      const ev = (j.evidence || [])[0] || "";
+      return `<tr>
+        <td><strong>${esc(j.company)}</strong><div style="font-size:11px;color:var(--text-faint)">${esc(j.source)}</div></td>
+        <td><a href="${esc(j.url)}" target="_blank" rel="noopener"><strong>${esc(j.title)}</strong></a>
+            <div style="font-size:11.5px;color:var(--text-muted);margin-top:2px;">${esc(j.level)}${j.salary ? " · " + esc(j.salary) : ""}</div></td>
+        <td>${esc(j.flag)} ${esc(j.location)}<div style="font-size:11px;color:var(--text-faint)">${esc(j.work_mode)}</div></td>
+        <td><span class="badge ${tm.cls}">${esc(tm.label)}</span>
+            <div style="font-size:11px;color:var(--text-muted);margin-top:3px;max-width:290px;">${esc(ev.slice(0, 120))}${ev.length > 120 ? "…" : ""}</div></td>
+        <td><strong>${j.match_score || 0}%</strong></td>
+        <td style="white-space:nowrap;">${esc(j.posted_at || j.first_seen || "—")}</td>
+        <td style="white-space:nowrap;">
+          <select class="status-sel ${st !== "unreviewed" ? "status-" + st : ""}" data-status-id="${esc(j.id)}">
+            ${["unreviewed","saved","applied","interviewing","dismissed"].map(o => `<option value="${o}" ${st===o?"selected":""}>${o[0].toUpperCase()+o.slice(1)}</option>`).join("")}
+          </select>
+        </td>
+        <td style="white-space:nowrap;"><a class="btn btn-primary btn-sm" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a></td>
+      </tr>`;
+    }).join("");
+    container.innerHTML = `<div class="table-wrap"><table><thead><tr>
+      <th>Company</th><th>Role</th><th>Location</th><th>Relocation / Visa Evidence</th><th>Match</th><th>Updated</th><th>Status</th><th>Link</th>
+    </tr></thead><tbody>${rows}</tbody></table></div>`;
+    wireStatusSelects(container);
+    return;
+  }
+
+  const grid = document.createElement("div");
+  grid.className = "jobs-grid";
+  list.forEach(j => {
+    const tm = tierMeta(j.tier);
+    const st = getJobStatus(j.id);
+    const note = userState.notes[j.id] || "";
+    const scoreCls = (j.match_score || 0) >= 70 ? "score-high" : ((j.match_score || 0) >= 48 ? "score-mid" : "");
+    const bdTitle = Object.entries(j.score_breakdown || {}).map(([k, v]) => `${k}: ${v}`).join("\n");
+
+    const card = document.createElement("article");
+    card.className = "card" + (j.status === "closed" ? " is-closed" : "") + (st === "dismissed" ? " is-dismissed" : "");
+    card.innerHTML = `
+      <div class="card-head">
+        <div class="company-row">
+          <div class="avatar" style="background:${avatarColor(j.company)}">${esc(initials(j.company))}</div>
+          <div class="co-meta">
+            <div class="co-name">${esc(j.company)} <span class="badge b-ats">${esc(j.source)}</span>${j.is_new ? '<span class="badge b-new">NEW</span>' : ''}</div>
+            <div class="co-sub" title="${esc(j.location)}">${esc(j.flag)} ${esc(j.location)}</div>
+          </div>
+        </div>
+        <div class="score-badge ${scoreCls}" title="${esc(bdTitle)}">
+          <div class="sv">${j.match_score || 0}%</div>
+          <div class="sl">Match</div>
+        </div>
+      </div>
+
+      <h3 class="job-title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
+
+      <div class="badges">
+        <span class="badge ${tm.cls}">${esc(tm.label)}</span>
+        <span class="badge">${esc(j.level)}</span>
+        ${j.work_mode && j.work_mode !== "Unspecified" ? `<span class="badge">${esc(j.work_mode)}</span>` : ""}
+        ${j.salary ? `<span class="badge b-sal">💰 ${esc(j.salary)}</span>` : ""}
+        ${j.posted_at ? `<span class="badge">📅 ${esc(j.posted_at)}</span>` : (j.first_seen ? `<span class="badge">Seen ${esc(j.first_seen)}</span>` : "")}
+      </div>
+
+      <div class="evidence-box ${tm.evCls}">
+        <div class="evidence-title">Verbatim JD Evidence</div>
+        ${(j.evidence || []).map(line => `<div class="evidence-line">“${esc(line)}”</div>`).join("") || `<div class="evidence-line">No quote extracted.</div>`}
+        ${(j.negative_notes || []).length ? `<div class="neg-warn">⚠️ Note also check: ${esc(j.negative_notes[0])}</div>` : ""}
+      </div>
+
+      ${(j.matched_keywords || []).length ? `<div class="kw-row">${j.matched_keywords.slice(0, 8).map(k => `<span class="kw">${esc(k)}</span>`).join("")}</div>` : ""}
+
+      <div class="notes-area ${note ? "open" : ""}" data-notes-wrap="${esc(j.id)}">
+        <textarea placeholder="Personal notes (hiring manager, referral, interview stage, compensation details)..." data-note-id="${esc(j.id)}">${esc(note)}</textarea>
+      </div>
+
+      <div class="card-foot">
+        <div class="foot-left">
+          <select class="status-sel ${st !== "unreviewed" ? "status-" + st : ""}" data-status-id="${esc(j.id)}">
+            ${["unreviewed","saved","applied","interviewing","dismissed"].map(o => `<option value="${o}" ${st===o?"selected":""}>${o[0].toUpperCase()+o.slice(1)}</option>`).join("")}
+          </select>
+          <button class="btn btn-sm" data-toggle-note="${esc(j.id)}">📝 Note</button>
+          <button class="btn btn-sm" data-copy-prompt="${esc(j.id)}" title="Copy tailored LaTeX CV prompt">📋 CV Prompt</button>
+        </div>
+        <div class="foot-right">
+          <a class="btn btn-primary btn-sm" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a>
+        </div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+  container.innerHTML = "";
+  container.appendChild(grid);
+  wireStatusSelects(container);
+
+  container.querySelectorAll("[data-toggle-note]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const wrap = container.querySelector(`[data-notes-wrap="${CSS.escape(btn.dataset.toggleNote)}"]`);
+      wrap.classList.toggle("open");
+      if (wrap.classList.contains("open")) wrap.querySelector("textarea").focus();
+    });
+  });
+  container.querySelectorAll("[data-note-id]").forEach(ta => {
+    ta.addEventListener("input", () => {
+      userState.notes[ta.dataset.noteId] = ta.value;
+      saveUserState();
+    });
+  });
+  container.querySelectorAll("[data-copy-prompt]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const j = (DATA.jobs || []).find(x => x.id === btn.dataset.copyPrompt);
+      if (!j) return;
+      navigator.clipboard.writeText(makeTailorPrompt(j)).then(() => toast("Copied tailored CV prompt!"));
+    });
+  });
+}
+
+function wireStatusSelects(root) {
+  root.querySelectorAll("[data-status-id]").forEach(sel => {
+    sel.addEventListener("change", () => {
+      const id = sel.dataset.statusId;
+      userState.statuses[id] = sel.value;
+      saveUserState();
+      render();
+    });
+  });
+}
+
+function renderWatchlist() {
+  const q = (document.getElementById("sourceSearch").value || "").toLowerCase();
+  const ats = document.getElementById("atsFilter").value;
+  const rows = (DATA.sources || []).filter(s => {
+    if (ats !== "all" && s.ats !== ats) return false;
+    if (q && !`${s.company} ${s.ats} ${s.slug} ${s.status}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById("watchlistBody").innerHTML = rows.map(s => {
+    const ok = s.status === "ok";
+    const badgeCls = ok ? "b-reloc-visa" : (s.status === "disabled" ? "" : "b-new");
+    return `<tr>
+      <td><strong>${esc(s.company)}</strong><div style="font-size:11px;color:var(--text-faint);max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(s.slug)}</div></td>
+      <td><span class="badge b-ats">${esc(s.ats)}</span></td>
+      <td><span class="badge ${badgeCls}">${esc(s.status)}</span></td>
+      <td>${(s.total_jobs || 0).toLocaleString()}</td>
+      <td>${s.eu_em_jobs || 0}</td>
+      <td><strong>${s.confirmed_reloc || 0}</strong></td>
+    </tr>`;
+  }).join("");
+}
+
+function renderLinkedIn() {
+  const hubs = [
+    { name: "🇪🇺 All Europe (EM / Senior EM)", desc: "EU-wide relocation + visa sponsorship posted in the past week.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa sponsorship")', loc: "European Union" },
+    { name: "🇬🇧 London / UK", desc: "Skilled Worker visa + relocation roles in UK fintech & SaaS.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "sponsor visas" OR "visa sponsorship")', loc: "United Kingdom" },
+    { name: "🇩🇪 Berlin / Munich", desc: "EU Blue Card & relocation packages in Germany.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa" OR "Blue Card")', loc: "Germany" },
+    { name: "🇳🇱 Amsterdam / Netherlands", desc: "IND sponsor / Highly Skilled Migrant & 30% ruling roles.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa sponsorship" OR "30% ruling")', loc: "Netherlands" },
+    { name: "🇸🇪 Stockholm / Sweden", desc: "Nordic scale-ups hiring internationally.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa")', loc: "Sweden" },
+    { name: "🇮🇪 Dublin / Ireland", desc: "Critical Skills Employment Permit hubs.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa sponsorship" OR "Critical Skills")', loc: "Ireland" },
+    { name: "🇪🇸 Barcelona / Madrid", desc: "Fast-growing Spanish product engineering hubs.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa")', loc: "Spain" },
+    { name: "🇨🇭 Zurich / Switzerland", desc: "High-comp engineering hubs (more selective on non-EU permits).", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa")', loc: "Switzerland" },
+  ];
+  document.getElementById("linkedinGrid").innerHTML = hubs.map(h => {
+    const url = `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(h.q)}&location=${encodeURIComponent(h.loc)}&f_TPR=r604800&sortBy=DD`;
+    return `<div class="info-card">
+      <h3>${esc(h.name)}</h3>
+      <p>${esc(h.desc)}</p>
+      <div style="margin-top:auto;padding-top:6px;">
+        <a class="btn btn-primary btn-sm" href="${url}" target="_blank" rel="noopener">Open LinkedIn Search ↗</a>
+      </div>
+    </div>`;
+  }).join("");
+
+  const boards = [
+    { name: "Wellfound (Startups w/ Visa)", url: "https://wellfound.com/jobs", desc: "Filter by Engineering Manager + Europe + Visa Sponsorship." },
+    { name: "Arbeitnow (Free EU Feed)", url: "https://www.arbeitnow.com/", desc: "Already auto-scanned by fetch_jobs.py (pages 1–5)." },
+    { name: "Next Level Jobs EU", url: "https://nextleveljobs.eu/", desc: "High-salary €100k+ EU EM / Head of Eng listings." },
+    { name: "Relocate.me (Reference)", url: "https://relocate.me/search?query=Engineering+Manager", desc: "Cross-check public titles, then find the direct ATS URL to apply free." },
+  ];
+  document.getElementById("boardsGrid").innerHTML = boards.map(b => `
+    <div class="info-card">
+      <h3>${esc(b.name)}</h3>
+      <p>${esc(b.desc)}</p>
+      <div style="margin-top:auto;padding-top:6px;">
+        <a class="btn btn-sm" href="${b.url}" target="_blank" rel="noopener">Visit ↗</a>
+      </div>
+    </div>
+  `).join("");
+
+  const rp = `Refresh my EU Engineering Manager Relocation Radar in /Users/gurudev122/Desktop/Resume/LaTex/eu-em-dashboard:\n1. Run: python3 /Users/gurudev122/Desktop/Resume/LaTex/eu-em-dashboard/scripts/fetch_jobs.py\n2. Search the web for any newly posted European Engineering Manager or Senior Engineering Manager roles explicitly offering relocation support or visa sponsorship across Greenhouse, Ashby, Lever, JOIN.com, or company career portals.\n3. Verify each new role's relocation text and append confirmed ones to data/web_discovered.json (or pin direct URLs via --add-url), then rerun fetch_jobs.py.\n4. Summarize all newly discovered roles with company, location, salary (if listed), verbatim relocation quote, match score, and direct apply link.`;
+  document.getElementById("refreshPromptBox").textContent = rp;
+  document.getElementById("copyRefreshPrompt").onclick = () =>
+    navigator.clipboard.writeText(rp).then(() => toast("Copied refresh prompt!"));
+}
+
+function render() {
+  renderKPIs();
+  syncChips();
+  renderJobs(filterJobs());
+}
+
+// Event bindings
+document.querySelectorAll(".tab").forEach(t => {
+  t.addEventListener("click", () => {
+    ui.tab = t.dataset.tab;
+    document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === t));
+    document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + ui.tab));
+  });
+});
+document.querySelectorAll("#tierChips .chip").forEach(ch => {
+  ch.addEventListener("click", () => { ui.tier = ch.dataset.tier; render(); });
+});
+document.querySelectorAll("#levelChips .chip").forEach(ch => {
+  ch.addEventListener("click", () => { ui.level = ch.dataset.level; render(); });
+});
+document.getElementById("searchInput").addEventListener("input", e => { ui.search = e.target.value; render(); });
+document.getElementById("countryFilter").addEventListener("change", e => { ui.country = e.target.value; render(); });
+document.getElementById("modeFilter").addEventListener("change", e => { ui.mode = e.target.value; render(); });
+document.getElementById("statusFilter").addEventListener("change", e => { ui.status = e.target.value; render(); });
+document.getElementById("sortSelect").addEventListener("change", e => { ui.sort = e.target.value; render(); });
+document.getElementById("salaryOnly").addEventListener("change", e => { ui.salaryOnly = e.target.checked; render(); });
+document.getElementById("newOnly").addEventListener("change", e => { ui.newOnly = e.target.checked; render(); });
+document.getElementById("hideDismissed").addEventListener("change", e => { ui.hideDismissed = e.target.checked; render(); });
+document.getElementById("viewCardsBtn").addEventListener("click", () => { ui.view = "cards"; userState.view = "cards"; saveUserState(); render(); });
+document.getElementById("viewTableBtn").addEventListener("click", () => { ui.view = "table"; userState.view = "table"; saveUserState(); render(); });
+document.getElementById("resetBtn").addEventListener("click", () => {
+  ui = { ...ui, tier:"confirmed", level:"all", country:"all", mode:"all", status:"all", sort:"best", search:"", salaryOnly:false, newOnly:false, hideDismissed:true };
+  document.getElementById("searchInput").value = "";
+  document.getElementById("countryFilter").value = "all";
+  document.getElementById("modeFilter").value = "all";
+  document.getElementById("statusFilter").value = "all";
+  document.getElementById("sortSelect").value = "best";
+  document.getElementById("salaryOnly").checked = false;
+  document.getElementById("newOnly").checked = false;
+  document.getElementById("hideDismissed").checked = true;
+  render();
+});
+document.getElementById("sourceSearch").addEventListener("input", renderWatchlist);
+document.getElementById("atsFilter").addEventListener("change", renderWatchlist);
+
+// Export / Import state
+document.getElementById("exportBtn").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(userState, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `eu-em-radar-state-${new Date().toISOString().slice(0,10)}.json`;
+  a.click();
+  toast("Exported saved state JSON");
+});
+document.getElementById("importBtn").addEventListener("click", () => document.getElementById("importFile").click());
+document.getElementById("importFile").addEventListener("change", e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(reader.result);
+      userState = { ...userState, statuses: parsed.statuses || {}, notes: parsed.notes || {} };
+      saveUserState();
+      render();
+      toast("Imported saved statuses & notes!");
+    } catch (err) { toast("Invalid JSON file"); }
+  };
+  reader.readAsText(f);
+});
+
+initTheme();
+renderWatchlist();
+renderLinkedIn();
+render();
+</script>
+</body>
+</html>

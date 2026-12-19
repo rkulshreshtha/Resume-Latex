@@ -1,0 +1,365 @@
+{
+  "last_updated": "2026-12-19T09:20:13+00:00",
+  "scan_count": 1,
+  "jobs": {
+    "018c4df941cf": {
+      "id": "018c4df941cf",
+      "company": "Monzo",
+      "title": "Engineering Manager",
+      "level": "EM",
+      "department": "Engineering",
+      "location": "Cardiff, London or Remote (UK)",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Remote",
+      "salary": "£112,000 - £145,000",
+      "url": "https://job-boards.greenhouse.io/monzo/jobs/5018066",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "✈️ We can help you relocate to the UK",
+        "✅ We can sponsor visas"
+      ],
+      "negative_notes": [],
+      "match_score": 69,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "stakeholder",
+        "delivery",
+        "autonomous",
+        "technical leadership",
+        "engineering excellence",
+        "banking",
+        "bank",
+        "credit",
+        "trust"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 17,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "We’re waving goodbye to the complicated and confusing ways of traditional banking.",
+      "tags": [
+        "fintech",
+        "banking"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "is_new": false,
+      "closed_at": null
+    },
+    "28462c2a6ad5": {
+      "id": "28462c2a6ad5",
+      "company": "Monzo",
+      "title": "Senior Engineering Manager",
+      "level": "Senior EM",
+      "department": "Engineering",
+      "location": "Cardiff, London or Remote (UK)",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Remote",
+      "salary": "£138,000 - £175,000",
+      "url": "https://job-boards.greenhouse.io/monzo/jobs/6394676",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "✈️ We can help you relocate to the UK",
+        "✅ We can sponsor visas"
+      ],
+      "negative_notes": [],
+      "match_score": 67,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "stakeholder",
+        "delivery",
+        "autonomous",
+        "technical leadership",
+        "engineering excellence",
+        "banking",
+        "bank",
+        "credit",
+        "trust"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 12,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "We’re waving goodbye to the complicated and confusing ways of traditional banking.",
+      "tags": [
+        "fintech",
+        "banking"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "is_new": false,
+      "closed_at": null
+    },
+    "7a6063cbac3b": {
+      "id": "7a6063cbac3b",
+      "company": "Monzo",
+      "title": "Engineering Director, EU",
+      "level": "Director",
+      "department": "Engineering",
+      "location": "Barcelona; Cardiff, London or Remote (UK)",
+      "countries": [
+        "Spain",
+        "UK"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Remote",
+      "salary": "",
+      "url": "https://job-boards.greenhouse.io/monzo/jobs/8025854",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "✈️ We can help you relocate to the UK or Spain",
+        "✅ We can sponsor visas for the UK (not Spain)"
+      ],
+      "negative_notes": [],
+      "match_score": 54,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "stakeholder",
+        "delivery",
+        "technical leadership",
+        "payments",
+        "payment",
+        "banking",
+        "bank",
+        "credit",
+        "trust",
+        "risk"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 8,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "We’re waving goodbye to the complicated and confusing ways of traditional banking.",
+      "tags": [
+        "fintech",
+        "banking"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "is_new": false,
+      "closed_at": null
+    },
+    "7c33144a0f13": {
+      "id": "7c33144a0f13",
+      "company": "JOIN",
+      "title": "Engineering Manager (m/f/d)",
+      "level": "EM",
+      "department": "",
+      "location": "Berlin, Germany",
+      "countries": [
+        "Germany"
+      ],
+      "flag": "🇩🇪",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://join.com/companies/join/17037028-engineering-manager-m-f-d",
+      "source": "join.com",
+      "posted_at": "2026-05-04",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "🏠 Relocation support – Assistance with paperwork, travel, and one month of furnished accommodation."
+      ],
+      "negative_notes": [],
+      "match_score": 51,
+      "matched_keywords": [
+        "engineering manager",
+        "mentoring",
+        "hiring",
+        "cross-functional",
+        "distributed team",
+        "delivery",
+        "one-on-one",
+        "saas",
+        "graphql",
+        "platform",
+        "cloud",
+        "sql"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 12,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "JOIN helps thousands of businesses find the right people – faster, fairer, and with less friction. Our platform handles millions of candidate interactions, and our clients praise JOIN’s attention to detail and unmatched user experience.",
+      "tags": [],
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "is_new": false,
+      "closed_at": null
+    },
+    "66bf91b99a85": {
+      "id": "66bf91b99a85",
+      "company": "n8n",
+      "title": "Engineering Manager | Remote | Europe",
+      "level": "EM",
+      "department": "Engineering",
+      "location": "Germany; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+      "countries": [
+        "Germany",
+        "Norway",
+        "Estonia",
+        "Latvia",
+        "Slovenia",
+        "Netherlands",
+        "Hungary",
+        "Portugal",
+        "Poland",
+        "Serbia",
+        "Austria",
+        "Finland",
+        "Lithuania",
+        "Slovakia",
+        "Ireland",
+        "Bulgaria",
+        "Denmark",
+        "Belgium",
+        "Czechia",
+        "UK",
+        "Croatia",
+        "Spain",
+        "Greece"
+      ],
+      "flag": "🇩🇪",
+      "work_mode": "Remote",
+      "salary": "€108.6K – €149.3K • Offers Equity • Multiple Ranges",
+      "url": "https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423",
+      "source": "ashby",
+      "posted_at": "2026-10-20",
+      "tier": "visa_only",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "We can sponsor visas to Germany; for any other country, you need to have existing right to work."
+      ],
+      "negative_notes": [],
+      "match_score": 80,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "mentoring",
+        "hiring",
+        "cross-functional",
+        "stakeholder",
+        "delivery",
+        "career growth",
+        "empathy",
+        "engineering excellence",
+        "trust",
+        "financial"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 5
+      },
+      "excerpt": "n8n is the open workflow orchestration platform built for the new era of AI.",
+      "tags": [
+        "ai",
+        "automation"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "is_new": false,
+      "closed_at": null
+    },
+    "bb3014f32a46": {
+      "id": "bb3014f32a46",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Connectivity - London",
+      "level": "EM",
+      "department": "Engineering & Design - Product",
+      "location": "London, UK",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Unspecified",
+      "salary": "£255,000 — £325,000",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5309805008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "visa_only",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas!",
+        "However, we aren't able to successfully sponsor visas for every role and every candidate."
+      ],
+      "negative_notes": [],
+      "match_score": 90,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "performance management",
+        "roadmap",
+        "engineering excellence",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "compliance",
+        "identity"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "Anthropic’s mission is to create reliable, interpretable, and steerable AI systems.",
+      "tags": [
+        "ai"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "is_new": false,
+      "closed_at": null
+    }
+  }
+}

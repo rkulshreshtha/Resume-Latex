@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>EU EM Relocation Radar</title>
+<style>
+  :root {
+    --bg: #0a0f18;
+    --bg-elev: #111827;
+    --bg-card: #131c2b;
+    --bg-card-hover: #172235;
+    --bg-input: #0e1522;
+    --border: #1f2d42;
+    --border-strong: #2d405c;
+    --text: #eef2f7;
+    --text-muted: #93a4bd;
+    --text-faint: #64748b;
+    --accent: #10b981;
+    --accent-soft: rgba(16, 185, 129, 0.13);
+    --accent-border: rgba(16, 185, 129, 0.35);
+    --sky: #38bdf8;
+    --sky-soft: rgba(56, 189, 248, 0.13);
+    --sky-border: rgba(56, 189, 248, 0.35);
+    --violet: #a78bfa;
+    --violet-soft: rgba(167, 139, 250, 0.13);
+    --violet-border: rgba(167, 139, 250, 0.35);
+    --amber: #f59e0b;
+    --amber-soft: rgba(245, 158, 11, 0.12);
+    --amber-border: rgba(245, 158, 11, 0.35);
+    --rose: #fb7185;
+    --rose-soft: rgba(251, 113, 133, 0.12);
+    --shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+    --radius: 14px;
+    --radius-sm: 9px;
+  }
+
+  html[data-theme="light"] {
+    --bg: #f4f6fa;
+    --bg-elev: #ffffff;
+    --bg-card: #ffffff;
+    --bg-card-hover: #f9fbff;
+    --bg-input: #f1f5f9;
+    --border: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --text: #0f172a;
+    --text-muted: #475569;
+    --text-faint: #64748b;
+    --accent: #059669;
+    --accent-soft: rgba(5, 150, 105, 0.1);
+    --accent-border: rgba(5, 150, 105, 0.32);
+    --sky: #0284c7;
+    --sky-soft: rgba(2, 132, 199, 0.09);
+    --sky-border: rgba(2, 132, 199, 0.3);
+    --violet: #7c3aed;
+    --violet-soft: rgba(124, 58, 237, 0.09);
+    --violet-border: rgba(124, 58, 237, 0.3);
+    --amber: #d97706;
+    --amber-soft: rgba(217, 119, 6, 0.1);
+    --amber-border: rgba(217, 119, 6, 0.3);
+    --rose: #e11d48;
+    --rose-soft: rgba(225, 29, 72, 0.08);
+    --shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    line-height: 1.48;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  button, input, select, textarea { font-family: inherit; }
+
+  .container {
+    max-width: 1320px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Header */
+  header.topbar {
+    border-bottom: 1px solid var(--border);
+    background: var(--bg-elev);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+  }
+  .topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 14px 0;
+    flex-wrap: wrap;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  .brand-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: linear-gradient(135deg, #10b981, #0ea5e9);
+    display: grid;
+    place-items: center;
+    color: #fff;
+    font-weight: 800;
+    font-size: 16px;
+    box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+    flex-shrink: 0;
+  }
+  .brand h1 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+  .brand p {
+    margin: 1px 0 0;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+  .top-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .meta-pill {
+    font-size: 12px;
+    color: var(--text-muted);
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    padding: 6px 10px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .btn {
+    border: 1px solid var(--border);
+    background: var(--bg-card);
+    color: var(--text);
+    padding: 7px 12px;
+    border-radius: var(--radius-sm);
+    font-size: 12.5px;
+    font-weight: 550;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.15s, border-color 0.15s, transform 0.1s;
+    white-space: nowrap;
+  }
+  .btn:hover { background: var(--bg-card-hover); border-color: var(--border-strong); }
+  .btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #ffffff;
+  }
+  .btn-primary:hover { filter: brightness(1.06); background: var(--accent); }
+  .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 7px; }
+
+  /* Tabs */
+  .tabs {
+    display: flex;
+    gap: 4px;
+    margin-top: 2px;
+    overflow-x: auto;
+  }
+  .tab {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    color: var(--text-muted);
+    padding: 9px 14px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    white-space: nowrap;
+  }
+  .tab:hover { color: var(--text); }
+  .tab.active { color: var(--text); border-bottom-color: var(--accent); }
+  .tab .count {
+    font-size: 11px;
+    font-weight: 600;
+    padding: 1px 7px;
+    border-radius: 999px;
+    background: var(--bg-input);
+    color: var(--text-muted);
+    border: 1px solid var(--border);
+  }
+  .tab.active .count { background: var(--accent-soft); color: var(--accent); border-color: var(--accent-border); }
+
+  main { padding: 20px 0 60px; }
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  /* KPI Strip */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 12px;
+    margin-bottom: 18px;
+  }
+  .kpi {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    cursor: pointer;
+    transition: border-color 0.15s, transform 0.12s, background 0.15s;
+    text-align: left;
+  }
+  .kpi:hover { border-color: var(--border-strong); transform: translateY(-1px); }
+  .kpi.active-kpi { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent-border); }
+  .kpi-label { font-size: 11.5px; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+  .kpi-val { font-size: 28px; font-weight: 760; letter-spacing: -0.03em; margin: 4px 0 2px; }
+  .kpi-sub { font-size: 11.5px; color: var(--text-faint); }
+  .c-accent { color: var(--accent); }
+  .c-sky { color: var(--sky); }
+  .c-violet { color: var(--violet); }
+  .c-amber { color: var(--amber); }
+
+  /* Filter Toolbar */
+  .filters-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 14px;
+    margin-bottom: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .filter-row {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+  .search-wrap {
+    flex: 1 1 280px;
+    position: relative;
+  }
+  .search-wrap input {
+    width: 100%;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 9px 12px 9px 34px;
+    border-radius: var(--radius-sm);
+    font-size: 13px;
+    outline: none;
+  }
+  .search-wrap input:focus { border-color: var(--accent); }
+  .search-icon {
+    position: absolute;
+    left: 11px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--text-faint);
+    font-size: 14px;
+    pointer-events: none;
+  }
+  select.ctrl {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    color: var(--text);
+    padding: 8px 10px;
+    border-radius: var(--radius-sm);
+    font-size: 12.5px;
+    outline: none;
+    cursor: pointer;
+  }
+  select.ctrl:focus { border-color: var(--accent); }
+
+  .chip-group { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+  .chip {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 560;
+    cursor: pointer;
+    transition: all 0.14s;
+  }
+  .chip:hover { color: var(--text); border-color: var(--border-strong); }
+  .chip.active {
+    background: var(--accent-soft);
+    border-color: var(--accent-border);
+    color: var(--accent);
+  }
+  .chip.active-sky { background: var(--sky-soft); border-color: var(--sky-border); color: var(--sky); }
+  .chip.active-violet { background: var(--violet-soft); border-color: var(--violet-border); color: var(--violet); }
+  .chip.active-amber { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+
+  .toggle-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    color: var(--text-muted);
+    cursor: pointer;
+    padding: 5px 8px;
+    border-radius: 7px;
+    user-select: none;
+  }
+  .toggle-label input { accent-color: var(--accent); cursor: pointer; }
+
+  .results-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 12.5px;
+    color: var(--text-muted);
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Job Cards */
+  .jobs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(430px, 1fr));
+    gap: 14px;
+  }
+  @media (max-width: 520px) {
+    .jobs-grid { grid-template-columns: 1fr; }
+  }
+  .card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+    position: relative;
+  }
+  .card:hover { border-color: var(--border-strong); box-shadow: var(--shadow); }
+  .card.is-closed { opacity: 0.62; }
+  .card.is-dismissed { opacity: 0.5; }
+
+  .card-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .company-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    min-width: 0;
+  }
+  .avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-weight: 760;
+    font-size: 13px;
+    color: #fff;
+    flex-shrink: 0;
+    letter-spacing: 0.02em;
+  }
+  .co-meta { min-width: 0; }
+  .co-name {
+    font-weight: 680;
+    font-size: 13.5px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  .co-sub {
+    font-size: 12px;
+    color: var(--text-muted);
+    margin-top: 1px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 280px;
+  }
+
+  .score-badge {
+    min-width: 48px;
+    text-align: center;
+    padding: 5px 8px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    background: var(--bg-input);
+    flex-shrink: 0;
+  }
+  .score-badge .sv { font-size: 15px; font-weight: 780; line-height: 1.05; }
+  .score-badge .sl { font-size: 9.5px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-faint); }
+  .score-high { border-color: var(--accent-border); background: var(--accent-soft); }
+  .score-high .sv { color: var(--accent); }
+  .score-mid { border-color: var(--sky-border); background: var(--sky-soft); }
+  .score-mid .sv { color: var(--sky); }
+
+  .job-title {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: -0.015em;
+    line-height: 1.3;
+  }
+  .job-title a:hover { color: var(--accent); text-decoration: underline; }
+
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+  }
+  .badge {
+    font-size: 11px;
+    font-weight: 620;
+    padding: 3px 8px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--bg-input);
+    color: var(--text-muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+  }
+  .b-reloc-visa { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
+  .b-reloc { background: var(--sky-soft); border-color: var(--sky-border); color: var(--sky); }
+  .b-visa { background: var(--violet-soft); border-color: var(--violet-border); color: var(--violet); }
+  .b-verify { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+  .b-new { background: var(--rose-soft); border-color: rgba(251,113,133,0.4); color: var(--rose); }
+  .b-sal { color: var(--text); border-color: var(--border-strong); font-weight: 660; }
+  .b-ats { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-faint); }
+
+  .evidence-box {
+    background: var(--bg-input);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    padding: 9px 11px;
+    font-size: 12px;
+    color: var(--text);
+  }
+  .evidence-box.ev-reloc { border-left-color: var(--sky); }
+  .evidence-box.ev-visa { border-left-color: var(--violet); }
+  .evidence-box.ev-verify { border-left-color: var(--amber); }
+  .evidence-title {
+    font-size: 10.5px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-faint);
+    margin-bottom: 4px;
+  }
+  .evidence-line {
+    margin: 2px 0;
+    color: var(--text-muted);
+    word-break: break-word;
+  }
+  .neg-warn {
+    margin-top: 5px;
+    font-size: 11.5px;
+    color: var(--rose);
+  }
+
+  .kw-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+  }
+  .kw {
+    font-size: 11px;
+    color: var(--text-muted);
+    background: transparent;
+    border: 1px dashed var(--border-strong);
+    padding: 2px 7px;
+    border-radius: 6px;
+  }
+
+  .card-foot {
+    margin-top: auto;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .foot-left, .foot-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+  select.status-sel {
+    padding: 5px 8px;
+    font-size: 12px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: var(--bg-input);
+    color: var(--text);
+    cursor: pointer;
+  }
+  .status-saved { border-color: var(--sky-border) !important; color: var(--sky) !important; }
+  .status-applied { border-color: var(--accent-border) !important; color: var(--accent) !important; }
+  .status-interviewing { border-color: var(--violet-border) !important; color: var(--violet) !important; }
+
+  .notes-area {
+    display: none;
+    margin-top: 4px;
+  }
+  .notes-area.open { display: block; }
+  .notes-area textarea {
+    width: 100%;
+    min-height: 62px;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 8px 10px;
+    color: var(--text);
+    font-size: 12.5px;
+    resize: vertical;
+  }
+
+  /* Table view */
+  .table-wrap {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow-x: auto;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.8px;
+  }
+  th, td {
+    padding: 10px 12px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-faint);
+    background: var(--bg-input);
+    position: sticky;
+    top: 0;
+  }
+  tr:last-child td { border-bottom: none; }
+  tbody tr:hover { background: var(--bg-card-hover); }
+
+  /* Discovery & Watchlist cards */
+  .info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+  .info-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .info-card h3 { margin: 0; font-size: 14.5px; }
+  .info-card p { margin: 0; font-size: 12.5px; color: var(--text-muted); }
+  .callout {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--sky);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+  .callout strong { color: var(--text); }
+  pre.code-box {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 12px 14px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 12px;
+    overflow-x: auto;
+    color: var(--text);
+    white-space: pre-wrap;
+    margin: 8px 0 0;
+  }
+  .empty {
+    background: var(--bg-card);
+    border: 1px dashed var(--border-strong);
+    border-radius: var(--radius);
+    padding: 46px 20px;
+    text-align: center;
+    color: var(--text-muted);
+  }
+  .toast {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    background: var(--text);
+    color: var(--bg);
+    padding: 10px 16px;
+    border-radius: 10px;
+    font-size: 12.5px;
+    font-weight: 600;
+    box-shadow: var(--shadow);
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.2s;
+    pointer-events: none;
+    z-index: 100;
+  }
+  .toast.show { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="brand-icon">EU</div>
+        <div>
+          <h1>EU EM Relocation Radar</h1>
+          <p id="subtitle">Engineering Manager &amp; Senior EM · Relocation / Visa Sponsorship · Bengaluru → Europe</p>
+        </div>
+      </div>
+      <div class="top-actions">
+        <span class="meta-pill" id="lastUpdated">Updated —</span>
+        <button class="btn" id="themeBtn" title="Toggle theme">☀️ Light</button>
+        <button class="btn" id="exportBtn" title="Export saved statuses & notes">⬇ Export State</button>
+        <button class="btn" id="importBtn" title="Import saved statuses & notes">⬆ Import</button>
+        <input type="file" id="importFile" accept=".json" style="display:none" />
+      </div>
+    </div>
+    <nav class="tabs">
+      <button class="tab active" data-tab="jobs">Jobs Feed <span class="count" id="tabJobsCount">0</span></button>
+      <button class="tab" data-tab="watchlist">Watchlist &amp; Health <span class="count" id="tabSourcesCount">0</span></button>
+      <button class="tab" data-tab="linkedin">LinkedIn &amp; Prompts</button>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+
+  <!-- JOBS TAB -->
+  <section class="panel active" id="panel-jobs">
+    <div class="kpi-grid" id="kpiGrid"></div>
+
+    <div class="filters-box">
+      <div class="filter-row">
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="text" id="searchInput" placeholder="Search title, company, city, tech stack, or relocation quote..." />
+        </div>
+        <select class="ctrl" id="countryFilter"><option value="all">All Countries</option></select>
+        <select class="ctrl" id="modeFilter">
+          <option value="all">Any Work Mode</option>
+          <option value="Hybrid">Hybrid</option>
+          <option value="Remote">Remote</option>
+          <option value="Onsite">Onsite</option>
+        </select>
+        <select class="ctrl" id="statusFilter">
+          <option value="all">All Statuses</option>
+          <option value="unreviewed">Unreviewed</option>
+          <option value="saved">Saved</option>
+          <option value="applied">Applied</option>
+          <option value="interviewing">Interviewing</option>
+          <option value="dismissed">Dismissed</option>
+        </select>
+        <select class="ctrl" id="sortSelect">
+          <option value="best">Sort: Tier &amp; Match</option>
+          <option value="match">Sort: Highest Match</option>
+          <option value="newest">Sort: Newest Posted</option>
+          <option value="company">Sort: Company A–Z</option>
+        </select>
+      </div>
+
+      <div class="filter-row" style="justify-content:space-between;">
+        <div class="chip-group" id="tierChips">
+          <button class="chip active" data-tier="confirmed">All Confirmed</button>
+          <button class="chip" data-tier="relocation_and_visa">✈️✅ Reloc + Visa</button>
+          <button class="chip" data-tier="relocation">✈️ Relocation</button>
+          <button class="chip" data-tier="visa_only">✅ Visa Only</button>
+          <button class="chip" data-tier="verify">⚠️ Needs Verify</button>
+          <button class="chip" data-tier="closed">Closed</button>
+        </div>
+
+        <div class="chip-group" id="levelChips">
+          <button class="chip active" data-level="all">All Levels</button>
+          <button class="chip" data-level="EM">EM</button>
+          <button class="chip" data-level="Senior EM">Senior EM</button>
+          <button class="chip" data-level="leader">Head / Director</button>
+        </div>
+      </div>
+
+      <div class="filter-row" style="justify-content:space-between;">
+        <div class="chip-group">
+          <label class="toggle-label"><input type="checkbox" id="salaryOnly" /> Salary disclosed only</label>
+          <label class="toggle-label"><input type="checkbox" id="newOnly" /> New (last 3 days)</label>
+          <label class="toggle-label"><input type="checkbox" id="hideDismissed" checked /> Hide dismissed</label>
+        </div>
+        <div class="chip-group">
+          <button class="btn btn-sm" id="viewCardsBtn">Cards</button>
+          <button class="btn btn-sm" id="viewTableBtn">Table</button>
+          <button class="btn btn-sm" id="resetBtn">Reset Filters</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-bar">
+      <div id="resultsSummary">Showing 0 roles</div>
+      <div id="scanNoiseInfo"></div>
+    </div>
+
+    <div id="jobsContainer"></div>
+  </section>
+
+  <!-- WATCHLIST TAB -->
+  <section class="panel" id="panel-watchlist">
+    <div class="callout">
+      <strong>Direct ATS Monitoring (Zero Subscriptions):</strong> Every row below is queried straight from its public company ATS API or pinned career URL. Add any new company in <code>eu-em-dashboard/config/companies.json</code> or pin a single posting URL with:
+      <pre class="code-box">python3 eu-em-dashboard/scripts/fetch_jobs.py --add-url "https://join.com/..." --company "Acme" --hub "DE"
+python3 eu-em-dashboard/scripts/fetch_jobs.py</pre>
+    </div>
+    <div class="filter-row" style="margin-bottom:12px;">
+      <div class="search-wrap" style="max-width:420px;">
+        <span class="search-icon">⌕</span>
+        <input type="text" id="sourceSearch" placeholder="Filter company, ATS, or status..." />
+      </div>
+      <select class="ctrl" id="atsFilter"><option value="all">All Sources</option></select>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Company / Feed</th>
+            <th>ATS</th>
+            <th>Status</th>
+            <th>Total Postings</th>
+            <th>EU EM Roles</th>
+            <th>Confirmed Reloc/Visa</th>
+          </tr>
+        </thead>
+        <tbody id="watchlistBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- LINKEDIN & PROMPTS TAB -->
+  <section class="panel" id="panel-linkedin">
+    <div class="callout">
+      <strong>Why LinkedIn isn't auto-scraped:</strong> LinkedIn gates job listings behind login walls, rate limits, and anti-bot checks, and prohibits automated scraping. Instead, use these pre-built Boolean search links (and turn on LinkedIn's free email alert once per hub). When you spot a great posting, pin its direct company ATS link into this dashboard so it gets tracked automatically.
+    </div>
+
+    <h2 style="font-size:16px;margin:0 0 12px;">1-Click LinkedIn Boolean Searches (Past Week)</h2>
+    <div class="info-grid" id="linkedinGrid"></div>
+
+    <h2 style="font-size:16px;margin:24px 0 12px;">Quick Refresh &amp; Add-Company Prompt</h2>
+    <div class="info-card">
+      <p>Paste this into Antigravity or Gemini anytime to trigger an immediate web-discovery + ATS refresh and rebuild this dashboard:</p>
+      <pre class="code-box" id="refreshPromptBox"></pre>
+      <div style="margin-top:8px;">
+        <button class="btn btn-primary btn-sm" id="copyRefreshPrompt">Copy Refresh Prompt</button>
+      </div>
+    </div>
+
+    <h2 style="font-size:16px;margin:24px 0 12px;">Public Relocation Boards (Cross-Check Without Paying)</h2>
+    <div class="info-grid" id="boardsGrid"></div>
+  </section>
+
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const DATA = __DASHBOARD_DATA__;
+const STORE_KEY = "eu_em_reloc_radar_v1";
+
+let userState = loadUserState();
+let ui = {
+  tab: "jobs",
+  tier: "confirmed",
+  level: "all",
+  country: "all",
+  mode: "all",
+  status: "all",
+  sort: "best",
+  search: "",
+  salaryOnly: false,
+  newOnly: false,
+  hideDismissed: true,
+  view: userState.view || "cards",
+};
+
+function loadUserState() {
+  try {
+    const raw = localStorage.getItem(STORE_KEY);
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      return { statuses: parsed.statuses || {}, notes: parsed.notes || {}, theme: parsed.theme || "dark", view: parsed.view || "cards" };
+    }
+  } catch (e) {}
+  return { statuses: {}, notes: {}, theme: "dark", view: "cards" };
+}
+function saveUserState() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(userState)); } catch (e) {}
+}
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toast._t);
+  toast._t = setTimeout(() => el.classList.remove("show"), 2200);
+}
+function esc(str) {
+  return String(str ?? "").replace(/[&<>"']/g, s => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[s]));
+}
+function avatarColor(name) {
+  const palette = ["#0ea5e9","#10b981","#6366f1","#8b5cf6","#ec4899","#f59e0b","#14b8a6","#3b82f6","#ef4444","#84cc16"];
+  let h = 0;
+  for (let i = 0; i < name.length; i++) h = (h * 31 + name.charCodeAt(i)) | 0;
+  return palette[Math.abs(h) % palette.length];
+}
+function initials(name) {
+  const parts = String(name || "?").trim().split(/\s+/);
+  return (parts.length >= 2 ? parts[0][0] + parts[1][0] : parts[0].slice(0, 2)).toUpperCase();
+}
+function tierMeta(tier) {
+  return {
+    relocation_and_visa: { label: "✈️✅ Reloc + Visa", cls: "b-reloc-visa", evCls: "", rank: 4 },
+    relocation:          { label: "✈️ Relocation",    cls: "b-reloc",      evCls: "ev-reloc", rank: 3 },
+    visa_only:           { label: "✅ Visa Sponsor",   cls: "b-visa",       evCls: "ev-visa", rank: 2 },
+    verify:              { label: "⚠️ Needs Verify",   cls: "b-verify",     evCls: "ev-verify", rank: 1 },
+  }[tier] || { label: tier, cls: "", evCls: "", rank: 0 };
+}
+function isConfirmed(j) {
+  return j.tier === "relocation_and_visa" || j.tier === "relocation" || j.tier === "visa_only";
+}
+
+function getJobStatus(id) {
+  return userState.statuses[id] || "unreviewed";
+}
+
+function initTheme() {
+  document.documentElement.setAttribute("data-theme", userState.theme || "dark");
+  document.getElementById("themeBtn").textContent = userState.theme === "light" ? "🌙 Dark" : "☀️ Light";
+}
+document.getElementById("themeBtn").addEventListener("click", () => {
+  userState.theme = userState.theme === "light" ? "dark" : "light";
+  saveUserState();
+  initTheme();
+});
+
+// Header metadata
+const m = DATA.meta || {};
+document.getElementById("lastUpdated").textContent = `Updated ${m.generated_ist || m.generated_at || "—"} · Scan #${m.scan_count || 1}`;
+document.getElementById("scanNoiseInfo").textContent =
+  `${m.companies_ok || 0}/${m.companies_scanned || 0} sources OK · ${(m.total_raw_jobs || 0).toLocaleString()} scanned · ${m.rejected_no_reloc || 0} EU EM roles filtered out (no reloc/visa)`;
+document.getElementById("tabSourcesCount").textContent = (DATA.sources || []).length;
+
+// Country dropdown
+const countryCounts = {};
+(DATA.jobs || []).filter(j => j.status === "active").forEach(j => {
+  (j.countries || []).forEach(c => { countryCounts[c] = (countryCounts[c] || 0) + 1; });
+});
+const countrySel = document.getElementById("countryFilter");
+Object.entries(countryCounts).sort((a, b) => b[1] - a[1]).forEach(([c, cnt]) => {
+  const opt = document.createElement("option");
+  opt.value = c;
+  opt.textContent = `${c} (${cnt})`;
+  countrySel.appendChild(opt);
+});
+
+// ATS dropdown
+const atsSet = new Set((DATA.sources || []).map(s => s.ats));
+const atsSel = document.getElementById("atsFilter");
+[...atsSet].sort().forEach(a => {
+  const opt = document.createElement("option");
+  opt.value = a;
+  opt.textContent = a;
+  atsSel.appendChild(opt);
+});
+
+// Render KPIs
+function renderKPIs() {
+  const active = (DATA.jobs || []).filter(j => j.status === "active");
+  const rv = active.filter(j => j.tier === "relocation_and_visa").length;
+  const rOnly = active.filter(j => j.tier === "relocation").length;
+  const vOnly = active.filter(j => j.tier === "visa_only").length;
+  const newCnt = active.filter(j => isConfirmed(j) && j.is_new).length;
+  const savedCnt = active.filter(j => ["saved","applied","interviewing"].includes(getJobStatus(j.id))).length;
+  const countries = new Set(active.filter(isConfirmed).flatMap(j => j.countries || [])).size;
+
+  const cards = [
+    { label: "Reloc + Visa", val: rv, sub: "Explicit dual support", cls: "c-accent", action: () => setTier("relocation_and_visa"), active: ui.tier === "relocation_and_visa" },
+    { label: "Relocation Support", val: rOnly, sub: "Moving / housing / help", cls: "c-sky", action: () => setTier("relocation"), active: ui.tier === "relocation" },
+    { label: "Visa Sponsorship", val: vOnly, sub: "Work permit / Blue Card", cls: "c-violet", action: () => setTier("visa_only"), active: ui.tier === "visa_only" },
+    { label: "New Roles", val: newCnt, sub: "Seen in last 3 days", cls: "c-amber", action: () => { ui.tier = "confirmed"; ui.newOnly = true; document.getElementById("newOnly").checked = true; syncChips(); render(); }, active: ui.newOnly },
+    { label: "Countries", val: countries, sub: "Confirmed hubs covered", cls: "", action: () => setTier("confirmed"), active: false },
+    { label: "Tracked", val: savedCnt, sub: "Saved / Applied / Interview", cls: "c-sky", action: () => { ui.tier = "confirmed"; ui.status = "all"; ui.hideDismissed = true; syncChips(); render(); }, active: false },
+  ];
+  const grid = document.getElementById("kpiGrid");
+  grid.innerHTML = "";
+  cards.forEach(c => {
+    const btn = document.createElement("button");
+    btn.className = "kpi" + (c.active ? " active-kpi" : "");
+    btn.innerHTML = `<div class="kpi-label">${esc(c.label)}</div><div class="kpi-val ${c.cls}">${c.val}</div><div class="kpi-sub">${esc(c.sub)}</div>`;
+    btn.addEventListener("click", c.action);
+    grid.appendChild(btn);
+  });
+  document.getElementById("tabJobsCount").textContent = rv + rOnly + vOnly;
+}
+
+function setTier(t) {
+  ui.tier = t;
+  ui.newOnly = false;
+  document.getElementById("newOnly").checked = false;
+  syncChips();
+  render();
+}
+
+function syncChips() {
+  document.querySelectorAll("#tierChips .chip").forEach(ch => {
+    ch.classList.remove("active","active-sky","active-violet","active-amber");
+    if (ch.dataset.tier === ui.tier) {
+      if (ui.tier === "relocation") ch.classList.add("active-sky");
+      else if (ui.tier === "visa_only") ch.classList.add("active-violet");
+      else if (ui.tier === "verify") ch.classList.add("active-amber");
+      else ch.classList.add("active");
+    }
+  });
+  document.querySelectorAll("#levelChips .chip").forEach(ch => {
+    ch.classList.toggle("active", ch.dataset.level === ui.level);
+  });
+  document.getElementById("viewCardsBtn").classList.toggle("btn-primary", ui.view === "cards");
+  document.getElementById("viewTableBtn").classList.toggle("btn-primary", ui.view === "table");
+}
+
+function filterJobs() {
+  const q = ui.search.trim().toLowerCase();
+  return (DATA.jobs || []).filter(j => {
+    // Active vs Closed
+    if (ui.tier === "closed") {
+      if (j.status !== "closed") return false;
+    } else {
+      if (j.status !== "active") return false;
+      if (ui.tier === "confirmed" && !isConfirmed(j)) return false;
+      if (["relocation_and_visa","relocation","visa_only","verify"].includes(ui.tier) && j.tier !== ui.tier) return false;
+    }
+    if (ui.level === "EM" && j.level !== "EM") return false;
+    if (ui.level === "Senior EM" && j.level !== "Senior EM") return false;
+    if (ui.level === "leader" && !["Head of Eng","Director"].includes(j.level)) return false;
+    if (ui.country !== "all" && !(j.countries || []).includes(ui.country)) return false;
+    if (ui.mode !== "all" && j.work_mode !== ui.mode) return false;
+
+    const st = getJobStatus(j.id);
+    if (ui.hideDismissed && st === "dismissed" && ui.status !== "dismissed") return false;
+    if (ui.status !== "all" && st !== ui.status) return false;
+
+    if (ui.salaryOnly && !j.salary) return false;
+    if (ui.newOnly && !j.is_new) return false;
+
+    if (q) {
+      const hay = [
+        j.title, j.company, j.location, (j.countries || []).join(" "),
+        (j.evidence || []).join(" "), (j.matched_keywords || []).join(" "),
+        (j.tags || []).join(" "), j.excerpt, j.salary, userState.notes[j.id] || ""
+      ].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }).sort((a, b) => {
+    if (ui.sort === "match") return (b.match_score || 0) - (a.match_score || 0);
+    if (ui.sort === "company") return String(a.company).localeCompare(String(b.company));
+    if (ui.sort === "newest") return String(b.posted_at || b.first_seen || "").localeCompare(String(a.posted_at || a.first_seen || ""));
+    const ra = tierMeta(a.tier).rank, rb = tierMeta(b.tier).rank;
+    if (rb !== ra) return rb - ra;
+    if ((b.match_score || 0) !== (a.match_score || 0)) return (b.match_score || 0) - (a.match_score || 0);
+    return String(b.posted_at || b.first_seen || "").localeCompare(String(a.posted_at || a.first_seen || ""));
+  });
+}
+
+function makeTailorPrompt(j) {
+  return `Tailor my 2-page Engineering Manager LaTeX CV (${m.source_resume || "rkulshreshtha_resume_EM_2page.tex"}) for this role:\n- Company: ${j.company}\n- Role: ${j.title}\n- Location: ${j.location}\n- URL: ${j.url}\n- Relocation evidence: ${(j.evidence || []).join(" | ")}\n- Focus keywords matched: ${(j.matched_keywords || []).join(", ")}\nKeep all facts strictly truthful to my master CV (rkulshreshtha_resume.tex), highlight relocation readiness from Bengaluru, India, and output a new .tex file + summary of changes.`;
+}
+
+function renderJobs(list) {
+  const container = document.getElementById("jobsContainer");
+  document.getElementById("resultsSummary").textContent = `Showing ${list.length} role${list.length === 1 ? "" : "s"}`;
+
+  if (!list.length) {
+    container.innerHTML = `<div class="empty"><strong>No roles match your current filters.</strong><br/>Try switching to <em>Needs Verify</em>, clearing country/search filters, or running a fresh scan.</div>`;
+    return;
+  }
+
+  if (ui.view === "table") {
+    let rows = list.map(j => {
+      const tm = tierMeta(j.tier);
+      const st = getJobStatus(j.id);
+      const ev = (j.evidence || [])[0] || "";
+      return `<tr>
+        <td><strong>${esc(j.company)}</strong><div style="font-size:11px;color:var(--text-faint)">${esc(j.source)}</div></td>
+        <td><a href="${esc(j.url)}" target="_blank" rel="noopener"><strong>${esc(j.title)}</strong></a>
+            <div style="font-size:11.5px;color:var(--text-muted);margin-top:2px;">${esc(j.level)}${j.salary ? " · " + esc(j.salary) : ""}</div></td>
+        <td>${esc(j.flag)} ${esc(j.location)}<div style="font-size:11px;color:var(--text-faint)">${esc(j.work_mode)}</div></td>
+        <td><span class="badge ${tm.cls}">${esc(tm.label)}</span>
+            <div style="font-size:11px;color:var(--text-muted);margin-top:3px;max-width:290px;">${esc(ev.slice(0, 120))}${ev.length > 120 ? "…" : ""}</div></td>
+        <td><strong>${j.match_score || 0}%</strong></td>
+        <td style="white-space:nowrap;">${esc(j.posted_at || j.first_seen || "—")}</td>
+        <td style="white-space:nowrap;">
+          <select class="status-sel ${st !== "unreviewed" ? "status-" + st : ""}" data-status-id="${esc(j.id)}">
+            ${["unreviewed","saved","applied","interviewing","dismissed"].map(o => `<option value="${o}" ${st===o?"selected":""}>${o[0].toUpperCase()+o.slice(1)}</option>`).join("")}
+          </select>
+        </td>
+        <td style="white-space:nowrap;"><a class="btn btn-primary btn-sm" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a></td>
+      </tr>`;
+    }).join("");
+    container.innerHTML = `<div class="table-wrap"><table><thead><tr>
+      <th>Company</th><th>Role</th><th>Location</th><th>Relocation / Visa Evidence</th><th>Match</th><th>Updated</th><th>Status</th><th>Link</th>
+    </tr></thead><tbody>${rows}</tbody></table></div>`;
+    wireStatusSelects(container);
+    return;
+  }
+
+  const grid = document.createElement("div");
+  grid.className = "jobs-grid";
+  list.forEach(j => {
+    const tm = tierMeta(j.tier);
+    const st = getJobStatus(j.id);
+    const note = userState.notes[j.id] || "";
+    const scoreCls = (j.match_score || 0) >= 70 ? "score-high" : ((j.match_score || 0) >= 48 ? "score-mid" : "");
+    const bdTitle = Object.entries(j.score_breakdown || {}).map(([k, v]) => `${k}: ${v}`).join("\n");
+
+    const card = document.createElement("article");
+    card.className = "card" + (j.status === "closed" ? " is-closed" : "") + (st === "dismissed" ? " is-dismissed" : "");
+    card.innerHTML = `
+      <div class="card-head">
+        <div class="company-row">
+          <div class="avatar" style="background:${avatarColor(j.company)}">${esc(initials(j.company))}</div>
+          <div class="co-meta">
+            <div class="co-name">${esc(j.company)} <span class="badge b-ats">${esc(j.source)}</span>${j.is_new ? '<span class="badge b-new">NEW</span>' : ''}</div>
+            <div class="co-sub" title="${esc(j.location)}">${esc(j.flag)} ${esc(j.location)}</div>
+          </div>
+        </div>
+        <div class="score-badge ${scoreCls}" title="${esc(bdTitle)}">
+          <div class="sv">${j.match_score || 0}%</div>
+          <div class="sl">Match</div>
+        </div>
+      </div>
+
+      <h3 class="job-title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
+
+      <div class="badges">
+        <span class="badge ${tm.cls}">${esc(tm.label)}</span>
+        <span class="badge">${esc(j.level)}</span>
+        ${j.work_mode && j.work_mode !== "Unspecified" ? `<span class="badge">${esc(j.work_mode)}</span>` : ""}
+        ${j.salary ? `<span class="badge b-sal">💰 ${esc(j.salary)}</span>` : ""}
+        ${j.posted_at ? `<span class="badge">📅 ${esc(j.posted_at)}</span>` : (j.first_seen ? `<span class="badge">Seen ${esc(j.first_seen)}</span>` : "")}
+      </div>
+
+      <div class="evidence-box ${tm.evCls}">
+        <div class="evidence-title">Verbatim JD Evidence</div>
+        ${(j.evidence || []).map(line => `<div class="evidence-line">“${esc(line)}”</div>`).join("") || `<div class="evidence-line">No quote extracted.</div>`}
+        ${(j.negative_notes || []).length ? `<div class="neg-warn">⚠️ Note also check: ${esc(j.negative_notes[0])}</div>` : ""}
+      </div>
+
+      ${(j.matched_keywords || []).length ? `<div class="kw-row">${j.matched_keywords.slice(0, 8).map(k => `<span class="kw">${esc(k)}</span>`).join("")}</div>` : ""}
+
+      <div class="notes-area ${note ? "open" : ""}" data-notes-wrap="${esc(j.id)}">
+        <textarea placeholder="Personal notes (hiring manager, referral, interview stage, compensation details)..." data-note-id="${esc(j.id)}">${esc(note)}</textarea>
+      </div>
+
+      <div class="card-foot">
+        <div class="foot-left">
+          <select class="status-sel ${st !== "unreviewed" ? "status-" + st : ""}" data-status-id="${esc(j.id)}">
+            ${["unreviewed","saved","applied","interviewing","dismissed"].map(o => `<option value="${o}" ${st===o?"selected":""}>${o[0].toUpperCase()+o.slice(1)}</option>`).join("")}
+          </select>
+          <button class="btn btn-sm" data-toggle-note="${esc(j.id)}">📝 Note</button>
+          <button class="btn btn-sm" data-copy-prompt="${esc(j.id)}" title="Copy tailored LaTeX CV prompt">📋 CV Prompt</button>
+        </div>
+        <div class="foot-right">
+          <a class="btn btn-primary btn-sm" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a>
+        </div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+  container.innerHTML = "";
+  container.appendChild(grid);
+  wireStatusSelects(container);
+
+  container.querySelectorAll("[data-toggle-note]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const wrap = container.querySelector(`[data-notes-wrap="${CSS.escape(btn.dataset.toggleNote)}"]`);
+      wrap.classList.toggle("open");
+      if (wrap.classList.contains("open")) wrap.querySelector("textarea").focus();
+    });
+  });
+  container.querySelectorAll("[data-note-id]").forEach(ta => {
+    ta.addEventListener("input", () => {
+      userState.notes[ta.dataset.noteId] = ta.value;
+      saveUserState();
+    });
+  });
+  container.querySelectorAll("[data-copy-prompt]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const j = (DATA.jobs || []).find(x => x.id === btn.dataset.copyPrompt);
+      if (!j) return;
+      navigator.clipboard.writeText(makeTailorPrompt(j)).then(() => toast("Copied tailored CV prompt!"));
+    });
+  });
+}
+
+function wireStatusSelects(root) {
+  root.querySelectorAll("[data-status-id]").forEach(sel => {
+    sel.addEventListener("change", () => {
+      const id = sel.dataset.statusId;
+      userState.statuses[id] = sel.value;
+      saveUserState();
+      render();
+    });
+  });
+}
+
+function renderWatchlist() {
+  const q = (document.getElementById("sourceSearch").value || "").toLowerCase();
+  const ats = document.getElementById("atsFilter").value;
+  const rows = (DATA.sources || []).filter(s => {
+    if (ats !== "all" && s.ats !== ats) return false;
+    if (q && !`${s.company} ${s.ats} ${s.slug} ${s.status}`.toLowerCase().includes(q)) return false;
+    return true;
+  });
+  document.getElementById("watchlistBody").innerHTML = rows.map(s => {
+    const ok = s.status === "ok";
+    const badgeCls = ok ? "b-reloc-visa" : (s.status === "disabled" ? "" : "b-new");
+    return `<tr>
+      <td><strong>${esc(s.company)}</strong><div style="font-size:11px;color:var(--text-faint);max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(s.slug)}</div></td>
+      <td><span class="badge b-ats">${esc(s.ats)}</span></td>
+      <td><span class="badge ${badgeCls}">${esc(s.status)}</span></td>
+      <td>${(s.total_jobs || 0).toLocaleString()}</td>
+      <td>${s.eu_em_jobs || 0}</td>
+      <td><strong>${s.confirmed_reloc || 0}</strong></td>
+    </tr>`;
+  }).join("");
+}
+
+function renderLinkedIn() {
+  const hubs = [
+    { name: "🇪🇺 All Europe (EM / Senior EM)", desc: "EU-wide relocation + visa sponsorship posted in the past week.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa sponsorship")', loc: "European Union" },
+    { name: "🇬🇧 London / UK", desc: "Skilled Worker visa + relocation roles in UK fintech & SaaS.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "sponsor visas" OR "visa sponsorship")', loc: "United Kingdom" },
+    { name: "🇩🇪 Berlin / Munich", desc: "EU Blue Card & relocation packages in Germany.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa" OR "Blue Card")', loc: "Germany" },
+    { name: "🇳🇱 Amsterdam / Netherlands", desc: "IND sponsor / Highly Skilled Migrant & 30% ruling roles.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa sponsorship" OR "30% ruling")', loc: "Netherlands" },
+    { name: "🇸🇪 Stockholm / Sweden", desc: "Nordic scale-ups hiring internationally.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa")', loc: "Sweden" },
+    { name: "🇮🇪 Dublin / Ireland", desc: "Critical Skills Employment Permit hubs.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa sponsorship" OR "Critical Skills")', loc: "Ireland" },
+    { name: "🇪🇸 Barcelona / Madrid", desc: "Fast-growing Spanish product engineering hubs.", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa")', loc: "Spain" },
+    { name: "🇨🇭 Zurich / Switzerland", desc: "High-comp engineering hubs (more selective on non-EU permits).", q: '("Engineering Manager" OR "Senior Engineering Manager") AND ("relocation" OR "visa")', loc: "Switzerland" },
+  ];
+  document.getElementById("linkedinGrid").innerHTML = hubs.map(h => {
+    const url = `https://www.linkedin.com/jobs/search/?keywords=${encodeURIComponent(h.q)}&location=${encodeURIComponent(h.loc)}&f_TPR=r604800&sortBy=DD`;
+    return `<div class="info-card">
+      <h3>${esc(h.name)}</h3>
+      <p>${esc(h.desc)}</p>
+      <div style="margin-top:auto;padding-top:6px;">
+        <a class="btn btn-primary btn-sm" href="${url}" target="_blank" rel="noopener">Open LinkedIn Search ↗</a>
+      </div>
+    </div>`;
+  }).join("");
+
+  const boards = [
+    { name: "Wellfound (Startups w/ Visa)", url: "https://wellfound.com/jobs", desc: "Filter by Engineering Manager + Europe + Visa Sponsorship." },
+    { name: "Arbeitnow (Free EU Feed)", url: "https://www.arbeitnow.com/", desc: "Already auto-scanned by fetch_jobs.py (pages 1–5)." },
+    { name: "Next Level Jobs EU", url: "https://nextleveljobs.eu/", desc: "High-salary €100k+ EU EM / Head of Eng listings." },
+    { name: "Relocate.me (Reference)", url: "https://relocate.me/search?query=Engineering+Manager", desc: "Cross-check public titles, then find the direct ATS URL to apply free." },
+  ];
+  document.getElementById("boardsGrid").innerHTML = boards.map(b => `
+    <div class="info-card">
+      <h3>${esc(b.name)}</h3>
+      <p>${esc(b.desc)}</p>
+      <div style="margin-top:auto;padding-top:6px;">
+        <a class="btn btn-sm" href="${b.url}" target="_blank" rel="noopener">Visit ↗</a>
+      </div>
+    </div>
+  `).join("");
+
+  const rp = `Refresh my EU Engineering Manager Relocation Radar in /Users/gurudev122/Desktop/Resume/LaTex/eu-em-dashboard:\n1. Run: python3 /Users/gurudev122/Desktop/Resume/LaTex/eu-em-dashboard/scripts/fetch_jobs.py\n2. Search the web for any newly posted European Engineering Manager or Senior Engineering Manager roles explicitly offering relocation support or visa sponsorship across Greenhouse, Ashby, Lever, JOIN.com, or company career portals.\n3. Verify each new role's relocation text and append confirmed ones to data/web_discovered.json (or pin direct URLs via --add-url), then rerun fetch_jobs.py.\n4. Summarize all newly discovered roles with company, location, salary (if listed), verbatim relocation quote, match score, and direct apply link.`;
+  document.getElementById("refreshPromptBox").textContent = rp;
+  document.getElementById("copyRefreshPrompt").onclick = () =>
+    navigator.clipboard.writeText(rp).then(() => toast("Copied refresh prompt!"));
+}
+
+function render() {
+  renderKPIs();
+  syncChips();
+  renderJobs(filterJobs());
+}
+
+// Event bindings
+document.querySelectorAll(".tab").forEach(t => {
+  t.addEventListener("click", () => {
+    ui.tab = t.dataset.tab;
+    document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === t));
+    document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + ui.tab));
+  });
+});
+document.querySelectorAll("#tierChips .chip").forEach(ch => {
+  ch.addEventListener("click", () => { ui.tier = ch.dataset.tier; render(); });
+});
+document.querySelectorAll("#levelChips .chip").forEach(ch => {
+  ch.addEventListener("click", () => { ui.level = ch.dataset.level; render(); });
+});
+document.getElementById("searchInput").addEventListener("input", e => { ui.search = e.target.value; render(); });
+document.getElementById("countryFilter").addEventListener("change", e => { ui.country = e.target.value; render(); });
+document.getElementById("modeFilter").addEventListener("change", e => { ui.mode = e.target.value; render(); });
+document.getElementById("statusFilter").addEventListener("change", e => { ui.status = e.target.value; render(); });
+document.getElementById("sortSelect").addEventListener("change", e => { ui.sort = e.target.value; render(); });
+document.getElementById("salaryOnly").addEventListener("change", e => { ui.salaryOnly = e.target.checked; render(); });
+document.getElementById("newOnly").addEventListener("change", e => { ui.newOnly = e.target.checked; render(); });
+document.getElementById("hideDismissed").addEventListener("change", e => { ui.hideDismissed = e.target.checked; render(); });
+document.getElementById("viewCardsBtn").addEventListener("click", () => { ui.view = "cards"; userState.view = "cards"; saveUserState(); render(); });
+document.getElementById("viewTableBtn").addEventListener("click", () => { ui.view = "table"; userState.view = "table"; saveUserState(); render(); });
+document.getElementById("resetBtn").addEventListener("click", () => {
+  ui = { ...ui, tier:"confirmed", level:"all", country:"all", mode:"all", status:"all", sort:"best", search:"", salaryOnly:false, newOnly:false, hideDismissed:true };
+  document.getElementById("searchInput").value = "";
+  document.getElementById("countryFilter").value = "all";
+  document.getElementById("modeFilter").value = "all";
+  document.getElementById("statusFilter").value = "all";
+  document.getElementById("sortSelect").value = "best";
+  document.getElementById("salaryOnly").checked = false;
+  document.getElementById("newOnly").checked = false;
+  document.getElementById("hideDismissed").checked = true;
+  render();
+});
+document.getElementById("sourceSearch").addEventListener("input", renderWatchlist);
+document.getElementById("atsFilter").addEventListener("change", renderWatchlist);
+
+// Export / Import state
+document.getElementById("exportBtn").addEventListener("click", () => {
+  const blob = new Blob([JSON.stringify(userState, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = `eu-em-radar-state-${new Date().toISOString().slice(0,10)}.json`;
+  a.click();
+  toast("Exported saved state JSON");
+});
+document.getElementById("importBtn").addEventListener("click", () => document.getElementById("importFile").click());
+document.getElementById("importFile").addEventListener("change", e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  const reader = new FileReader();
+  reader.onload = () => {
+    try {
+      const parsed = JSON.parse(reader.result);
+      userState = { ...userState, statuses: parsed.statuses || {}, notes: parsed.notes || {} };
+      saveUserState();
+      render();
+      toast("Imported saved statuses & notes!");
+    } catch (err) { toast("Invalid JSON file"); }
+  };
+  reader.readAsText(f);
+});
+
+initTheme();
+renderWatchlist();
+renderLinkedIn();
+render();
+</script>
+</body>
+</html>
