@@ -1,0 +1,223 @@
+%% =====================================================================
+%%  RAJAT KULSHRESHTHA - CV (2 pages) tailored for Engineering Manager,
+%%  Germany
+%%  Build with XeLaTeX or Tectonic:  tectonic rkulshreshtha_resume_EM_2page_HnM.tex
+%%  Uses Arial when installed, otherwise the metric-compatible Liberation Sans.
+%% =====================================================================
+\documentclass[10pt,a4paper]{article}
+
+%% ---- Fonts (single column, standard font, clean text layer for ATS) ----
+\usepackage{fontspec}
+\IfFontExistsTF{Arial}{%
+  \setmainfont{Arial}[Ligatures=NoCommon]%
+  \setsansfont{Arial}[Ligatures=NoCommon]}{%
+  \setmainfont{Liberation Sans}[Ligatures=NoCommon]%
+  \setsansfont{Liberation Sans}[Ligatures=NoCommon]}
+\renewcommand{\familydefault}{\sfdefault}
+
+\usepackage[a4paper,left=0.65in,right=0.65in,top=0.52in,bottom=0.48in]{geometry}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage[hidelinks,
+            pdftitle={Rajat Kulshreshtha - Engineering Manager CV},
+            pdfauthor={Rajat Kulshreshtha},
+            pdfsubject={Engineering Manager - Germany}]{hyperref}
+
+\definecolor{rolecolor}{HTML}{2B579A}
+
+%% ---- Typography ----
+\renewcommand{\normalsize}{\fontsize{10}{12.0}\selectfont}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\raggedright
+\raggedbottom
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\setlength{\emergencystretch}{3em}
+
+\setlist[itemize]{label=\textbullet,leftmargin=12pt,labelsep=5pt,
+                  itemsep=1.1pt,parsep=0pt,topsep=1.1pt,partopsep=0pt}
+
+%% ---- Macros ----
+\newcommand{\bd}[1]{\textbf{#1}}
+
+% Section heading: bold caps, left aligned, thin rule
+\newcommand{\sect}[1]{%
+  \par\vspace{7.5pt}%
+  {\bfseries\fontsize{10.8}{12.5}\selectfont #1}\par\nointerlineskip
+  \vspace{1.5pt}\noindent\rule{\linewidth}{0.6pt}\par\vspace{4pt}}
+
+% \company{Name}{Location}{Total dates}
+\newcommand{\company}[3]{%
+  \par\vspace{1pt}\noindent\textbf{#1}, #2\hfill\textbf{#3}\par\nopagebreak}
+
+% \role{Title}{Dates}
+\newcommand{\role}[2]{%
+  \par\vspace{4.5pt}\noindent\textcolor{rolecolor}{\textbf{\textit{#1}}}\hfill
+  \textcolor{rolecolor}{\textit{#2}}\par\nopagebreak}
+
+% Group label inside a role
+\newcommand{\subhead}[1]{%
+  \par\vspace{3.8pt}\noindent\textcolor{rolecolor}{\textbf{#1}}\par\nopagebreak\vspace{0.5pt}}
+
+%% =====================================================================
+\begin{document}
+\normalsize
+
+%% ---- HEADER ----
+\centerline{\bfseries\fontsize{17}{19}\selectfont RAJAT KULSHRESHTHA}
+\vspace{2pt}
+\centerline{\bfseries\fontsize{11}{13}\selectfont Engineering Manager}
+\vspace{3pt}
+\centerline{Bengaluru, India (open to relocate to Germany) \,|\, +91 9207179678 \,|\,
+  \href{mailto:rajatk171993@gmail.com}{rajatk171993@gmail.com}}
+\vspace{1.5pt}
+\centerline{\href{https://www.linkedin.com/in/rajat-kulshreshtha-a598434b/}{linkedin.com/in/rajat-kulshreshtha-a598434b}}
+
+%% ---- SUMMARY ----
+\sect{SUMMARY}
+Engineering Manager with 11+ years at PayPal owning \bd{technical execution, delivery quality, roadmap
+and operational excellence} for high-scale global platforms. Directly led \bd{10+ engineers} (30+
+across a full-stack product model) and \bd{cross-geo distributed teams} across frontend, backend,
+mobile and QA at \bd{99.995\% availability with zero P0/P1s}. Hands-on in Java, Spring Boot and
+microservices, with deep strengths in \bd{scalable architecture, technical-debt modernisation,
+security \& compliance, CI/CD, observability} and \bd{financial/ROI discipline}. Partners with
+Product Managers, executives and external partners on trade-offs and outcomes; builds high-performing
+teams through coaching and hiring. Led \bd{AI-assisted SDLC automation} (Claude) and received the
+\bd{PayPal Trailblazer Award} (Innovation Architect, 2025).
+
+%% ---- CORE SKILLS ----
+\sect{CORE SKILLS}
+\textbf{Leadership:} Engineering management, people coaching and mentoring, hiring and performance
+management, cross-geo distributed team leadership (frontend, backend, mobile, QA), Product and
+stakeholder partnership, roadmap and OKR ownership, financial/budget acumen and ROI prioritisation,
+external partner and vendor collaboration, agile continuous improvement, navigating ambiguity.\par\vspace{2pt}
+\textbf{Engineering:} End-to-end development, system architecture and scalable design, microservices,
+REST and GraphQL APIs, technical-debt management and legacy modernisation, security and regulatory
+compliance, monitoring, alerting, incident management and operational reliability, CI/CD and DevOps
+automation, data-driven trade-offs, AI-assisted and agentic engineering.\par\vspace{2pt}
+\textbf{Technology:} Java, Spring Boot, Kafka, SQL, Docker, Jenkins (CI/CD), Git, Datadog, Splunk,
+OpenAPI/Swagger, JUnit, TestNG, Claude.
+
+%% ---- EXPERIENCE ----
+\sect{EXPERIENCE}
+\company{PayPal India Private Limited}{Bengaluru, India}{Jul 2015 -- Sep 2026}
+
+\role{Manager, Software Development (Engineering Manager), Activity Services}{Jul 2022 -- Sep 2026}
+\begin{itemize}
+\item \bd{Directly managed 10+ engineers} (4+ years) and led 30+ engineers in an end-to-end
+  full-stack product model, delivering \bd{90+ product, 25+ strategic, 35+ security} and 10+
+  tech-excellence and innovation initiatives. Owned global transaction listing, search and details
+  APIs across PayPal UX, powering \bd{32\%+ in-app and 27\%+ email engagement}.
+\end{itemize}
+
+\subhead{Scalable architecture, technical-debt modernisation and automation}
+\begin{itemize}
+\item \bd{Modernised 7 externalised legacy APIs} (15+ years old, 30M+ daily merchant queries) to Java
+  using AI with \bd{zero P0/P1 impact}: cut 99.99\% failures, eliminated 60M insecure data
+  retrievals/day and removed \bd{90\% Op-ex}, achieving a 50\% SDLC productivity uplift.
+\item Re-architected a \bd{Tier-1 system} for \bd{8x throughput, USD 300K+/year savings}, 450+ fewer
+  VMs, 50\% lower latency and CPU, and 90\% fewer GC executions/hour; built a plug-and-play shadow
+  framework for low-risk re-architecture and introduced distributed caching that removed
+  \bd{2.75B outbound calls/day} and freed 1K+ VMs.
+\item Led \bd{AI-assisted engineering} across the org: established innovation governance to prevent
+  duplicate work and created a shared context layer (``LLM Wiki'': repo conventions, coding
+  standards, architecture rules) plus an \bd{agentic SDLC workflow with Claude} (architecture,
+  feature dev, PR review from Jira), delivering \bd{30\%+ faster requirements-to-review}.
+\item Shipped \bd{AI-enabled engineering \& ops tools}: a domain-support Slack bot (\bd{60\% less
+  developer time}, \bd{70\% shorter wait} across cross-geo teams); automated \bd{Datadog and Splunk
+  alert triage} analysing deviations against code, rollouts and downstream dependencies; a Jira agent
+  turning planning docs into stories (\bd{40\%+ less effort}); and a weekly kudos/growth Slack bot.
+\end{itemize}
+
+\subhead{Cross-geo delivery, product partnership and financial governance}
+\begin{itemize}
+\item Led \bd{13 cross-geo engineers} across frontend, backend, mobile and QA, partnering with 6
+  domain teams across AMER, EMEA and APAC, to launch \bd{Rewards in the Activity feed} of the
+  redesigned PayPal Oslo app (\bd{22\%+ engagement}, 8+ reward variations, 4M+ records/day, 200M+
+  backfilled) and unified \bd{Synchrony-powered} Cashback and Credit experiences.
+\item Nominated by Senior Director+ leadership to lead a cross-geo \bd{7+ engineer team} (backend,
+  web, app) building PayPal's highest-priority \bd{anti-spam platform}; delivered \bd{a month ahead
+  of target}.
+\item Instituted \bd{Product--Program--Engineering syncs} (OKRs, risk, budgeting and resource
+  planning); led 70\%+ of inbound intake (50\%+ faster alignment); guided 120+ product requesters to
+  prioritise by \bd{ROI} within compliance and governance; aligned architects on 8 multi-year tech
+  initiatives (2023--2026), cutting legacy cost and lifting performance 20\%+ (p99 under 8s).
+\end{itemize}
+
+\subhead{Operational excellence, security and people leadership}
+\begin{itemize}
+\item \bd{Owned operations and incident management}: sustained \bd{99.995\% availability} with zero
+  P0/P1s and low latency; refined alerting, exception-handling and triage processes; supported
+  500+ Jira tickets and 1.5K+ queries; presented to the CTO, CIO and VPs, including hosting a CTO talk.
+\item \bd{Built, budgeted and coached the team}: managed headcount and hiring (hired 10, promoted 3,
+  repositioned 2); ran monthly 1:1s with structured feedback and strengths-based coaching; mentored 5
+  interns (100\% pre-placement offers); achieved \bd{Glint score 91/100}, 14 points above PayPal
+  management average and highest in Consumer org (2023).
+\item Raised \bd{sprint throughput 25\%+ and say-do ratio 70\%+}; cleared a 100+ ticket backlog winning
+  back 10+ merchants (\bd{USD 5M+ TPV}); partnered with external leaders including \bd{Google, Apple,
+  Meta, Plaid and Shopify} (``One PayPal in Action'' \& ``Favorite partners to work with''); briefed senior executives weekly. 
+\end{itemize}
+
+\role{Member of Technical Staff 1, Activity Services}{Mar 2022 -- Jun 2022}
+\begin{itemize}
+\item Led migration of ``Actions in Activities'' from strong to eventual consistency:
+  \bd{70\% lower latency, USD 480K/year saved}, 1B+ daily API calls and 6B+ daily SQL queries removed,
+  four-nines availability.
+\item Launched \bd{GraphQL} detail-page loading (1+ s latency and 60+ real-time API calls removed);
+  rationalised Elastic Search infra for ``Did you mean'' search on existing capabilities
+  (\bd{USD 220K/year saved}, zero customer impact).
+\end{itemize}
+
+\role{Software Engineer 3, Activity Services}{Feb 2020 -- Mar 2022}
+\begin{itemize}
+\item Led \bd{15+ engineers} for 1.5 years to \bd{decommission 4 legacy services} (15+ years old):
+  \bd{USD 700K/year infra saved}, 100K+ lines of code removed, 25x+ faster in 7 searches.
+\item Led 8 engineers on \bd{X-Geo enablement}: regulatory-compliant data migration for millions of
+  customers, \bd{China financial-audit} compliance (30+ contacts) and PayPal launch in China.
+\item Cut Search API latency \bd{20x} via parallelised DB reads and redesigned ``Actions in
+  Activities'' for \bd{3x lower latency} (<1s); platform owner with 500+ code reviews.
+\end{itemize}
+
+\role{Software Engineer 2, Activity Services}{Feb 2017 -- Feb 2020}
+\begin{itemize}
+\item Directed 5 engineers building \bd{Enterprise Audit} for large merchants in 10+ economies; ran
+  externalised APIs on PayPal developer portal (50+ product fixes); led a \bd{security upgrade}
+  (client authentication and classification-based encryption in transit).
+\item Cut time to market \bd{3x} via self-serve coded architecture; fixed filtering for \bd{100x}
+  speedup; built Refund ETA tracker (5K fewer daily contacts) and CI jobs dashboard (\bd{10K+ dev
+  hours saved}); drove \bd{Android Pay, Samsung Pay and Apple} integrations; saved USD 100K/year.
+\end{itemize}
+
+\role{Software Engineer 1, Activity Services}{Jul 2015 -- Feb 2017}
+\begin{itemize}
+\item Migrated 2 customer-facing APIs (300M+ daily requests, 2B+ records/day) to a new stack,
+  \bd{cutting deployment time 97.5\%}.
+\item Primary contact for P0/P1 issues from Intuit, Google, Microsoft and Facebook (100+ Jira
+  issues); delivered Funds-In-Funds-Out platform integrations with Google, Xoom, Skype and
+  Facebook within a month.
+\end{itemize}
+
+%% ---- EDUCATION ----
+\sect{EDUCATION}
+\noindent\textbf{Indian Institute of Technology Guwahati}, Assam, India \hfill \textbf{2011 -- 2015}\par
+B.Tech, Electronics and Electrical Engineering, Minor in Computer Science and Engineering;
+GPA 8.93/10; Institute Silver Medal (highest cumulative performance index in EEE, 2015 batch).\par
+
+%% ---- CERTIFICATIONS AND AWARDS ----
+\sect{CERTIFICATIONS, AWARDS AND LANGUAGES}
+\begin{itemize}
+\item \bd{PayPal Trailblazer Award}, Innovation Architect category (2025).
+\item \bd{Professional Diploma in Coaching and Mentoring}, Kingstown College, Ireland
+  (Distinction, 81/100), Nov 2024 -- Jun 2025.
+\item PayPal Manager Benchmark Certification, ``Managing at PayPal Successfully'' (2024).
+\item PayPal Star of the Month (2021, USD 680K annual savings), Heroes (2020), 20+ Props!, 12 Spot
+  Rewards and 11 Bravo! recognitions.
+\item 1st in PayPal Bangalore SecForce cyber-security championship (2019); PayPal Agile
+  Championship Program (2019). English: IELTS 7.5/9 (CEFR C1).
+\end{itemize}
+\par\vspace{2.5pt}\noindent\textbf{Additional material:}
+\href{https://drive.google.com/drive/folders/13Bf0HafvCIkevoNJ00SZOg74DJxv4I3P}{drive.google.com/drive/folders/13Bf0HafvCIkevoNJ00SZOg74DJxv4I3P}
+
+\end{document}
