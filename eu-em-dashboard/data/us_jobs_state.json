@@ -1,0 +1,6059 @@
+{
+  "last_updated": "2026-12-22T17:26:55+00:00",
+  "scan_count": 1,
+  "jobs": {
+    "d2adcc25f403": {
+      "id": "d2adcc25f403",
+      "company": "Coinbase",
+      "title": "Engineering Manager, TRUST & Travel Rule",
+      "level": "EM",
+      "location": "Remote - USA",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$218,025—$256,500 USD",
+      "url": "https://www.coinbase.com/careers/positions/8507335?gh_jid=8507335",
+      "source": "greenhouse",
+      "posted_at": "2026-12-22",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 39 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 73,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "delivery",
+        "technical leadership",
+        "trust",
+        "risk",
+        "compliance",
+        "identity",
+        "distributed systems",
+        "reliability",
+        "monitoring"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "fintech",
+        "crypto"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 39,
+        "cont_den": 3,
+        "entity": "COINBASE INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "4ead238ae7d9": {
+      "id": "4ead238ae7d9",
+      "company": "Coinbase",
+      "title": "Senior Engineering Manager, Coinbase Business",
+      "level": "Senior EM",
+      "location": "Remote - USA",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$253,895—$298,700 USD",
+      "url": "https://www.coinbase.com/careers/positions/8507347?gh_jid=8507347",
+      "source": "greenhouse",
+      "posted_at": "2026-12-22",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 39 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 79,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "performance management",
+        "roadmap",
+        "delivery",
+        "technical leadership",
+        "payments",
+        "payment",
+        "trust",
+        "risk",
+        "compliance"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 21,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "fintech",
+        "crypto"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 39,
+        "cont_den": 3,
+        "entity": "COINBASE INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "d133d9e9e6d8": {
+      "id": "d133d9e9e6d8",
+      "company": "Klaviyo",
+      "title": "Director of Engineering, Mobile Channels",
+      "level": "Director",
+      "location": "Boston, MA",
+      "countries": [
+        "MA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$244,000—$366,000 USD",
+      "url": "https://www.klaviyo.com/careers/jobs/8239031003?gh_jid=8239031003",
+      "source": "greenhouse",
+      "posted_at": "2026-12-18",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 52,
+      "matched_keywords": [
+        "hiring",
+        "empathy",
+        "payments",
+        "payment",
+        "bank",
+        "compliance",
+        "financial",
+        "identity",
+        "ecommerce",
+        "reliability",
+        "platform",
+        "security"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 8,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 12,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "KLAVIYO INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "9bfc1f16e2f9": {
+      "id": "9bfc1f16e2f9",
+      "company": "Klaviyo",
+      "title": "Engineering Manager, Amplify Engineering & AI Agents",
+      "level": "EM",
+      "location": "Boston, MA",
+      "countries": [
+        "MA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$176,000—$264,000 USD",
+      "url": "https://www.klaviyo.com/careers/jobs/8004625003?gh_jid=8004625003",
+      "source": "greenhouse",
+      "posted_at": "2026-11-21",
+      "tier": "us_reloc_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "Klaviyo supports work authorization and relocation for this position"
+      ],
+      "negative_notes": [],
+      "match_score": 100,
+      "matched_keywords": [
+        "engineering manager",
+        "mentoring",
+        "hiring",
+        "roadmap",
+        "stakeholder",
+        "agile",
+        "delivery",
+        "autonomous",
+        "technical leadership",
+        "payments",
+        "payment",
+        "bank"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "KLAVIYO INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "fdc2d69e517a": {
+      "id": "fdc2d69e517a",
+      "company": "Klaviyo",
+      "title": "Engineering Manager - Applied AI",
+      "level": "EM",
+      "location": "Boston, MA",
+      "countries": [
+        "MA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$176,000—$264,000 USD",
+      "url": "https://www.klaviyo.com/careers/jobs/8215592003?gh_jid=8215592003",
+      "source": "greenhouse",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 87,
+      "matched_keywords": [
+        "engineering manager",
+        "mentoring",
+        "hiring",
+        "roadmap",
+        "stakeholder",
+        "agile",
+        "payments",
+        "payment",
+        "bank",
+        "financial",
+        "identity",
+        "ecommerce"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "KLAVIYO INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "43b8b707cf3d": {
+      "id": "43b8b707cf3d",
+      "company": "Robinhood",
+      "title": "Director of Engineering, Infrastructure",
+      "level": "Director",
+      "location": "Menlo Park, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$294,000—$345,000 USD",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8474035?t=gh_src=&gh_jid=8474035",
+      "source": "greenhouse",
+      "posted_at": "2026-12-12",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 36 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 67,
+      "matched_keywords": [
+        "hiring",
+        "roadmap",
+        "rewards",
+        "trust",
+        "safety",
+        "financial",
+        "wallet",
+        "distributed systems",
+        "microservices",
+        "microservice",
+        "reliability",
+        "observability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 8,
+        "Domain (Fintech / Consumer / Platform)": 21,
+        "Architecture & Scale": 25,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 36,
+        "cont_den": 4,
+        "entity": "ROBINHOOD MARKETS INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "62b7b11cd7f9": {
+      "id": "62b7b11cd7f9",
+      "company": "Robinhood",
+      "title": "Engineering Manager, AI SDLC",
+      "level": "EM",
+      "location": "Menlo Park, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$255,000—$300,000 USD",
+      "url": "https://boards.greenhouse.io/robinhood/jobs/8205579?t=gh_src=&gh_jid=8205579",
+      "source": "greenhouse",
+      "posted_at": "2026-12-21",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 36 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 77,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "delivery",
+        "rewards",
+        "trust",
+        "safety",
+        "compliance",
+        "audit",
+        "financial",
+        "consumer",
+        "wallet"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 36,
+        "cont_den": 4,
+        "entity": "ROBINHOOD MARKETS INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "3130057f666a": {
+      "id": "3130057f666a",
+      "company": "Reddit",
+      "title": "Engineering Manager, Ad Formats Foundation",
+      "level": "EM",
+      "location": "Remote - United States",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$217,000—$303,900 USD",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8444076",
+      "source": "greenhouse",
+      "posted_at": "2026-12-22",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 35 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 72,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "delivery",
+        "technical leadership",
+        "trust",
+        "compliance",
+        "consumer",
+        "scalability",
+        "scalable",
+        "reliability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "consumer",
+        "platform"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 35,
+        "cont_den": 1,
+        "entity": "REDDIT INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "792a425b6536": {
+      "id": "792a425b6536",
+      "company": "Reddit",
+      "title": "Engineering Manager, Brand Safety & Verification",
+      "level": "EM",
+      "location": "Remote - United States",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$217,000—$303,900 USD",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8329520",
+      "source": "greenhouse",
+      "posted_at": "2026-12-22",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 35 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 47,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "stakeholder",
+        "delivery",
+        "trust",
+        "safety",
+        "consumer",
+        "rest",
+        "security",
+        "backend",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "consumer",
+        "platform"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 35,
+        "cont_den": 1,
+        "entity": "REDDIT INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "20c1701eea49": {
+      "id": "20c1701eea49",
+      "company": "Reddit",
+      "title": "Engineering Manager, Ranking Platform",
+      "level": "EM",
+      "location": "Remote - United States",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$230,000—$322,000 USD",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8379092",
+      "source": "greenhouse",
+      "posted_at": "2026-12-22",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 35 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 83,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "coaching",
+        "hiring",
+        "performance management",
+        "roadmap",
+        "empathy",
+        "trust",
+        "risk",
+        "distributed systems",
+        "scalability",
+        "scalable"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 25,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "consumer",
+        "platform"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 35,
+        "cont_den": 1,
+        "entity": "REDDIT INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "79c5c8e73469": {
+      "id": "79c5c8e73469",
+      "company": "Reddit",
+      "title": "Engineering Manager, Reddit Perspectives",
+      "level": "EM",
+      "location": "Remote - United States",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$217,000—$303,000 USD",
+      "url": "https://job-boards.greenhouse.io/reddit/jobs/8373909",
+      "source": "greenhouse",
+      "posted_at": "2026-12-22",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 35 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 62,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "delivery",
+        "career growth",
+        "empathy",
+        "trust",
+        "rest",
+        "api",
+        "apis"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 21,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "consumer",
+        "platform"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 35,
+        "cont_den": 1,
+        "entity": "REDDIT INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "bb9173d63cee": {
+      "id": "bb9173d63cee",
+      "company": "Airbnb",
+      "title": "Engineering Manager, External Search & AI Optimization",
+      "level": "EM",
+      "location": "Remote - USA",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$212,000—$265,000 USD",
+      "url": "https://careers.airbnb.com/positions/8394382?gh_jid=8394382",
+      "source": "greenhouse",
+      "posted_at": "2026-12-18",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 2 Initial / 69 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 73,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "agile",
+        "payment",
+        "bank",
+        "credit",
+        "trust",
+        "financial",
+        "consumer",
+        "reliability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 17,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "marketplace",
+        "travel"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 69,
+        "cont_den": 1,
+        "entity": "AIRBNB INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "bcbec381c781": {
+      "id": "bcbec381c781",
+      "company": "Airbnb",
+      "title": "Engineering Manager, Guest & Host - Insights Platform",
+      "level": "EM",
+      "location": "United States",
+      "countries": [
+        "US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$212,000—$265,000 USD",
+      "url": "https://careers.airbnb.com/positions/8238604?gh_jid=8238604",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 2 Initial / 69 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 81,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "career growth",
+        "payment",
+        "bank",
+        "credit",
+        "financial",
+        "identity",
+        "distributed systems"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 21,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "marketplace",
+        "travel"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 69,
+        "cont_den": 1,
+        "entity": "AIRBNB INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "ec6ab318c582": {
+      "id": "ec6ab318c582",
+      "company": "Airbnb",
+      "title": "Engineering Manager, Machine Learning",
+      "level": "EM",
+      "location": "San Francisco, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$220,000—$265,000 USD",
+      "url": "https://careers.airbnb.com/positions/8393726?gh_jid=8393726",
+      "source": "greenhouse",
+      "posted_at": "2026-12-09",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 2 Initial / 69 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 95,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "payment",
+        "bank",
+        "credit",
+        "fraud",
+        "trust",
+        "safety"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "marketplace",
+        "travel"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 69,
+        "cont_den": 1,
+        "entity": "AIRBNB INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "2e669bac57ef": {
+      "id": "2e669bac57ef",
+      "company": "Airbnb",
+      "title": "Engineering Manager, Marketing Technology",
+      "level": "EM",
+      "location": "United States - Remote",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$212,000—$265,000 USD",
+      "url": "https://careers.airbnb.com/positions/8374941?gh_jid=8374941",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 2 Initial / 69 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 82,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "career growth",
+        "autonomous",
+        "payment",
+        "bank",
+        "credit",
+        "financial",
+        "distributed systems"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "marketplace",
+        "travel"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 69,
+        "cont_den": 1,
+        "entity": "AIRBNB INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "130e4f06eee3": {
+      "id": "130e4f06eee3",
+      "company": "Airbnb",
+      "title": "Engineering Manager, Payments",
+      "level": "EM",
+      "location": "Remote - USA",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$212,000—$265,000 USD",
+      "url": "https://careers.airbnb.com/positions/8259504?gh_jid=8259504",
+      "source": "greenhouse",
+      "posted_at": "2026-12-15",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 2 Initial / 69 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 79,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "stakeholder",
+        "career growth",
+        "fintech",
+        "payments",
+        "payment",
+        "bank",
+        "credit",
+        "audit",
+        "regulatory"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "marketplace",
+        "travel"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 69,
+        "cont_den": 1,
+        "entity": "AIRBNB INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "2b486cb33290": {
+      "id": "2b486cb33290",
+      "company": "Airbnb",
+      "title": "Engineering Manager, Profile & Community",
+      "level": "EM",
+      "location": "San Francisco Bay Area, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$212,000—$265,000 USD",
+      "url": "https://careers.airbnb.com/positions/8407574?gh_jid=8407574",
+      "source": "greenhouse",
+      "posted_at": "2026-12-16",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 2 Initial / 69 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 64,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "engineering excellence",
+        "payment",
+        "bank",
+        "credit",
+        "trust",
+        "financial",
+        "identity",
+        "scalable",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 17,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 0
+      },
+      "tags": [
+        "marketplace",
+        "travel"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 69,
+        "cont_den": 1,
+        "entity": "AIRBNB INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "98603c12945b": {
+      "id": "98603c12945b",
+      "company": "Airbnb",
+      "title": "Engineering Manager, Streaming Infrastructure",
+      "level": "EM",
+      "location": "USA",
+      "countries": [
+        "US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$212,000—$265,000 USD",
+      "url": "https://careers.airbnb.com/positions/8330153?gh_jid=8330153",
+      "source": "greenhouse",
+      "posted_at": "2026-12-15",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 2 Initial / 69 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 78,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "delivery",
+        "payment",
+        "bank",
+        "credit",
+        "fraud",
+        "trust",
+        "compliance",
+        "financial",
+        "identity",
+        "distributed systems"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "marketplace",
+        "travel"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 69,
+        "cont_den": 1,
+        "entity": "AIRBNB INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "d079eff44e97": {
+      "id": "d079eff44e97",
+      "company": "Airbnb",
+      "title": "Manager, Engineering - Tech Foundations",
+      "level": "EM",
+      "location": "San Francisco, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$212,000—$265,000 USD",
+      "url": "https://careers.airbnb.com/positions/8474317?gh_jid=8474317",
+      "source": "greenhouse",
+      "posted_at": "2026-12-15",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 2 Initial / 69 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 62,
+      "matched_keywords": [
+        "hiring",
+        "roadmap",
+        "delivery",
+        "payment",
+        "bank",
+        "credit",
+        "safety",
+        "financial",
+        "identity",
+        "reliability",
+        "availability",
+        "sre"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 0
+      },
+      "tags": [
+        "marketplace",
+        "travel"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 69,
+        "cont_den": 1,
+        "entity": "AIRBNB INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "f440cf947b3d": {
+      "id": "f440cf947b3d",
+      "company": "Duolingo",
+      "title": "Senior Director of Engineering, New Subjects",
+      "level": "Director",
+      "location": "New York, NY",
+      "countries": [
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$296,000—$444,000 USD",
+      "url": "https://careers.duolingo.com/jobs/8584465002?gh_jid=8584465002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 4 Initial / 1 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 50,
+      "matched_keywords": [
+        "hiring",
+        "cross-functional",
+        "bank",
+        "fraud",
+        "identity",
+        "consumer",
+        "reliability",
+        "rest",
+        "platform",
+        "security",
+        "ai",
+        "llm"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 8,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "consumer",
+        "edtech"
+      ],
+      "h1b_2023": {
+        "init_app": 4,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "DUOLINGO INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "09c2cb89ddb6": {
+      "id": "09c2cb89ddb6",
+      "company": "Duolingo",
+      "title": "Senior Engineering Manager, Experiments",
+      "level": "Senior EM",
+      "location": "New York, NY; Pittsburgh, PA",
+      "countries": [
+        "NY",
+        "PA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$204,000—$306,000 USD",
+      "url": "https://careers.duolingo.com/jobs/8900546002?gh_jid=8900546002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 4 Initial / 1 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 35,
+      "matched_keywords": [
+        "engineering manager",
+        "bank",
+        "fraud",
+        "identity",
+        "scalable",
+        "platform",
+        "security",
+        "backend",
+        "automation"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 17,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "consumer",
+        "edtech"
+      ],
+      "h1b_2023": {
+        "init_app": 4,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "DUOLINGO INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "facbd940d063": {
+      "id": "facbd940d063",
+      "company": "Duolingo",
+      "title": "Senior Engineering Manager, Growth",
+      "level": "Senior EM",
+      "location": "Pittsburgh, PA",
+      "countries": [
+        "PA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$204,000—$306,000 USD",
+      "url": "https://careers.duolingo.com/jobs/8982141002?gh_jid=8982141002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 4 Initial / 1 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 59,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "okrs",
+        "stakeholder",
+        "technical leadership",
+        "bank",
+        "fraud",
+        "identity"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 0
+      },
+      "tags": [
+        "consumer",
+        "edtech"
+      ],
+      "h1b_2023": {
+        "init_app": 4,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "DUOLINGO INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "0dfa4dede6db": {
+      "id": "0dfa4dede6db",
+      "company": "Brex",
+      "title": "Engineering Manager, Salesforce",
+      "level": "EM",
+      "location": "New York, New York, United States",
+      "countries": [
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$240,000 - $300,000",
+      "url": "https://www.brex.com/careers/8877370002?gh_jid=8877370002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-01",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 16 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 65,
+      "matched_keywords": [
+        "engineering manager",
+        "cross-functional",
+        "stakeholder",
+        "agile",
+        "scrum",
+        "banking",
+        "bank",
+        "risk",
+        "saas",
+        "rest",
+        "apis",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 16,
+        "cont_den": 0,
+        "entity": "BREX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "28981ab6594f": {
+      "id": "28981ab6594f",
+      "company": "Brex",
+      "title": "Engineering Manager, Salesforce",
+      "level": "EM",
+      "location": "San Francisco, California, United States",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$240,000 - $300,000",
+      "url": "https://www.brex.com/careers/8857110002?gh_jid=8857110002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-01",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 16 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 65,
+      "matched_keywords": [
+        "engineering manager",
+        "cross-functional",
+        "stakeholder",
+        "agile",
+        "scrum",
+        "banking",
+        "bank",
+        "risk",
+        "saas",
+        "rest",
+        "apis",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 16,
+        "cont_den": 0,
+        "entity": "BREX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "6e640ed2d1d6": {
+      "id": "6e640ed2d1d6",
+      "company": "Brex",
+      "title": "Engineering Manager, Salesforce",
+      "level": "EM",
+      "location": "Seattle, Washington, United States",
+      "countries": [
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$240,000 - $300,000",
+      "url": "https://www.brex.com/careers/8877364002?gh_jid=8877364002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-01",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 16 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 65,
+      "matched_keywords": [
+        "engineering manager",
+        "cross-functional",
+        "stakeholder",
+        "agile",
+        "scrum",
+        "banking",
+        "bank",
+        "risk",
+        "saas",
+        "rest",
+        "apis",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 16,
+        "cont_den": 0,
+        "entity": "BREX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "7a0994a8c363": {
+      "id": "7a0994a8c363",
+      "company": "Brex",
+      "title": "Engineering Manager, Travel",
+      "level": "EM",
+      "location": "Seattle, Washington, United States",
+      "countries": [
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$240,000+",
+      "url": "https://www.brex.com/careers/8623291002?gh_jid=8623291002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-01",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 16 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 59,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "delivery",
+        "empathy",
+        "banking",
+        "bank",
+        "trust",
+        "risk",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 16,
+        "cont_den": 0,
+        "entity": "BREX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "bf93707b8599": {
+      "id": "bf93707b8599",
+      "company": "Brex",
+      "title": "Engineering Manager, Travel",
+      "level": "EM",
+      "location": "San Francisco, California, United States",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$240,000+",
+      "url": "https://www.brex.com/careers/8641194002?gh_jid=8641194002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-01",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 16 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 59,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "delivery",
+        "empathy",
+        "banking",
+        "bank",
+        "trust",
+        "risk",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 16,
+        "cont_den": 0,
+        "entity": "BREX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "8d7480a9d074": {
+      "id": "8d7480a9d074",
+      "company": "Brex",
+      "title": "Engineering Manager, Travel",
+      "level": "EM",
+      "location": "New York, New York, United States",
+      "countries": [
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$240,000+",
+      "url": "https://www.brex.com/careers/8641189002?gh_jid=8641189002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-01",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 16 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 59,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "delivery",
+        "empathy",
+        "banking",
+        "bank",
+        "trust",
+        "risk",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 16,
+        "cont_den": 0,
+        "entity": "BREX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "d1c7a4f96658": {
+      "id": "d1c7a4f96658",
+      "company": "Okta",
+      "title": "Engineering Manager, Governance Intelligence",
+      "level": "EM",
+      "location": "San Francisco, CA, United States",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$210,000 - $288,200",
+      "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8237524",
+      "source": "greenhouse",
+      "posted_at": "2026-12-11",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 52 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 87,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "delivery",
+        "rewards",
+        "credit",
+        "trust",
+        "compliance",
+        "audit",
+        "identity",
+        "distributed systems",
+        "scalable",
+        "reliability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "security",
+        "identity"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 52,
+        "cont_den": 0,
+        "entity": "OKTA INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "b0edc240470a": {
+      "id": "b0edc240470a",
+      "company": "Instacart",
+      "title": "Engineering Manager - Data Infrastructure, Data Foundations / Data Governance Team",
+      "level": "EM",
+      "location": "United States - Remote",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$230,000—$242,500 USD",
+      "url": "https://instacart.careers/job/?gh_jid=8458413",
+      "source": "greenhouse",
+      "posted_at": "2026-12-07",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 42 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 87,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "coaching",
+        "hiring",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "trust",
+        "risk",
+        "compliance",
+        "financial",
+        "distributed systems"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "marketplace"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 42,
+        "cont_den": 0,
+        "entity": "MAPLEBEAR INC D/B/A INSTACART"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "7faa166baa69": {
+      "id": "7faa166baa69",
+      "company": "Upstart",
+      "title": "Senior Engineering Manager - Machine Learning Data Enablement",
+      "level": "Senior EM",
+      "location": "United States | Remote",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$195,000—$270,000 USD",
+      "url": "https://careers.upstart.com/jobs?gh_jid=8224520",
+      "source": "greenhouse",
+      "posted_at": "2026-12-15",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 23 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 95,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "fintech",
+        "bank",
+        "credit",
+        "trust",
+        "audit"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 12,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "fintech",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 23,
+        "cont_den": 0,
+        "entity": "UPSTART NETWORK INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "4dc341c9087a": {
+      "id": "4dc341c9087a",
+      "company": "Figma",
+      "title": "Manager, Software Engineering - AI Design Systems",
+      "level": "EM",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$258,000—$376,000 USD",
+      "url": "https://boards.greenhouse.io/figma/jobs/6235282004?gh_jid=6235282004",
+      "source": "greenhouse",
+      "posted_at": "2026-11-23",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 44,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "career growth",
+        "technical leadership",
+        "compliance",
+        "identity",
+        "latency",
+        "platform",
+        "go",
+        "ai",
+        "agents"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 8,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "FIGMA INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "304e6bea502b": {
+      "id": "304e6bea502b",
+      "company": "Figma",
+      "title": "Manager, Software Engineering - AI Observability",
+      "level": "EM",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$258,000—$376,000 USD",
+      "url": "https://boards.greenhouse.io/figma/jobs/5807963004?gh_jid=5807963004",
+      "source": "greenhouse",
+      "posted_at": "2026-10-27",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 70,
+      "matched_keywords": [
+        "engineering manager",
+        "mentoring",
+        "hiring",
+        "cross-functional",
+        "career growth",
+        "technical leadership",
+        "compliance",
+        "identity",
+        "distributed systems",
+        "scalability",
+        "reliability",
+        "availability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "FIGMA INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "bf54b5cbeed4": {
+      "id": "bf54b5cbeed4",
+      "company": "Figma",
+      "title": "Manager, Software Engineering - AI Platform",
+      "level": "EM",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$258,000—$376,000 USD",
+      "url": "https://boards.greenhouse.io/figma/jobs/6138981004?gh_jid=6138981004",
+      "source": "greenhouse",
+      "posted_at": "2026-12-16",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 40,
+      "matched_keywords": [
+        "mentoring",
+        "hiring",
+        "compliance",
+        "identity",
+        "billing",
+        "high-scale",
+        "platform",
+        "go",
+        "ai",
+        "llm",
+        "ai agent",
+        "agents"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 8,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 8,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "FIGMA INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "0c4526d1a26f": {
+      "id": "0c4526d1a26f",
+      "company": "Figma",
+      "title": "Manager, Software Engineering - Billing",
+      "level": "EM",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$258,000—$376,000 USD",
+      "url": "https://boards.greenhouse.io/figma/jobs/5722244004?gh_jid=5722244004",
+      "source": "greenhouse",
+      "posted_at": "2026-10-27",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 54,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "distributed team",
+        "roadmap",
+        "payments",
+        "payment",
+        "checkout",
+        "trust",
+        "compliance",
+        "identity",
+        "billing"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 4,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "FIGMA INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "d78c634f01d3": {
+      "id": "d78c634f01d3",
+      "company": "Figma",
+      "title": "Manager, Software Engineering - DevEx AI Tools",
+      "level": "EM",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$258,000—$376,000 USD",
+      "url": "https://boards.greenhouse.io/figma/jobs/6008752004?gh_jid=6008752004",
+      "source": "greenhouse",
+      "posted_at": "2026-11-03",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 69,
+      "matched_keywords": [
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "technical leadership",
+        "compliance",
+        "identity",
+        "consumer",
+        "distributed systems",
+        "scalability",
+        "reliability",
+        "observability",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "FIGMA INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "0f8153bc1eb8": {
+      "id": "0f8153bc1eb8",
+      "company": "Figma",
+      "title": "Manager, Software Engineering - External Platform",
+      "level": "EM",
+      "location": "New York, NY • United States",
+      "countries": [
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$258,000—$376,000 USD",
+      "url": "https://boards.greenhouse.io/figma/jobs/6224661004?gh_jid=6224661004",
+      "source": "greenhouse",
+      "posted_at": "2026-10-27",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 57,
+      "matched_keywords": [
+        "engineering manager",
+        "mentoring",
+        "hiring",
+        "cross-functional",
+        "compliance",
+        "identity",
+        "scalable",
+        "reliability",
+        "rest",
+        "api",
+        "apis",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "FIGMA INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "729d3f7e455c": {
+      "id": "729d3f7e455c",
+      "company": "Figma",
+      "title": "Manager, Software Engineering - Production Engineering",
+      "level": "EM",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$258,000—$376,000 USD",
+      "url": "https://boards.greenhouse.io/figma/jobs/6223657004?gh_jid=6223657004",
+      "source": "greenhouse",
+      "posted_at": "2026-11-03",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 63,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "delivery",
+        "trust",
+        "risk",
+        "compliance",
+        "identity",
+        "reliability",
+        "observability",
+        "incident",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "FIGMA INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "fbaab805bd78": {
+      "id": "fbaab805bd78",
+      "company": "Figma",
+      "title": "Manager, Software Engineering - UX Platform",
+      "level": "EM",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$258,000—$376,000 USD",
+      "url": "https://boards.greenhouse.io/figma/jobs/6237757004?gh_jid=6237757004",
+      "source": "greenhouse",
+      "posted_at": "2026-10-28",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 1 Initial / 9 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 37,
+      "matched_keywords": [
+        "mentoring",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "compliance",
+        "identity",
+        "platform",
+        "fullstack",
+        "go",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 8,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "FIGMA INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "278bb415573c": {
+      "id": "278bb415573c",
+      "company": "MongoDB",
+      "title": "Engineering Manager, Workload Resilience",
+      "level": "EM",
+      "location": "United States",
+      "countries": [
+        "US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$164,700—$288,400 USD",
+      "url": "https://www.mongodb.com/careers/job/?gh_jid=8462950",
+      "source": "greenhouse",
+      "posted_at": "2026-12-22",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 2 Initial / 28 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 66,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "coaching",
+        "mentoring",
+        "hiring",
+        "performance management",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "trust",
+        "risk"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "data",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 28,
+        "cont_den": 0,
+        "entity": "MONGODB INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "6860500be7d2": {
+      "id": "6860500be7d2",
+      "company": "Scale AI",
+      "title": "Engineering Manager, Frontier AI Infrastructure - Public Sector",
+      "level": "EM",
+      "location": "Washington, DC",
+      "countries": [
+        "DC",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$213,600—$267,000 USD",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4732365005",
+      "source": "greenhouse",
+      "posted_at": "2026-11-18",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 3 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 77,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "coaching",
+        "hiring",
+        "performance management",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "compliance",
+        "regulatory",
+        "identity"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 3,
+        "cont_den": 0,
+        "entity": "SCALE AI INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "f83c58d09618": {
+      "id": "f83c58d09618",
+      "company": "Scale AI",
+      "title": "Frontier Agent Engineering Manager, Enterprise",
+      "level": "EM",
+      "location": "San Francisco, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$265,000—$331,000 USD",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4602177005",
+      "source": "greenhouse",
+      "posted_at": "2026-11-18",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 3 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 74,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "autonomous",
+        "safety",
+        "compliance",
+        "identity",
+        "low latency",
+        "latency",
+        "rest",
+        "api",
+        "apis",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 3,
+        "cont_den": 0,
+        "entity": "SCALE AI INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "7c085de362cf": {
+      "id": "7c085de362cf",
+      "company": "Scale AI",
+      "title": "Frontier Agent Engineering Manager, Enterprise",
+      "level": "EM",
+      "location": "New York, NY",
+      "countries": [
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$252,000—$315,000 USD",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4747506005",
+      "source": "greenhouse",
+      "posted_at": "2026-11-18",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 3 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 74,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "autonomous",
+        "safety",
+        "compliance",
+        "identity",
+        "low latency",
+        "latency",
+        "rest",
+        "api",
+        "apis",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 3,
+        "cont_den": 0,
+        "entity": "SCALE AI INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "ab5925aa9949": {
+      "id": "ab5925aa9949",
+      "company": "Scale AI",
+      "title": "Senior Engineering Manager, Security Foundations",
+      "level": "Senior EM",
+      "location": "San Francisco, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$277,600—$347,000 USD",
+      "url": "https://job-boards.greenhouse.io/scaleai/jobs/4764248005",
+      "source": "greenhouse",
+      "posted_at": "2026-12-14",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 3 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 79,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "performance management",
+        "trust",
+        "risk",
+        "compliance",
+        "identity",
+        "incident",
+        "rest",
+        "platform",
+        "security",
+        "full-stack"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 3,
+        "cont_den": 0,
+        "entity": "SCALE AI INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "4f8a90d8ef8f": {
+      "id": "4f8a90d8ef8f",
+      "company": "DoorDash",
+      "title": "Engineering Manager, Data",
+      "level": "EM",
+      "location": "San Francisco, CA; Sunnyvale, CA; Seattle, WA",
+      "countries": [
+        "CA",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$193,800—$285,000 USD",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/7580712",
+      "source": "greenhouse",
+      "posted_at": "2026-12-16",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 12 Initial / 135 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 82,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "mentoring",
+        "hiring",
+        "performance management",
+        "stakeholder",
+        "delivery",
+        "empathy",
+        "engineering excellence",
+        "merchant",
+        "trust",
+        "compliance"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 12,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "marketplace",
+        "data"
+      ],
+      "h1b_2023": {
+        "init_app": 12,
+        "init_den": 0,
+        "cont_app": 135,
+        "cont_den": 5,
+        "entity": "DOORDASH INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "d65c2d368b9c": {
+      "id": "d65c2d368b9c",
+      "company": "DoorDash",
+      "title": "Engineering Manager, Discovery Intelligence",
+      "level": "EM",
+      "location": "San Francisco, CA; Sunnyvale, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$193,800—$285,000 USD",
+      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8312492",
+      "source": "greenhouse",
+      "posted_at": "2026-12-16",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 12 Initial / 135 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 73,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "empathy",
+        "merchant",
+        "checkout",
+        "trust",
+        "compliance",
+        "audit"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 8,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "marketplace",
+        "data"
+      ],
+      "h1b_2023": {
+        "init_app": 12,
+        "init_den": 0,
+        "cont_app": 135,
+        "cont_den": 5,
+        "entity": "DOORDASH INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "39cfdaf502c3": {
+      "id": "39cfdaf502c3",
+      "company": "BitGo",
+      "title": "Engineering Manager - Infrastructure",
+      "level": "EM",
+      "location": "New York, United States",
+      "countries": [
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$220,000+",
+      "url": "https://job-boards.greenhouse.io/bitgo/jobs/8880870002",
+      "source": "greenhouse",
+      "posted_at": "2026-10-28",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 1 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 85,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "roadmap",
+        "delivery",
+        "bank",
+        "trust",
+        "risk",
+        "compliance",
+        "audit",
+        "financial",
+        "wallet"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 12,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "fintech",
+        "crypto"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "BITGO INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "cf25cb0691b2": {
+      "id": "cf25cb0691b2",
+      "company": "Mercury",
+      "title": "Engineering Manager - Bank Accounts",
+      "level": "EM",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "countries": [
+        "Remote - US",
+        "CA",
+        "NY",
+        "OR"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$200,700—$250,900 USD",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6217141004",
+      "source": "greenhouse",
+      "posted_at": "2026-10-28",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 1 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 57,
+      "matched_keywords": [
+        "engineering manager",
+        "delivery",
+        "fintech",
+        "payments",
+        "payment",
+        "banking",
+        "bank",
+        "rewards",
+        "risk",
+        "compliance",
+        "financial",
+        "identity"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 8,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 17,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "fintech",
+        "banking"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "MERCURY TECHNOLOGIES INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "a3e84caf61aa": {
+      "id": "a3e84caf61aa",
+      "company": "Mercury",
+      "title": "Engineering Manager - Payroll",
+      "level": "EM",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "countries": [
+        "Remote - US",
+        "CA",
+        "NY",
+        "OR"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$200,700—$250,900 USD",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6278482004",
+      "source": "greenhouse",
+      "posted_at": "2026-12-02",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 1 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 60,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "performance management",
+        "distributed team",
+        "delivery",
+        "fintech",
+        "payments",
+        "payment",
+        "banking",
+        "bank",
+        "ledger",
+        "rewards"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "fintech",
+        "banking"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "MERCURY TECHNOLOGIES INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "7159e1a56b09": {
+      "id": "7159e1a56b09",
+      "company": "Mercury",
+      "title": "Senior Engineering Manager - Fraud",
+      "level": "Senior EM",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "countries": [
+        "Remote - US",
+        "CA",
+        "NY",
+        "OR"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$239,000—$298,800 USD",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6293627004",
+      "source": "greenhouse",
+      "posted_at": "2026-12-15",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 1 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 66,
+      "matched_keywords": [
+        "engineering manager",
+        "delivery",
+        "fintech",
+        "payments",
+        "payment",
+        "banking",
+        "bank",
+        "rewards",
+        "fraud",
+        "trust",
+        "safety",
+        "risk"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 8,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 21,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "fintech",
+        "banking"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "MERCURY TECHNOLOGIES INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "885465950774": {
+      "id": "885465950774",
+      "company": "Mercury",
+      "title": "Senior Engineering Manager - Mobile",
+      "level": "Senior EM",
+      "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
+      "countries": [
+        "Remote - US",
+        "CA",
+        "NY",
+        "OR"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$239,000 - 298,800",
+      "url": "https://job-boards.greenhouse.io/mercury/jobs/6216179004",
+      "source": "greenhouse",
+      "posted_at": "2026-10-28",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 1 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 58,
+      "matched_keywords": [
+        "engineering manager",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "fintech",
+        "payments",
+        "payment",
+        "banking",
+        "bank",
+        "rewards",
+        "risk",
+        "financial"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 8,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 0
+      },
+      "tags": [
+        "fintech",
+        "banking"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "MERCURY TECHNOLOGIES INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "f4a8f56028d0": {
+      "id": "f4a8f56028d0",
+      "company": "AlphaSense",
+      "title": "Director of Engineering, Excel/Plugins",
+      "level": "Director",
+      "location": "Remote - United States",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$307,000—$400,000 USD",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8829741002",
+      "source": "greenhouse",
+      "posted_at": "2026-12-15",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 1 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 78,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "delivery",
+        "payment",
+        "fraud",
+        "trust",
+        "risk",
+        "financial",
+        "identity",
+        "reliability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "fintech",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "ALPHASENSE INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "85cc25fd16ac": {
+      "id": "85cc25fd16ac",
+      "company": "AlphaSense",
+      "title": "Senior Engineering Manager, AI",
+      "level": "Senior EM",
+      "location": "Remote - United States",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$275,000—$375,000 USD",
+      "url": "https://job-boards.greenhouse.io/alphasense/jobs/8658321002",
+      "source": "greenhouse",
+      "posted_at": "2026-10-30",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 1 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 82,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "career growth",
+        "payment",
+        "fraud",
+        "trust",
+        "identity",
+        "distributed systems"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "fintech",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "ALPHASENSE INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "b78b82c3fcba": {
+      "id": "b78b82c3fcba",
+      "company": "Netskope",
+      "title": "Sr. Manager, Engineering, Foundation Services",
+      "level": "Senior EM",
+      "location": "Santa Clara, California, United States",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$133,500—$272,000 USD",
+      "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8447115",
+      "source": "greenhouse",
+      "posted_at": "2026-12-15",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 9 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 76,
+      "matched_keywords": [
+        "coaching",
+        "mentoring",
+        "performance management",
+        "cross-functional",
+        "delivery",
+        "rewards",
+        "trust",
+        "identity",
+        "distributed systems",
+        "scalable",
+        "observability",
+        "monitoring"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "security"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "NETSKOPE INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "dd47f8c75b47": {
+      "id": "dd47f8c75b47",
+      "company": "SeatGeek",
+      "title": "Engineering Manager, Core Engineering",
+      "level": "EM",
+      "location": "Remote - United States",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$171,000 - $248,000 USD",
+      "url": "https://seatgeek.com/jobs/8312652?gh_jid=8312652",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 6 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 61,
+      "matched_keywords": [
+        "engineering manager",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "one-on-one",
+        "identity",
+        "distributed systems",
+        "monitoring",
+        "alerting",
+        "datadog",
+        "security",
+        "java"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 21,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 0
+      },
+      "tags": [
+        "marketplace"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 6,
+        "cont_den": 0,
+        "entity": "SEATGEEK INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "051503842201": {
+      "id": "051503842201",
+      "company": "SeatGeek",
+      "title": "Engineering Manager, SupportX",
+      "level": "EM",
+      "location": "Remote - United States",
+      "countries": [
+        "Remote - US"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$171,000 - $248,000 USD",
+      "url": "https://seatgeek.com/jobs/8052388?gh_jid=8052388",
+      "source": "greenhouse",
+      "posted_at": "2026-12-17",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 6 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 76,
+      "matched_keywords": [
+        "engineering manager",
+        "roadmap",
+        "stakeholder",
+        "one-on-one",
+        "financial",
+        "identity",
+        "marketplace",
+        "saas",
+        "datadog",
+        "cache",
+        "platform",
+        "backend"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "marketplace"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 6,
+        "cont_den": 0,
+        "entity": "SEATGEEK INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "4040d7ea139e": {
+      "id": "4040d7ea139e",
+      "company": "Smartsheet",
+      "title": "Engineering Manager, Dashboards",
+      "level": "EM",
+      "location": "Bellevue, WA, USA",
+      "countries": [
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$175,000—$245,000 USD",
+      "url": "https://job-boards.greenhouse.io/smartsheet/jobs/8250268",
+      "source": "greenhouse",
+      "posted_at": "2026-12-11",
+      "tier": "us_h1b_transfer",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 0 Initial / 12 Continuing approvals (transfers/extensions only in 2023 — harder from India without prior H-1B/L-1)."
+      ],
+      "negative_notes": [],
+      "match_score": 47,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "performance management",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "scrum",
+        "delivery",
+        "career growth",
+        "risk",
+        "identity",
+        "platform"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 4,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "saas"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 12,
+        "cont_den": 0,
+        "entity": "SMARTSHEET INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "5f324e39e8c0": {
+      "id": "5f324e39e8c0",
+      "company": "Anthropic",
+      "title": "Applied AI Engineering Manager, Beneficial Deployments,  Life Sciences (AI in Molecular Design)",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$320,000—$405,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506988008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 67,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "audit",
+        "reliability",
+        "migration",
+        "rest"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 21,
+        "Architecture & Scale": 17,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "f0f0e2934952": {
+      "id": "f0f0e2934952",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Access Programs",
+      "level": "EM",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "countries": [
+        "CA",
+        "NY",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5480866008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-18",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 68,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "stakeholder",
+        "banking",
+        "bank",
+        "fraud",
+        "trust",
+        "safety",
+        "identity",
+        "migration"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 17,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "8f86e84e4ff6": {
+      "id": "8f86e84e4ff6",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Agent Runtime Platform",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5316593008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 59,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "distributed systems",
+        "scalability",
+        "reliability",
+        "migration",
+        "rest"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "4be2127df56c": {
+      "id": "4be2127df56c",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Billing Platform",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "countries": [
+        "CA",
+        "NY",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5469291008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 91,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "performance management",
+        "roadmap",
+        "delivery",
+        "payments",
+        "payment",
+        "banking",
+        "bank",
+        "transaction",
+        "trust"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 21,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "4121ee95e2a2": {
+      "id": "4121ee95e2a2",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Claude Platform",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5378643008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 83,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "performance management",
+        "roadmap",
+        "delivery",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "identity",
+        "distributed systems"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 21,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "2d57f9f6bb40": {
+      "id": "2d57f9f6bb40",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Commerce Platform",
+      "level": "EM",
+      "location": "New York City, NY; San Francisco, CA; Seattle, WA",
+      "countries": [
+        "CA",
+        "NY",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5504497008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 81,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "performance management",
+        "roadmap",
+        "payments",
+        "payment",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "audit"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "891c87c7da84": {
+      "id": "891c87c7da84",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Cybersecurity Products",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5494120008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 61,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "incident",
+        "migration",
+        "rest",
+        "security",
+        "ci/cd"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "4f692f5c0946": {
+      "id": "4f692f5c0946",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Engineering Trust",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5492812008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 58,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "migration",
+        "rest",
+        "platform",
+        "security",
+        "go"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "608f3a1b5af2": {
+      "id": "608f3a1b5af2",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Enterprise",
+      "level": "EM",
+      "location": "San Francisco, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5255912008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 79,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "delivery",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "compliance",
+        "audit",
+        "billing",
+        "saas"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "140392c9fa0c": {
+      "id": "140392c9fa0c",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Finance Engineering",
+      "level": "EM",
+      "location": "San Francisco, CA | Seattle, WA",
+      "countries": [
+        "CA",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$320,000—$405,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5457708008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 77,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "delivery",
+        "payments",
+        "payment",
+        "banking",
+        "bank",
+        "ledger",
+        "trust",
+        "safety",
+        "compliance",
+        "audit"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "e2af6cdbdee4": {
+      "id": "e2af6cdbdee4",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Growth",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "countries": [
+        "CA",
+        "NY",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5361472008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 60,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "engineering excellence",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "scalable",
+        "migration",
+        "rest"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "249e5bf94715": {
+      "id": "249e5bf94715",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Inference Infrastructure",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY | Seattle, WA",
+      "countries": [
+        "CA",
+        "NY",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$625,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5411560008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 81,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "agile",
+        "delivery",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "latency",
+        "reliability",
+        "incident"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "c047d113e009": {
+      "id": "c047d113e009",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Integrity and Attestation",
+      "level": "EM",
+      "location": "San Francisco, CA | Seattle, WA",
+      "countries": [
+        "CA",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5394403008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 73,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "performance management",
+        "roadmap",
+        "empathy",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "risk",
+        "compliance",
+        "audit"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "35fe9fa4740e": {
+      "id": "35fe9fa4740e",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Labs",
+      "level": "EM",
+      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA | New York City, NY",
+      "countries": [
+        "CA",
+        "NY",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5369102008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 60,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "stakeholder",
+        "banking",
+        "bank",
+        "rewards",
+        "trust",
+        "safety",
+        "migration",
+        "rest",
+        "full-stack"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 21,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "35dad5b81ca9": {
+      "id": "35dad5b81ca9",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Multi-Agent Systems",
+      "level": "EM",
+      "location": "San Francisco, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5505956008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 93,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "performance management",
+        "distributed team",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "autonomous",
+        "banking",
+        "bank",
+        "trust"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "155cf7348ec5": {
+      "id": "155cf7348ec5",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Privacy Infrastructure",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5490122008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 77,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "stakeholder",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "risk",
+        "compliance",
+        "audit",
+        "regulatory"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "5456852e5ce0": {
+      "id": "5456852e5ce0",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Research Data Platform",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$850,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5297059008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-15",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 54,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "hiring",
+        "stakeholder",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "migration",
+        "rest",
+        "platform",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "8082558ff097": {
+      "id": "8082558ff097",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Research Productivity",
+      "level": "EM",
+      "location": "San Francisco, CA | New York City, NY",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$850,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5223093008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-15",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 59,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "coaching",
+        "hiring",
+        "banking",
+        "bank",
+        "trust",
+        "safety",
+        "distributed systems",
+        "incident",
+        "migration",
+        "rest"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "6a9ad024b638": {
+      "id": "6a9ad024b638",
+      "company": "Anthropic",
+      "title": "Engineering Manager, Safeguards Review Tooling",
+      "level": "EM",
+      "location": "New York City, NY; San Francisco, CA",
+      "countries": [
+        "CA",
+        "NY"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$405,000—$485,000 USD",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5013366008",
+      "source": "greenhouse",
+      "posted_at": "2026-12-10",
+      "tier": "us_visa_sponsor",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this."
+      ],
+      "negative_notes": [],
+      "match_score": 81,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "banking",
+        "bank",
+        "fraud",
+        "trust",
+        "safety",
+        "compliance"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 21,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "90cbd0b0ce7e": {
+      "id": "90cbd0b0ce7e",
+      "company": "Zoox",
+      "title": "Engineering Manager, ML Performance Optimization",
+      "level": "EM",
+      "location": "Foster City, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.lever.co/zoox/222978c8-80d6-4a55-aa40-3bb6eb15671c",
+      "source": "lever",
+      "posted_at": "",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 76 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 51,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "autonomous",
+        "scalability",
+        "latency",
+        "reliability",
+        "monitoring",
+        "rest",
+        "platform",
+        "cloud"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "autonomy",
+        "robotics"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 76,
+        "cont_den": 2,
+        "entity": "ZOOX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "e5fa26c3eee3": {
+      "id": "e5fa26c3eee3",
+      "company": "Zoox",
+      "title": "Engineering Manager, Robot Data Visualization",
+      "level": "EM",
+      "location": "Foster City, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.lever.co/zoox/29d141cb-1289-4954-8fe6-d9e6053cbf8c",
+      "source": "lever",
+      "posted_at": "",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 76 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 37,
+      "matched_keywords": [
+        "engineering manager",
+        "cross-functional",
+        "roadmap",
+        "autonomous",
+        "safety",
+        "scalable",
+        "platform",
+        "backend",
+        "typescript",
+        "machine learning"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 12,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "autonomy",
+        "robotics"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 76,
+        "cont_den": 2,
+        "entity": "ZOOX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "1adb60d66af7": {
+      "id": "1adb60d66af7",
+      "company": "Zoox",
+      "title": "Engineering Manager, Software Core Connectivity",
+      "level": "EM",
+      "location": "Foster City, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Onsite",
+      "salary": "",
+      "url": "https://jobs.lever.co/zoox/2a5ffe65-9b0a-4f0e-a2d4-d7875b5c6f24",
+      "source": "lever",
+      "posted_at": "",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 76 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 48,
+      "matched_keywords": [
+        "engineering manager",
+        "cross-functional",
+        "roadmap",
+        "autonomous",
+        "safety",
+        "distributed systems",
+        "latency",
+        "reliability",
+        "migration",
+        "rest",
+        "platform",
+        "security"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 25,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "autonomy",
+        "robotics"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 76,
+        "cont_den": 2,
+        "entity": "ZOOX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "01a9768fd371": {
+      "id": "01a9768fd371",
+      "company": "Zoox",
+      "title": "Senior Director of Engineering, Product Software",
+      "level": "Director",
+      "location": "Foster City, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.lever.co/zoox/6e83599a-480e-4fe8-bac7-3b9da512558d",
+      "source": "lever",
+      "posted_at": "",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 76 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 34,
+      "matched_keywords": [
+        "cross-functional",
+        "stakeholder",
+        "delivery",
+        "autonomous",
+        "monitoring",
+        "platform",
+        "backend",
+        "automation",
+        "machine learning"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "autonomy",
+        "robotics"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 76,
+        "cont_den": 2,
+        "entity": "ZOOX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "091a63eeec17": {
+      "id": "091a63eeec17",
+      "company": "Zoox",
+      "title": "Senior Program Engineering Manager",
+      "level": "Senior EM",
+      "location": "Foster City, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Onsite",
+      "salary": "",
+      "url": "https://jobs.lever.co/zoox/96440f8d-7e55-463d-887b-5a6d83051e56",
+      "source": "lever",
+      "posted_at": "",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 76 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 23,
+      "matched_keywords": [
+        "engineering manager",
+        "cross-functional",
+        "delivery",
+        "autonomous",
+        "platform",
+        "machine learning"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 4,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "autonomy",
+        "robotics"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 76,
+        "cont_den": 2,
+        "entity": "ZOOX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "9553d5d1d5a9": {
+      "id": "9553d5d1d5a9",
+      "company": "Zoox",
+      "title": "Software Engineering Manager - Service Platform",
+      "level": "EM",
+      "location": "Foster City, CA",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.lever.co/zoox/8df66250-f2bd-4e4f-a807-239916ce84e6",
+      "source": "lever",
+      "posted_at": "",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 5 Initial / 76 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 50,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "agile",
+        "autonomous",
+        "scalability",
+        "scalable",
+        "reliability",
+        "observability",
+        "platform",
+        "security",
+        "backend"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 2
+      },
+      "tags": [
+        "autonomy",
+        "robotics"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 76,
+        "cont_den": 2,
+        "entity": "ZOOX INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "3ea2cb05b3d2": {
+      "id": "3ea2cb05b3d2",
+      "company": "Adobe",
+      "title": "Mobile Engineering Manager - Adobe Scan",
+      "level": "EM",
+      "location": "San Jose; United States of America",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$153,600 - $304,900 annually",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/Mobile-Engineering-Manager---Adobe-Scan_R173239",
+      "source": "workday",
+      "posted_at": "2026-12-15",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 13 Initial / 208 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 77,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "roadmap",
+        "delivery",
+        "engineering excellence",
+        "trust",
+        "compliance",
+        "identity",
+        "scalability",
+        "rest",
+        "apis"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "saas",
+        "commerce"
+      ],
+      "h1b_2023": {
+        "init_app": 13,
+        "init_den": 2,
+        "cont_app": 208,
+        "cont_den": 13,
+        "entity": "ADOBE INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "fe4977a46557": {
+      "id": "fe4977a46557",
+      "company": "Adobe",
+      "title": "Senior Engineering Manager, Platform Engineering & Security",
+      "level": "Senior EM",
+      "location": "Austin; United States of America",
+      "countries": [
+        "TX"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "$147,900 - $293,250 annually",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Austin/Senior-Manager--Adobe-Commerce_R173250-1",
+      "source": "workday",
+      "posted_at": "2026-11-20",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 13 Initial / 208 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 91,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "delivery",
+        "career growth",
+        "technical leadership",
+        "merchant",
+        "risk",
+        "compliance",
+        "identity",
+        "e-commerce",
+        "saas",
+        "distributed systems"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "saas",
+        "commerce"
+      ],
+      "h1b_2023": {
+        "init_app": 13,
+        "init_den": 2,
+        "cont_app": 208,
+        "cont_den": 13,
+        "entity": "ADOBE INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "544be214a35f": {
+      "id": "544be214a35f",
+      "company": "Adobe",
+      "title": "Senior Engineering Manager  | iOS Video Applications",
+      "level": "Senior EM",
+      "location": "Remote California; United States of America",
+      "countries": [
+        "Remote - US",
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "$147,900 - $293,250 annually",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Remote-California/Senior-Engineering-Manager----iOS-Video-Applications_R170167-1",
+      "source": "workday",
+      "posted_at": "2026-09-18",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 13 Initial / 208 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 67,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "performance management",
+        "delivery",
+        "career growth",
+        "compliance",
+        "identity",
+        "reliability",
+        "rest",
+        "platform",
+        "security"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 21,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "saas",
+        "commerce"
+      ],
+      "h1b_2023": {
+        "init_app": 13,
+        "init_den": 2,
+        "cont_app": 208,
+        "cont_den": 13,
+        "entity": "ADOBE INC"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "68ec80af83db": {
+      "id": "68ec80af83db",
+      "company": "NVIDIA",
+      "title": "Engineering Manager, LLM Performance",
+      "level": "EM",
+      "location": "US, CA, Santa Clara; United States of America",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Engineering-Manager--LLM-Performance_JR2031685",
+      "source": "workday",
+      "posted_at": "2026-12-17",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 41,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "delivery",
+        "technical leadership",
+        "scalable",
+        "apis",
+        "python",
+        "ai",
+        "llm",
+        "llms",
+        "ai tools"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 8,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "a691bf7b9666": {
+      "id": "a691bf7b9666",
+      "company": "NVIDIA",
+      "title": "Engineering Manager - OpenBMC Platform",
+      "level": "EM",
+      "location": "US, CA, Santa Clara; United States of America",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--Engineering---Data-Center-Management_JR1997726",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 44,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "distributed team",
+        "autonomous",
+        "scalable",
+        "reliability",
+        "platform",
+        "cloud",
+        "git",
+        "python",
+        "ai",
+        "ai tools"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 17,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "e1cd5247ec83": {
+      "id": "e1cd5247ec83",
+      "company": "NVIDIA",
+      "title": "Engineering Manager, Deep Learning Inference",
+      "level": "EM",
+      "location": "US, CA, Santa Clara; US, DC, Remote; US, TX, Remote; US, NY, Remote; US, WA, Remote; US, MA, Remote; United States of America",
+      "countries": [
+        "Remote - US",
+        "CA",
+        "DC",
+        "TX",
+        "NY",
+        "WA",
+        "MA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Engineering-Manager--Deep-Learning-Inference_JR2021468",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 41,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "agile",
+        "technical leadership",
+        "scalable",
+        "platform",
+        "python",
+        "ai",
+        "llm",
+        "generative ai",
+        "ai tools"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 8,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "aa9f37599533": {
+      "id": "aa9f37599533",
+      "company": "NVIDIA",
+      "title": "Engineering Manager, Graphics System Software",
+      "level": "EM",
+      "location": "US, CA, Santa Clara; US, NC, Durham; United States of America",
+      "countries": [
+        "CA",
+        "NC"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Engineering-Manager--Graphics-System-Software_JR2028533",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 47,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "mentoring",
+        "hiring",
+        "cross-functional",
+        "autonomous",
+        "technical leadership",
+        "reliability",
+        "apis",
+        "platform",
+        "ai",
+        "agents"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "90d12f56197e": {
+      "id": "90d12f56197e",
+      "company": "NVIDIA",
+      "title": "Senior Engineering Manager - Alpamayo Agentic Factory",
+      "level": "Senior EM",
+      "location": "US, CA, Santa Clara; United States of America",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Engineering-Manager---Alpamayo-Agentic-Factory_JR2030350",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 68,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "autonomous",
+        "trust",
+        "safety",
+        "risk",
+        "compliance",
+        "audit",
+        "observability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 21,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "ce54d735b436": {
+      "id": "ce54d735b436",
+      "company": "NVIDIA",
+      "title": "Software Engineering Manager - GPU Communications Libraries",
+      "level": "EM",
+      "location": "US, CA, Santa Clara; United States of America",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Manager---GPU-Communications-Libraries_JR1980109",
+      "source": "workday",
+      "posted_at": "2026-12-05",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 39,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "autonomous",
+        "technical leadership",
+        "legacy",
+        "platform",
+        "go",
+        "ai",
+        "ml",
+        "ai tools"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 8,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "4c29d02bd2e9": {
+      "id": "4c29d02bd2e9",
+      "company": "NVIDIA",
+      "title": "Senior Engineering Manager, Graphics APIs and Platforms",
+      "level": "Senior EM",
+      "location": "US, CA, Santa Clara; United States of America",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Engineering-Manager--Graphics-APIs-and-Platforms_JR2028696",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 47,
+      "matched_keywords": [
+        "engineering manager",
+        "mentoring",
+        "hiring",
+        "roadmap",
+        "delivery",
+        "autonomous",
+        "api",
+        "apis",
+        "platform",
+        "ai",
+        "agentic",
+        "ai-assisted"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "df080299c39f": {
+      "id": "df080299c39f",
+      "company": "NVIDIA",
+      "title": "Senior Engineering Manager, Object Storage - DGX Cloud",
+      "level": "Senior EM",
+      "location": "US, CO, Remote; US, TX, Remote; US, WA, Remote; US, CA, Remote; United States of America",
+      "countries": [
+        "Remote - US",
+        "CO",
+        "TX",
+        "WA",
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CO-Remote/Senior-Engineering-Manager--Object-Storage---DGX-Cloud_JR2029460",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 72,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "delivery",
+        "career growth",
+        "autonomous",
+        "risk",
+        "distributed systems",
+        "scalability",
+        "reliability",
+        "availability",
+        "sre"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 25,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "ed45940d20ca": {
+      "id": "ed45940d20ca",
+      "company": "NVIDIA",
+      "title": "Engineering Manager, Math Libraries Consumer and Embedded Platforms",
+      "level": "EM",
+      "location": "US, CA, Santa Clara; US, DC, Remote; US, TX, Remote; US, PA, Remote; US, WA, Remote; US, CA, Remote; United States of America",
+      "countries": [
+        "Remote - US",
+        "CA",
+        "DC",
+        "TX",
+        "PA",
+        "WA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Engineering-Manager--Math-Libraries-Platform-Expansion-and-Readiness_JR2026005",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 46,
+      "matched_keywords": [
+        "engineering manager",
+        "mentoring",
+        "hiring",
+        "roadmap",
+        "safety",
+        "compliance",
+        "consumer",
+        "platform",
+        "ci/cd",
+        "python",
+        "ai",
+        "agentic"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 4,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "cac35e54198e": {
+      "id": "cac35e54198e",
+      "company": "NVIDIA",
+      "title": "Senior Engineering Manager - Containers, Kubernetes, and Confidential Computing",
+      "level": "Senior EM",
+      "location": "US, CA, Santa Clara; US, TX, Austin; US, NC, Remote; US, TX, Remote; US, WA, Remote; US, CA, Remote; US, WA, Redmond; US, NV, Remote; US, NY",
+      "countries": [
+        "Remote - US",
+        "CA",
+        "NY",
+        "WA",
+        "TX",
+        "NC"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Engineering-Manager---Containers--Kubernetes--and-Confidential-Computing_JR2028451",
+      "source": "workday",
+      "posted_at": "2026-12-11",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 46,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "autonomous",
+        "distributed systems",
+        "reliability",
+        "platform",
+        "security",
+        "cloud",
+        "kubernetes",
+        "k8s",
+        "go",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 21,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "c39b430970af": {
+      "id": "c39b430970af",
+      "company": "NVIDIA",
+      "title": "Software Engineering Manager - Image and Data Compression Libraries",
+      "level": "EM",
+      "location": "US, CA, Remote; United States of America",
+      "countries": [
+        "Remote - US",
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Remote/Software-Engineering-Manager---Image-and-Data-Compression-Libraries_JR1990877",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 32,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "distributed team",
+        "roadmap",
+        "delivery",
+        "autonomous",
+        "python",
+        "ai",
+        "ai tools"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 0,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "fe55509c90d4": {
+      "id": "fe55509c90d4",
+      "company": "NVIDIA",
+      "title": "Manager, Software Engineering - Networking",
+      "level": "EM",
+      "location": "US, CA, Santa Clara; United States of America",
+      "countries": [
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--Software-Embedded-Engineering_JR2025294",
+      "source": "workday",
+      "posted_at": "2026-12-09",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 27,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "delivery",
+        "autonomous",
+        "python",
+        "ai",
+        "automation",
+        "ai tools"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 0,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 8
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "57b3e1ef80db": {
+      "id": "57b3e1ef80db",
+      "company": "NVIDIA",
+      "title": "Manager, Software Engineering",
+      "level": "EM",
+      "location": "US, CA, Santa Clara; US, MA, Westford; US, TX, Austin; US, CO, Remote; US, NC, Durham; United States of America",
+      "countries": [
+        "Remote - US",
+        "CA",
+        "TX",
+        "NC",
+        "MA",
+        "CO"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Manager--Software-Engineering_JR2029432",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 54,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "autonomous",
+        "distributed systems",
+        "latency",
+        "reliability",
+        "observability",
+        "incident",
+        "platform",
+        "cloud",
+        "kubernetes"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    },
+    "30d515a93afb": {
+      "id": "30d515a93afb",
+      "company": "NVIDIA",
+      "title": "Senior Manager, Engineering - Data Center Firmware",
+      "level": "Senior EM",
+      "location": "US, CA, Santa Clara; US, CA, Remote; United States of America",
+      "countries": [
+        "Remote - US",
+        "CA"
+      ],
+      "flag": "🇺🇸",
+      "work_mode": "Remote",
+      "salary": "",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Senior-Manager--Engineering---Data-Center-Firmware_JR2019986",
+      "source": "workday",
+      "posted_at": "2026-11-25",
+      "tier": "us_h1b_active",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "JD silent on visa/relocation. FY2023 USCIS H-1B: 16 Initial / 378 Continuing approvals (verify current sponsorship & fee policy)."
+      ],
+      "negative_notes": [],
+      "match_score": 59,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "autonomous",
+        "technical leadership",
+        "scalable",
+        "reliability",
+        "platform",
+        "security"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 21,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 5
+      },
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      },
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "closed_at": null,
+      "is_new": false
+    }
+  }
+}

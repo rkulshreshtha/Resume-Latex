@@ -127,7 +127,7 @@ EU_PATTERNS: list[tuple[str, str, re.Pattern[str]]] = [
     ("France", "🇫🇷", re.compile(r"\b(france|paris|lyon|toulouse|nantes|bordeaux|lille|nice|grenoble|montpellier|marseille)\b", re.I)),
     ("Spain", "🇪🇸", re.compile(r"\b(spain|españa|espana|madrid|barcelona|valencia|seville|sevilla|malaga|málaga|bilbao|granada)\b", re.I)),
     ("Switzerland", "🇨🇭", re.compile(r"\b(switzerland|schweiz|suisse|zurich|zürich|geneva|genève|geneve|basel|bern|lausanne|zug|winterthur)\b", re.I)),
-    ("Denmark", "🇩🇰", re.compile(r"\b(denmark|danmark|copenhagen|københavn|kobenhavn|aarhus|odense)\b", re.I)),
+    ("Denmark", "🇩🇰", re.compile(r"\b(denmark|danmark|copenhagen|københavn|kobenhavn|aarhus|århus|odense|aalborg|esbjerg|fredericia|billund|kolding|vejle|ballerup|lyngby|søborg|soborg|glostrup|frederiksberg|valby|herning|silkeborg|roskilde|hørsholm|horsholm)\b", re.I)),
     ("Poland", "🇵🇱", re.compile(r"\b(poland|polska|warsaw|warszawa|krakow|kraków|wroclaw|wrocław|gdansk|gdańsk|poznan|poznań|lodz|katowice)\b", re.I)),
     ("Finland", "🇫🇮", re.compile(r"\b(finland|suomi|helsinki|espoo|tampere|turku|oulu)\b", re.I)),
     ("Norway", "🇳🇴", re.compile(r"\b(norway|norge|oslo|bergen|trondheim|stavanger)\b", re.I)),
@@ -234,9 +234,9 @@ NEGATIVE_SENTENCE_RE = re.compile(
     \b(?:relocat\w*|visa\s+sponsor\w*|work\s+permit\s+sponsor\w*|sponsorship|
        moving\s+allowance|relocation\s+package|relocation\s+assistance|relocation\s+support)\b
     |
-    \b(?:relocation|visa\s+sponsorship|sponsorship|work\s+permit\s+sponsorship)\b
+    \b(?:relocation|relocation\s+costs?|visa\s+sponsorship|sponsorship|work\s+permit\s+sponsorship)\b
     .{0,30}
-    \b(?:is|are)\s+not\s+(?:available|offered|provided|supported|included|possible)\b
+    \b(?:is|are)\s+not\s+(?:available|offered|provided|supported|included|possible|covered)\b
     |
     \bnot\s+sponsor(?:ing)?\s+(?:visas?|work\s+permits?|candidates?)\b
     |
@@ -261,7 +261,7 @@ STRONG_RELOC_RE = re.compile(
        cover\s+(?:your\s+)?relocat\w*|fund\s+(?:your\s+)?relocat\w*)
     |
     \b(?:full|generous|comprehensive|international|tailored|financial|paid|complete)?\s*
-    relocation\s+(?:support|package|assistance|allowance|budget|stipend|bonus|
+    relocation\s+(?:support|package|assistance|allowance|budget|stipend|bonus|compensation|
        reimbursement|grant|benefits?|costs?\s+covered|help|services?|program|programme|aid)\b
     |
     \brelocation\s+(?:is\s+)?(?:available|offered|provided|supported|included|covered)\b
@@ -282,7 +282,7 @@ STRONG_RELOC_RE = re.compile(
 STRONG_VISA_RE = re.compile(
     r"""
     \b(?:we|company|team)\s+(?:can|will|'ll|do|are\s+happy\s+to|are\s+able\s+to|also|gladly)?
-    \s*(?:sponsor\s+(?:your\s+)?(?:visa|visas|work\s+permit|work\s+permits|immigration|eu\s+blue\s+card)|
+    \s*(?:sponsor\s+(?:your\s+)?(?:work\s+visas?|visa|visas|work\s+permit|work\s+permits|immigration|eu\s+blue\s+card)|
        offer\s+(?:full\s+)?(?:visa|work\s+permit|immigration)\s+sponsor\w*|
        provide\s+(?:full\s+)?(?:visa|work\s+permit|immigration)\s+sponsor\w*|
        support\s+(?:your\s+)?(?:visa|work\s+permit|eu\s+blue\s+card|blue\s+card|skilled\s+worker|
@@ -298,7 +298,7 @@ STRONG_VISA_RE = re.compile(
     |
     \b(?:full|comprehensive|paid)\s+(?:visa|work\s+permit)\s+(?:sponsorship|support|assistance)\b
     |
-    \bsponsor(?:ed|s|ing)?\s+(?:visas?|work\s+permits?|skilled\s+worker\s+visas?|eu\s+blue\s+cards?)\b
+    \bsponsor(?:ed|s|ing)?\s+(?:work\s+visas?|visas?|work\s+permits?|skilled\s+worker\s+visas?|eu\s+blue\s+cards?)\b
     |
     \bcertificate\s+of\s+sponsorship\b
     |
@@ -389,7 +389,14 @@ def analyze_relocation(lines: list[str]) -> dict[str, Any]:
         ):
             bucket.append(s)
 
+    # Split multi-sentence lines so a sentence like "We sponsor work visas. Relocation costs are not covered."
+    # preserves the positive visa offer while flagging the negative relocation clause separately.
+    sentences: list[str] = []
     for line in lines:
+        parts = re.split(r"(?<=[.!?])\s+(?=[A-Z✈️✅🏠🌍🚀•\-])", line)
+        sentences.extend(p.strip() for p in parts if p.strip())
+
+    for line in sentences:
         low = line.lower()
         # Quick keyword gate
         if not any(k in low for k in ("relocat", "visa", "sponsor", "permit", "blue card", "30% ruling", "30% tax", "moving allowance", "settling", "furnished accommodation", "immigration")):
@@ -616,6 +623,7 @@ def build_record(
     structured_salary: str = "",
     department: str = "",
     tags: list[str] | None = None,
+    dk_fast_track: bool = False,
 ) -> dict[str, Any] | None:
     is_em, level = classify_role(title)
     if not is_em:
@@ -627,6 +635,13 @@ def build_record(
     lines = html_to_lines(raw_html_or_text)
     full_text = "\n".join(lines)
     reloc = analyze_relocation(lines)
+    is_dk_ft = bool(dk_fast_track and "Denmark" in countries)
+    if is_dk_ft and reloc["tier"] == "rejected" and not reloc["negative_notes"]:
+        reloc["tier"] = "dk_fast_track"
+        reloc["evidence"] = [
+            "Certified on Denmark's SIRI Fast-Track Scheme (eligible for fast-track work permit sponsorship). "
+            "JD does not explicitly specify relocation cost coverage — confirm during recruiter screen."
+        ]
     salary = extract_salary(full_text, structured_salary)
     work_mode = detect_work_mode(location, full_text, is_remote_flag=is_remote_flag, workplace_type=workplace_type)
     score, matched_kws, breakdown = score_job(title, full_text, profile)
@@ -665,6 +680,7 @@ def build_record(
         "score_breakdown": breakdown,
         "excerpt": excerpt,
         "tags": tags or [],
+        "dk_fast_track": is_dk_ft,
         "status": "active",
     }
 
@@ -699,6 +715,7 @@ def fetch_greenhouse(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[li
             profile=profile,
             department=", ".join(depts[:2]),
             tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
         )
         if rec:
             eu_em_total += 1
@@ -746,6 +763,7 @@ def fetch_ashby(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[di
             structured_salary=comp_str,
             department=j.get("department") or j.get("team") or "",
             tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
         )
         if rec:
             eu_em_total += 1
@@ -758,10 +776,12 @@ def fetch_ashby(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[di
     }
 
 
-def fetch_lever(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+def fetch_lever(entry: dict[str, Any], profile: dict[str, Any], eu_region: bool = False) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     slug = entry["slug"]
     company = entry["name"]
-    url = f"https://api.lever.co/v0/postings/{slug}?mode=json"
+    host = "api.eu.lever.co" if eu_region else "api.lever.co"
+    ats_label = "lever_eu" if eu_region else "lever"
+    url = f"https://{host}/v0/postings/{slug}?mode=json"
     jobs = http_get_json(url, timeout=22)
     if not isinstance(jobs, list):
         jobs = []
@@ -786,7 +806,7 @@ def fetch_lever(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[di
             sal = f"{sr.get('currency', '')} {sr['min']:,}–{sr['max']:,}".strip()
         rec = build_record(
             company=company,
-            ats="lever",
+            ats=ats_label,
             title=j.get("text", ""),
             location="; ".join(locs),
             url=j.get("hostedUrl") or "",
@@ -797,14 +817,81 @@ def fetch_lever(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[di
             structured_salary=sal,
             department=cats.get("team") or cats.get("department") or "",
             tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
         )
         if rec:
             eu_em_total += 1
             records.append(rec)
     confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
     return records, {
-        "company": company, "ats": "lever", "slug": slug,
+        "company": company, "ats": ats_label, "slug": slug,
         "status": "ok", "total_jobs": len(jobs), "eu_em_jobs": eu_em_total,
+        "confirmed_reloc": confirmed,
+    }
+
+
+def fetch_lever_eu(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    return fetch_lever(entry, profile, eu_region=True)
+
+
+def fetch_teamtailor(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    import xml.etree.ElementTree as ET
+    slug = entry["slug"]
+    company = entry["name"]
+    rss_url = entry.get("rss_url") or f"https://{slug}.teamtailor.com/jobs.rss"
+    rss = http_get_text(rss_url, timeout=18)
+    root = ET.fromstring(rss)
+    ch = root.find("channel")
+    items = ch.findall("item") if ch is not None else []
+    records: list[dict[str, Any]] = []
+    for item in items:
+        title = (item.findtext("title") or "").strip()
+        is_em, _ = classify_role(title)
+        if not is_em:
+            continue
+        link = (item.findtext("link") or "").strip()
+        loc_vals = []
+        for elem in item.iter():
+            if elem.tag.endswith(("location", "city", "country")) and elem.text and elem.text.strip():
+                loc_vals.append(elem.text.strip())
+        loc_str = ", ".join(dict.fromkeys(loc_vals)) or ", ".join(entry.get("hubs", []))
+        is_eu, _, _ = detect_europe_locations(loc_str)
+        if not is_eu:
+            continue
+        pub_raw = (item.findtext("pubDate") or "").strip()
+        posted = ""
+        try:
+            import email.utils
+            posted = email.utils.parsedate_to_datetime(pub_raw).date().isoformat()
+        except Exception:
+            posted = normalize_date(pub_raw)
+        # Fetch full HTML page for accurate relocation/visa extraction (RSS is truncated!)
+        body = item.findtext("description") or ""
+        if link:
+            try:
+                full_page = http_get_text(link, timeout=15)
+                if len(full_page) > len(body):
+                    body = full_page
+            except Exception:
+                pass
+        rec = build_record(
+            company=company,
+            ats="teamtailor",
+            title=title,
+            location=loc_str,
+            url=link,
+            raw_html_or_text=body,
+            updated_at=posted,
+            profile=profile,
+            tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
+        )
+        if rec:
+            records.append(rec)
+    confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
+    return records, {
+        "company": company, "ats": "teamtailor", "slug": slug,
+        "status": "ok", "total_jobs": len(items), "eu_em_jobs": len(records),
         "confirmed_reloc": confirmed,
     }
 
@@ -815,7 +902,7 @@ def fetch_smartrecruiters(entry: dict[str, Any], profile: dict[str, Any]) -> tup
     all_postings: list[dict[str, Any]] = []
     offset = 0
     total = 0
-    while offset < 1000:
+    while offset < 2000:
         url = f"https://api.smartrecruiters.com/v1/companies/{slug}/postings?limit=100&offset={offset}"
         data = http_get_json(url, timeout=20)
         batch = data.get("content") or []
@@ -875,6 +962,7 @@ def fetch_smartrecruiters(entry: dict[str, Any], profile: dict[str, Any]) -> tup
             workplace_type=wt,
             department=(detail.get("department") or {}).get("label", ""),
             tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
         )
         if rec:
             records.append(rec)
@@ -910,6 +998,7 @@ def fetch_recruitee(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[lis
             workplace_type=wt,
             department=o.get("department") or "",
             tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
         )
         if rec:
             records.append(rec)
@@ -941,6 +1030,7 @@ def fetch_workable(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list
             is_remote_flag=bool(j.get("telecommuting")),
             department=j.get("department") or "",
             tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
         )
         if rec:
             records.append(rec)
@@ -958,23 +1048,31 @@ def fetch_arbeitnow(cfg: dict[str, Any], profile: dict[str, Any]) -> tuple[list[
     pages = int(cfg.get("pages", 5))
     base_url = cfg.get("url", "https://www.arbeitnow.com/api/job-board-api")
     total_seen = 0
+    seen_urls: set[str] = set()
     records: list[dict[str, Any]] = []
-    for p in range(1, pages + 1):
+    endpoints = [f"{base_url}?page={p}" for p in range(1, pages + 1)]
+    if cfg.get("include_visa_endpoint", True):
+        endpoints.append(f"{base_url}?visa_sponsorship=true")
+    for ep in endpoints:
         try:
-            data = http_get_json(f"{base_url}?page={p}", timeout=18)
+            data = http_get_json(ep, timeout=18)
         except Exception:
-            break
+            continue
         items = data.get("data") or []
         if not items:
-            break
-        total_seen += len(items)
+            continue
         for j in items:
+            ju = j.get("url") or ""
+            if ju in seen_urls:
+                continue
+            seen_urls.add(ju)
+            total_seen += 1
             rec = build_record(
                 company=j.get("company_name") or "Unknown",
                 ats="arbeitnow",
                 title=j.get("title", ""),
                 location=j.get("location") or ("Europe (Remote)" if j.get("remote") else ""),
-                url=j.get("url") or "",
+                url=ju,
                 raw_html_or_text=j.get("description") or "",
                 updated_at=j.get("created_at") or "",
                 profile=profile,
@@ -984,8 +1082,60 @@ def fetch_arbeitnow(cfg: dict[str, Any], profile: dict[str, Any]) -> tuple[list[
             if rec:
                 records.append(rec)
     confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
+    slug_label = f"{pages} pages + visa" if cfg.get("include_visa_endpoint", True) else f"{pages} pages"
     return records, {
-        "company": "Arbeitnow (EU Feed)", "ats": "arbeitnow", "slug": f"{pages} pages",
+        "company": "Arbeitnow (EU Feed)", "ats": "arbeitnow", "slug": slug_label,
+        "status": "ok", "total_jobs": total_seen, "eu_em_jobs": len(records),
+        "confirmed_reloc": confirmed,
+    }
+
+
+def fetch_jobtech_se(cfg: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Official Swedish Government Arbetsformedlingen / Platsbanken open JSON API."""
+    if not cfg.get("enabled", True):
+        return [], {"company": "Arbetsformedlingen (SE)", "ats": "jobtech_se", "slug": "feed", "status": "disabled", "total_jobs": 0, "eu_em_jobs": 0, "confirmed_reloc": 0}
+    base_url = cfg.get("url", "https://jobsearch.api.jobtechdev.se/search")
+    queries = cfg.get("queries") or ['"engineering manager"', '"senior engineering manager"']
+    seen_ids: set[str] = set()
+    records: list[dict[str, Any]] = []
+    total_seen = 0
+    for q in queries:
+        qs = urllib.parse.urlencode({"q": q, "limit": 100})
+        try:
+            data = http_get_json(f"{base_url}?{qs}", timeout=20)
+        except Exception as e:
+            if total_seen == 0:
+                return [], {"company": "Arbetsformedlingen (SE)", "ats": "jobtech_se", "slug": "platsbanken", "status": f"error: {str(e)[:70]}", "total_jobs": 0, "eu_em_jobs": 0, "confirmed_reloc": 0}
+            continue
+        for h in data.get("hits") or []:
+            hid = str(h.get("id") or "")
+            if hid in seen_ids:
+                continue
+            seen_ids.add(hid)
+            total_seen += 1
+            emp = (h.get("employer") or {}).get("name") or "Unknown"
+            addr = h.get("workplace_address") or {}
+            muni = addr.get("municipality") or addr.get("city") or ""
+            country = addr.get("country") or "Sweden"
+            loc_str = ", ".join(x for x in [muni, country] if x)
+            desc = (h.get("description") or {}).get("text") or ""
+            url = h.get("webpage_url") or ""
+            rec = build_record(
+                company=emp,
+                ats="jobtech_se",
+                title=h.get("headline") or "",
+                location=loc_str,
+                url=url,
+                raw_html_or_text=desc,
+                updated_at=h.get("publication_date") or "",
+                profile=profile,
+                tags=["sweden", "platsbanken"],
+            )
+            if rec:
+                records.append(rec)
+    confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
+    return records, {
+        "company": "Arbetsformedlingen (SE)", "ats": "jobtech_se", "slug": "platsbanken",
         "status": "ok", "total_jobs": total_seen, "eu_em_jobs": len(records),
         "confirmed_reloc": confirmed,
     }
@@ -1086,15 +1236,450 @@ def fetch_pinned_url(pin: dict[str, Any], profile: dict[str, Any]) -> tuple[dict
         return None, {"company": company, "ats": "pinned", "slug": url, "status": f"error: {str(e)[:80]}", "total_jobs": 0, "eu_em_jobs": 0, "confirmed_reloc": 0}
 
 
+def http_post_json(url: str, payload: dict[str, Any], timeout: int = 20) -> Any:
+    data = json.dumps(payload).encode("utf-8")
+    req = urllib.request.Request(
+        url,
+        data=data,
+        headers={
+            "User-Agent": USER_AGENT,
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode("utf-8", "replace"))
+
+
+def fetch_workday(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Workday public CXS JSON API (myworkdayjobs.com).
+    slug format: '<host>|<tenant>|<site>' (or pass explicit host/tenant/site keys).
+    """
+    company = entry["name"]
+    slug = entry.get("slug", "")
+    parts = slug.split("|") if "|" in slug else []
+    host = entry.get("host") or (parts[0] if len(parts) == 3 else "")
+    tenant = entry.get("tenant") or (parts[1] if len(parts) == 3 else "")
+    site = entry.get("site") or (parts[2] if len(parts) == 3 else "")
+    search_texts = entry.get("search_texts") or [
+        "Engineering Manager",
+        "Head of Engineering",
+        "Director of Engineering",
+    ]
+    api_url = f"https://{host}/wday/cxs/{tenant}/{site}/jobs"
+    seen_paths: set[str] = set()
+    candidates: list[dict[str, Any]] = []
+    total_reported = 0
+    for q in search_texts:
+        offset = 0
+        while offset < 100:
+            payload = {"appliedFacets": {}, "limit": 20, "offset": offset, "searchText": q}
+            data = http_post_json(api_url, payload, timeout=20)
+            total_reported = max(total_reported, int(data.get("total") or 0))
+            postings = data.get("jobPostings") or []
+            if not postings:
+                break
+            for p in postings:
+                ep = p.get("externalPath") or ""
+                if not ep or ep in seen_paths:
+                    continue
+                seen_paths.add(ep)
+                title = p.get("title") or ""
+                is_em, _ = classify_role(title)
+                if not is_em:
+                    continue
+                candidates.append(p)
+            offset += len(postings)
+            if offset >= int(data.get("total") or 0):
+                break
+
+    records: list[dict[str, Any]] = []
+    for p in candidates[:40]:
+        ep = p["externalPath"]
+        loc_hint = p.get("locationsText") or ""
+        try:
+            det = http_get_json(f"https://{host}/wday/cxs/{tenant}/{site}{ep}", timeout=16)
+        except Exception:
+            continue
+        jpi = det.get("jobPostingInfo") or {}
+        loc_parts = []
+        if jpi.get("location"):
+            loc_parts.append(str(jpi["location"]))
+        for al in jpi.get("additionalLocations") or []:
+            if al and str(al) not in loc_parts:
+                loc_parts.append(str(al))
+        country_name = ((jpi.get("country") or {}).get("descriptor")) or ""
+        if country_name and country_name not in " ".join(loc_parts):
+            loc_parts.append(str(country_name))
+        loc_str = prettify_location("; ".join(loc_parts) or loc_hint)
+        job_url = jpi.get("externalUrl") or f"https://{host}/{site}{ep}"
+        rec = build_record(
+            company=company,
+            ats="workday",
+            title=jpi.get("title") or p.get("title") or "",
+            location=loc_str,
+            url=job_url,
+            raw_html_or_text=jpi.get("jobDescription") or "",
+            updated_at=jpi.get("startDate") or "",
+            profile=profile,
+            workplace_type=str(jpi.get("remoteType") or ""),
+            tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
+        )
+        if rec:
+            records.append(rec)
+    confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
+    return records, {
+        "company": company, "ats": "workday", "slug": slug,
+        "status": "ok", "total_jobs": total_reported or len(seen_paths),
+        "eu_em_jobs": len(records), "confirmed_reloc": confirmed,
+    }
+
+
+def fetch_jobylon(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Jobylon public embed widget -> JobPosting JSON-LD on matching role pages."""
+    slug = str(entry["slug"])
+    company = entry["name"]
+    js = http_get_text(f"https://cdn.jobylon.com/jobs/companies/{slug}/embed/v1/", timeout=18)
+    job_urls = sorted(set(re.findall(r"https?://emp\.jobylon\.com/jobs/\d+-[^\"'\s<>\\]+/?", js)))
+    records: list[dict[str, Any]] = []
+    for ju in job_urls:
+        # Pre-filter by slug to avoid fetching unrelated postings
+        slug_part = re.sub(r"^\d+-", "", ju.rstrip("/").split("/")[-1]).replace("-", " ")
+        is_em, _ = classify_role(slug_part)
+        if not is_em:
+            continue
+        try:
+            page = http_get_text(ju, timeout=16)
+        except Exception:
+            continue
+        ld = extract_json_ld_job(page)
+        title = str((ld or {}).get("title") or slug_part)
+        posted = str((ld or {}).get("datePosted") or "")
+        desc = str((ld or {}).get("description") or page)
+        loc_str = ""
+        if ld:
+            jloc = ld.get("jobLocation")
+            if isinstance(jloc, list) and jloc:
+                jloc = jloc[0]
+            if isinstance(jloc, dict):
+                addr = jloc.get("address") or {}
+                if isinstance(addr, dict):
+                    parts = [addr.get("addressLocality"), addr.get("addressRegion"), addr.get("addressCountry")]
+                    loc_str = ", ".join(str(x) for x in parts if x)
+        if not loc_str:
+            loc_str = ", ".join(entry.get("hubs", ["Sweden"]))
+        loc_str = prettify_location(loc_str)
+        rec = build_record(
+            company=company,
+            ats="jobylon",
+            title=title,
+            location=loc_str,
+            url=ju,
+            raw_html_or_text=desc,
+            updated_at=posted,
+            profile=profile,
+            tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
+        )
+        if rec:
+            records.append(rec)
+    confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
+    return records, {
+        "company": company, "ats": "jobylon", "slug": slug,
+        "status": "ok", "total_jobs": len(job_urls),
+        "eu_em_jobs": len(records), "confirmed_reloc": confirmed,
+    }
+
+
+def fetch_deel(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Deel ATS public career page SSR JSON (jobs.deel.com/{slug})."""
+    slug = entry["slug"]
+    company = entry["name"]
+    page = http_get_text(f"https://jobs.deel.com/{slug}", timeout=22)
+    # Unescape Next.js RSC embedded JSON payloads to locate job objects cleanly
+    unesc = page.replace('\\"', '"')
+    # Deduplicate by posting id
+    matches = list(re.finditer(
+        r'"id":"([0-9a-f-]{36})","jobId":"[0-9a-f-]{36}","title":"([^"]+)"',
+        unesc,
+    ))
+    seen_ids: set[str] = set()
+    candidates: list[tuple[str, str, str, str]] = []
+    for m in matches:
+        pid, title = m.group(1), m.group(2)
+        if pid in seen_ids:
+            continue
+        seen_ids.add(pid)
+        is_em, _ = classify_role(title)
+        if not is_em:
+            continue
+        snippet = unesc[m.start():m.start() + 2500]
+        locs: list[str] = []
+        for lm in re.finditer(r'"location":\{"id":"[^"]+","name":"([^"]+)"(?:,"locationGroup":[^,]+)?,"country":\{"code":"([A-Z]{2})","name":"([^"]+)"', snippet):
+            city, cc, cname = lm.group(1), lm.group(2), lm.group(3)
+            label = f"{city}, {cname}" if city and city.lower() != cname.lower() else cname
+            if label not in locs:
+                locs.append(label)
+        loc_str = "; ".join(locs) or ", ".join(entry.get("hubs", ["Sweden"]))
+        wm_m = re.search(r'"workArrangementEnum":"([^"]+)"', snippet)
+        wm = (wm_m.group(1).replace("_", " ").title() if wm_m else "")
+        dt_m = re.search(r'"createdAt":"([^"]+)"', snippet)
+        posted = dt_m.group(1) if dt_m else ""
+        candidates.append((pid, title, loc_str, f"{wm}|{posted}"))
+
+    records: list[dict[str, Any]] = []
+    for pid, title, loc_str, meta in candidates[:25]:
+        wm, posted = meta.split("|", 1)
+        is_eu, _, _ = detect_europe_locations(loc_str)
+        if not is_eu:
+            continue
+        ju = f"https://jobs.deel.com/{slug}/job-details/{pid}/overview"
+        try:
+            detail_html = http_get_text(ju, timeout=18)
+        except Exception:
+            continue
+        rec = build_record(
+            company=company,
+            ats="deel",
+            title=title,
+            location=prettify_location(loc_str),
+            url=ju,
+            raw_html_or_text=detail_html,
+            updated_at=posted,
+            profile=profile,
+            workplace_type=wm,
+            tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
+        )
+        if rec:
+            records.append(rec)
+    confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
+    return records, {
+        "company": company, "ats": "deel", "slug": slug,
+        "status": "ok", "total_jobs": len(seen_ids),
+        "eu_em_jobs": len(records), "confirmed_reloc": confirmed,
+    }
+
+
+def fetch_eightfold(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Eightfold AI PCSX public JSON API (e.g. jobs.ericsson.com).
+    slug format: '<host>|<domain>' (optional location/queries keys).
+    """
+    company = entry["name"]
+    slug = entry["slug"]
+    parts = slug.split("|")
+    host = entry.get("host") or (parts[0] if len(parts) == 2 else slug)
+    domain = entry.get("domain") or (parts[1] if len(parts) == 2 else "")
+    queries = entry.get("search_texts") or ["Engineering Manager", "Head of Engineering", "Director of Engineering"]
+    location_filter = entry.get("location_filter", "Sweden")
+
+    seen_ids: set[str] = set()
+    candidates: list[dict[str, Any]] = []
+    total_reported = 0
+    for q in queries:
+        qs_dict: dict[str, Any] = {"domain": domain, "query": q, "start": 0}
+        if location_filter:
+            qs_dict["location"] = location_filter
+        url = f"https://{host}/api/pcsx/search?{urllib.parse.urlencode(qs_dict)}"
+        data = http_get_json(url, timeout=20)
+        positions = ((data.get("data") or {}).get("positions")) or []
+        total_reported = max(total_reported, int((data.get("data") or {}).get("count") or len(positions)))
+        for p in positions:
+            pid = str(p.get("id") or "")
+            if not pid or pid in seen_ids:
+                continue
+            seen_ids.add(pid)
+            title = p.get("name") or ""
+            is_em, _ = classify_role(title)
+            if not is_em:
+                continue
+            candidates.append(p)
+
+    records: list[dict[str, Any]] = []
+    for p in candidates[:30]:
+        pid = str(p["id"])
+        try:
+            det_resp = http_get_json(
+                f"https://{host}/api/pcsx/position_details?position_id={pid}&domain={urllib.parse.quote(domain)}",
+                timeout=16,
+            )
+            det = det_resp.get("data") or {}
+        except Exception:
+            det = {}
+        locs = det.get("standardizedLocations") or p.get("standardizedLocations") or det.get("locations") or p.get("locations") or []
+        loc_str = prettify_location("; ".join(str(x) for x in locs if x))
+        job_url = det.get("publicUrl") or (f"https://{host}{p.get('positionUrl')}" if p.get("positionUrl") else f"https://{host}/careers/job/{pid}")
+        rec = build_record(
+            company=company,
+            ats="eightfold",
+            title=det.get("name") or p.get("name") or "",
+            location=loc_str,
+            url=job_url,
+            raw_html_or_text=det.get("jobDescription") or "",
+            updated_at=det.get("postedTs") or p.get("postedTs") or "",
+            profile=profile,
+            workplace_type=str(det.get("workLocationOption") or p.get("workLocationOption") or ""),
+            department=str(det.get("department") or ""),
+            tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
+        )
+        if rec:
+            records.append(rec)
+    confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
+    return records, {
+        "company": company, "ats": "eightfold", "slug": slug,
+        "status": "ok", "total_jobs": total_reported or len(seen_ids),
+        "eu_em_jobs": len(records), "confirmed_reloc": confirmed,
+    }
+
+
+def fetch_sf_rss(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """SAP SuccessFactors RMK RSS 2.0 sitemap.xml feed (e.g. jobs.tetrapak.com/sitemap.xml)."""
+    import xml.etree.ElementTree as ET
+    company = entry["name"]
+    slug = entry["slug"]
+    rss_url = entry.get("rss_url") or f"https://{slug}/sitemap.xml"
+    rss = http_get_text(rss_url, timeout=25)
+    root = ET.fromstring(rss)
+    ch = root.find("channel")
+    items = ch.findall("item") if ch is not None else []
+    records: list[dict[str, Any]] = []
+    for item in items:
+        raw_title = (item.findtext("title") or "").strip()
+        # Often formatted as "Role Title (City, CC)"
+        title = raw_title
+        loc_str = ""
+        tm = re.match(r"^(.*?)\s*\(([^()]+)\)\s*$", raw_title)
+        if tm:
+            title = tm.group(1).strip()
+            loc_str = tm.group(2).strip()
+        is_em, _ = classify_role(title)
+        if not is_em:
+            continue
+        for elem in item.iter():
+            if elem.tag.endswith("location") and elem.text and elem.text.strip():
+                loc_str = elem.text.strip()
+                break
+        loc_str = prettify_location(loc_str or ", ".join(entry.get("hubs", [])))
+        link = (item.findtext("link") or "").strip()
+        desc = item.findtext("description") or ""
+        pub = (item.findtext("pubDate") or "").strip()
+        posted = ""
+        try:
+            import email.utils
+            posted = email.utils.parsedate_to_datetime(pub).date().isoformat()
+        except Exception:
+            posted = normalize_date(pub)
+        rec = build_record(
+            company=company,
+            ats="sf_rss",
+            title=title,
+            location=loc_str,
+            url=link,
+            raw_html_or_text=desc,
+            updated_at=posted,
+            profile=profile,
+            tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
+        )
+        if rec:
+            records.append(rec)
+    confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
+    return records, {
+        "company": company, "ats": "sf_rss", "slug": slug,
+        "status": "ok", "total_jobs": len(items),
+        "eu_em_jobs": len(records), "confirmed_reloc": confirmed,
+    }
+
+
+def fetch_sf_sitemap(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """SAP SuccessFactors RMK XML urlset sitemap.xml (e.g. jobs.scania.com/sitemap.xml)."""
+    import xml.etree.ElementTree as ET
+    company = entry["name"]
+    slug = entry["slug"]
+    sitemap_url = entry.get("sitemap_url") or f"https://{slug}/sitemap.xml"
+    xml_txt = http_get_text(sitemap_url, timeout=22)
+    root = ET.fromstring(xml_txt)
+    urls: list[tuple[str, str]] = []
+    for u_el in root:
+        loc_text = ""
+        lastmod = ""
+        for ch in u_el:
+            tag = ch.tag.split("}")[-1]
+            if tag == "loc" and ch.text:
+                loc_text = ch.text.strip()
+            elif tag == "lastmod" and ch.text:
+                lastmod = ch.text.strip()
+        if "/job/" in loc_text:
+            urls.append((loc_text, lastmod))
+
+    records: list[dict[str, Any]] = []
+    for ju, lastmod in urls:
+        m = re.search(r"/job/([^/]+)/\d+/?$", ju)
+        slug_text = urllib.parse.unquote(m.group(1)).replace("-", " ") if m else ""
+        is_em, _ = classify_role(slug_text)
+        if not is_em:
+            continue
+        try:
+            page = http_get_text(ju, timeout=16)
+        except Exception:
+            continue
+        title = ""
+        tm = re.search(r'itemprop=["\']title["\'][^>]*>([^<]+)<', page, re.I)
+        if tm:
+            title = html_lib.unescape(tm.group(1)).strip()
+        if not title:
+            tm2 = re.search(r"<title[^>]*>(.*?)</title>", page, re.I | re.S)
+            if tm2:
+                title = html_lib.unescape(re.sub(r"\s+Job Details.*$", "", tm2.group(1).strip(), flags=re.I))
+        country_cc = ""
+        cm = re.search(r'data-careersite-propertyid=["\']country["\'][^>]*>\s*([^<\s]+)\s*<', page, re.I)
+        if cm:
+            country_cc = cm.group(1).strip().lower()
+        city_hint = slug_text.split()[0] if slug_text else ""
+        country_name = ISO_COUNTRY_MAP.get(country_cc, country_cc.upper() if country_cc else "")
+        loc_str = prettify_location(", ".join(x for x in [city_hint, country_name] if x))
+        rec = build_record(
+            company=company,
+            ats="sf_sitemap",
+            title=title or slug_text,
+            location=loc_str,
+            url=ju,
+            raw_html_or_text=page,
+            updated_at=lastmod,
+            profile=profile,
+            tags=entry.get("tags", []),
+            dk_fast_track=bool(entry.get("dk_fast_track")),
+        )
+        if rec:
+            records.append(rec)
+    confirmed = sum(1 for r in records if r["tier"] in ("relocation_and_visa", "relocation", "visa_only"))
+    return records, {
+        "company": company, "ats": "sf_sitemap", "slug": slug,
+        "status": "ok", "total_jobs": len(urls),
+        "eu_em_jobs": len(records), "confirmed_reloc": confirmed,
+    }
+
+
 def fetch_company(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     ats = entry.get("ats", "").lower()
     dispatch = {
         "greenhouse": fetch_greenhouse,
         "ashby": fetch_ashby,
         "lever": fetch_lever,
+        "lever_eu": fetch_lever_eu,
         "smartrecruiters": fetch_smartrecruiters,
         "recruitee": fetch_recruitee,
         "workable": fetch_workable,
+        "teamtailor": fetch_teamtailor,
+        "workday": fetch_workday,
+        "jobylon": fetch_jobylon,
+        "deel": fetch_deel,
+        "eightfold": fetch_eightfold,
+        "sf_rss": fetch_sf_rss,
+        "sf_sitemap": fetch_sf_sitemap,
     }
     fn = dispatch.get(ats)
     if not fn:
@@ -1112,9 +1697,10 @@ def fetch_company(entry: dict[str, Any], profile: dict[str, Any]) -> tuple[list[
 # ---------------------------------------------------------------------------
 
 TIER_RANK = {
-    "relocation_and_visa": 4,
-    "relocation": 3,
-    "visa_only": 2,
+    "relocation_and_visa": 5,
+    "relocation": 4,
+    "visa_only": 3,
+    "dk_fast_track": 2,
     "verify": 1,
     "rejected": 0,
 }
@@ -1295,7 +1881,14 @@ def update_state(fresh_records: list[dict[str, Any]], now_iso: str) -> list[dict
     return list(jobs_map.values())
 
 
-def build_dashboard(jobs: list[dict[str, Any]], report: dict[str, Any], profile: dict[str, Any], companies_cfg: dict[str, Any]) -> None:
+def build_dashboard(
+    jobs: list[dict[str, Any]],
+    report: dict[str, Any],
+    profile: dict[str, Any],
+    companies_cfg: dict[str, Any],
+    us_jobs: list[dict[str, Any]] | None = None,
+    us_report: dict[str, Any] | None = None,
+) -> None:
     if not TEMPLATE_FILE.exists():
         print(f"ERROR: Missing template at {TEMPLATE_FILE}", file=sys.stderr)
         sys.exit(1)
@@ -1311,6 +1904,8 @@ def build_dashboard(jobs: list[dict[str, Any]], report: dict[str, Any], profile:
         ),
     )
 
+    us_rep = us_report or {}
+    salary_data = load_json(DATA_DIR / "salary_benchmarks.json", {"locations": []})
     payload = {
         "meta": {
             "generated_at": report.get("timestamp"),
@@ -1329,6 +1924,17 @@ def build_dashboard(jobs: list[dict[str, Any]], report: dict[str, Any], profile:
         "jobs": jobs_sorted,
         "sources": report.get("sources", []),
         "pinned_count": len(companies_cfg.get("pinned_urls", [])),
+        "us_meta": {
+            "companies_scanned": us_rep.get("companies_scanned", 0),
+            "companies_ok": us_rep.get("companies_ok", 0),
+            "total_raw_jobs": us_rep.get("total_raw_jobs", 0),
+            "us_em_total": us_rep.get("us_em_total", 0),
+            "rejected_restricted": us_rep.get("rejected_restricted", 0),
+            "active_counts": us_rep.get("active_counts", {}),
+        },
+        "us_jobs": us_jobs or [],
+        "us_sources": us_rep.get("sources", []),
+        "salary_analysis": salary_data,
     }
 
     encoded = json.dumps(payload, ensure_ascii=False).replace("</script>", "<\\/script>").replace("<!--", "<\\!--")
@@ -1355,6 +1961,7 @@ def main() -> None:
     parser.add_argument("--company", default="", help="Company name when using --add-url")
     parser.add_argument("--hub", default="Europe", help="Country/hub label when using --add-url")
     parser.add_argument("--quiet", action="store_true", help="Print only compact summary")
+    parser.add_argument("--skip-us", action="store_true", help="Skip scanning US H-1B sponsor boards")
     args = parser.parse_args()
 
     if args.add_url:
@@ -1369,8 +1976,10 @@ def main() -> None:
         state = load_json(STATE_FILE, {"jobs": {}, "scan_count": 0})
         report = load_json(REPORT_FILE, {"timestamp": dt.datetime.now(dt.timezone.utc).isoformat()})
         jobs = list(state.get("jobs", {}).values())
-        build_dashboard(jobs, report, profile, companies_cfg)
-        print(f"Rebuilt {DASHBOARD_FILE} with {len(jobs)} tracked jobs.")
+        us_state = load_json(DATA_DIR / "us_jobs_state.json", {"jobs": {}})
+        us_jobs = list(us_state.get("jobs", {}).values())
+        build_dashboard(jobs, report, profile, companies_cfg, us_jobs=us_jobs, us_report=report.get("us", {}))
+        print(f"Rebuilt {DASHBOARD_FILE} with {len(jobs)} EU jobs and {len(us_jobs)} US H-1B jobs.")
         return
 
     now_utc = dt.datetime.now(dt.timezone.utc)
@@ -1391,6 +2000,7 @@ def main() -> None:
         comp_futs = [ex.submit(fetch_company, entry, profile) for entry in companies]
         pin_futs = [ex.submit(fetch_pinned_url, pin, profile) for pin in pinned]
         an_fut = ex.submit(fetch_arbeitnow, feeds.get("arbeitnow", {}), profile)
+        jt_fut = ex.submit(fetch_jobtech_se, feeds.get("jobtech_se", {}), profile)
 
         for fut in concurrent.futures.as_completed(comp_futs):
             recs, diag = fut.result()
@@ -1406,6 +2016,10 @@ def main() -> None:
         an_recs, an_diag = an_fut.result()
         all_records.extend(an_recs)
         sources_report.append(an_diag)
+
+        jt_recs, jt_diag = jt_fut.result()
+        all_records.extend(jt_recs)
+        sources_report.append(jt_diag)
 
     # Merge any agent-discovered postings from search_web
     all_records = merge_web_discovered(all_records, profile)
@@ -1423,10 +2037,26 @@ def main() -> None:
     reloc_visa = sum(1 for j in active_jobs if j["tier"] == "relocation_and_visa")
     reloc_only = sum(1 for j in active_jobs if j["tier"] == "relocation")
     visa_only = sum(1 for j in active_jobs if j["tier"] == "visa_only")
+    dk_ft = sum(1 for j in active_jobs if j["tier"] == "dk_fast_track")
     verify_cnt = sum(1 for j in active_jobs if j["tier"] == "verify")
     new_cnt = sum(1 for j in active_jobs if j.get("is_new"))
     ok_cnt = sum(1 for s in sources_report if s.get("status") == "ok")
     err_cnt = sum(1 for s in sources_report if str(s.get("status", "")).startswith(("HTTP", "error")))
+
+    # US H-1B sponsor scan (kept in separate state file & dashboard tab)
+    us_jobs: list[dict[str, Any]] = []
+    us_report: dict[str, Any] = {}
+    if not args.skip_us:
+        sys.path.insert(0, str(SCRIPTS_DIR))
+        import fetch_us_jobs
+        if not args.quiet:
+            print("Scanning US H-1B sponsor boards...")
+        us_jobs, us_report = fetch_us_jobs.run_us_scan(sys.modules[__name__], profile, now_iso)
+    else:
+        prev_rep = load_json(REPORT_FILE, {})
+        us_report = prev_rep.get("us", {})
+        us_state = load_json(DATA_DIR / "us_jobs_state.json", {"jobs": {}})
+        us_jobs = list(us_state.get("jobs", {}).values())
 
     report = {
         "timestamp": now_iso,
@@ -1442,21 +2072,32 @@ def main() -> None:
             "relocation_and_visa": reloc_visa,
             "relocation": reloc_only,
             "visa_only": visa_only,
+            "dk_fast_track": dk_ft,
             "verify": verify_cnt,
             "new": new_cnt,
         },
         "sources": sources_report,
+        "us": us_report,
     }
     save_json(REPORT_FILE, report)
-    build_dashboard(all_jobs, report, profile, companies_cfg)
+    build_dashboard(all_jobs, report, profile, companies_cfg, us_jobs=us_jobs, us_report=us_report)
 
     print(
         f"Scan #{report['scan_count']} complete ({report['timestamp_ist']}): "
         f"{ok_cnt}/{len(sources_report)} sources OK, {report['total_raw_jobs']} total postings scanned, "
         f"{len(deduped)} EU EM roles found -> "
-        f"{reloc_visa} Reloc+Visa | {reloc_only} Reloc | {visa_only} Visa Only | {verify_cnt} Needs Verify | "
+        f"{reloc_visa} Reloc+Visa | {reloc_only} Reloc | {visa_only} Visa Only | {dk_ft} DK Fast-Track | {verify_cnt} Needs Verify | "
         f"{rejected_count} filtered out (no reloc/visa) | {new_cnt} new."
     )
+    if us_report:
+        uac = us_report.get("active_counts", {})
+        print(
+            f"US H-1B Scan: {us_report.get('companies_ok', 0)}/{us_report.get('companies_scanned', 0)} OK, "
+            f"{us_report.get('total_raw_jobs', 0)} postings, {us_report.get('us_em_total', 0)} US EM roles -> "
+            f"{uac.get('us_reloc_and_visa', 0)} WorkAuth+Reloc | {uac.get('us_visa_sponsor', 0)} Visa Sponsor | "
+            f"{uac.get('us_h1b_active', 0)} 2023 Init | {uac.get('us_h1b_transfer', 0)} 2023 Cont Only | "
+            f"{us_report.get('rejected_restricted', 0)} restricted/excluded."
+        )
     print(f"Dashboard updated: {DASHBOARD_FILE}")
     if err_cnt and not args.quiet:
         print(f"Sources with errors ({err_cnt}):")

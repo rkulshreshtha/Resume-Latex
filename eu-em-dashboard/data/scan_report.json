@@ -1,37 +1,65 @@
 {
-  "timestamp": "2026-12-19T09:20:13+00:00",
-  "timestamp_ist": "2026-12-19 14:50 IST",
-  "scan_count": 1,
-  "companies_scanned": 116,
-  "companies_ok": 116,
+  "timestamp": "2026-12-22T19:51:44+00:00",
+  "timestamp_ist": "2026-12-23 01:21 IST",
+  "scan_count": 10,
+  "companies_scanned": 191,
+  "companies_ok": 191,
   "companies_errors": 0,
-  "total_raw_jobs": 18794,
-  "eu_em_total": 75,
-  "rejected_no_reloc": 69,
+  "total_raw_jobs": 23663,
+  "eu_em_total": 149,
+  "rejected_no_reloc": 115,
   "active_counts": {
-    "relocation_and_visa": 3,
-    "relocation": 1,
-    "visa_only": 2,
+    "relocation_and_visa": 11,
+    "relocation": 13,
+    "visa_only": 3,
+    "dk_fast_track": 7,
     "verify": 0,
-    "new": 0
+    "new": 34
   },
   "sources": [
+    {
+      "company": "Preply",
+      "ats": "ashby",
+      "slug": "preply",
+      "status": "ok",
+      "total_jobs": 103,
+      "eu_em_jobs": 12,
+      "confirmed_reloc": 6
+    },
     {
       "company": "Monzo",
       "ats": "greenhouse",
       "slug": "monzo",
       "status": "ok",
-      "total_jobs": 58,
+      "total_jobs": 64,
       "eu_em_jobs": 3,
       "confirmed_reloc": 3
     },
     {
-      "company": "Arbeitnow (EU Feed)",
-      "ats": "arbeitnow",
-      "slug": "5 pages",
+      "company": "Arbetsformedlingen (SE)",
+      "ats": "jobtech_se",
+      "slug": "platsbanken",
       "status": "ok",
-      "total_jobs": 1500,
-      "eu_em_jobs": 9,
+      "total_jobs": 37,
+      "eu_em_jobs": 15,
+      "confirmed_reloc": 1
+    },
+    {
+      "company": "Axis Communications",
+      "ats": "workday",
+      "slug": "axis.wd3.myworkdayjobs.com|axis|External_Career_Site",
+      "status": "ok",
+      "total_jobs": 59,
+      "eu_em_jobs": 4,
+      "confirmed_reloc": 1
+    },
+    {
+      "company": "Affirm",
+      "ats": "pinned",
+      "slug": "https://job-boards.greenhouse.io/affirm/jobs/8043027003",
+      "status": "ok",
+      "total_jobs": 1,
+      "eu_em_jobs": 1,
       "confirmed_reloc": 1
     },
     {
@@ -39,7 +67,16 @@
       "ats": "greenhouse",
       "slug": "anthropic",
       "status": "ok",
-      "total_jobs": 726,
+      "total_jobs": 731,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 1
+    },
+    {
+      "company": "GreenFlux",
+      "ats": "recruitee",
+      "slug": "greenflux",
+      "status": "ok",
+      "total_jobs": 7,
       "eu_em_jobs": 1,
       "confirmed_reloc": 1
     },
@@ -49,6 +86,24 @@
       "slug": "https://join.com/companies/join/17037028-engineering-manager-m-f-d",
       "status": "ok",
       "total_jobs": 1,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 1
+    },
+    {
+      "company": "JOIN",
+      "ats": "join.com",
+      "slug": "https://join.com/companies/join/17037461-engineering-manager",
+      "status": "ok",
+      "total_jobs": 1,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 1
+    },
+    {
+      "company": "Lunar Bank",
+      "ats": "teamtailor",
+      "slug": "lunar",
+      "status": "ok",
+      "total_jobs": 26,
       "eu_em_jobs": 1,
       "confirmed_reloc": 1
     },
@@ -71,20 +126,20 @@
       "confirmed_reloc": 1
     },
     {
-      "company": "n8n",
-      "ats": "ashby",
-      "slug": "n8n",
+      "company": "Arbeitnow (EU Feed)",
+      "ats": "arbeitnow",
+      "slug": "5 pages + visa",
       "status": "ok",
-      "total_jobs": 78,
-      "eu_em_jobs": 1,
-      "confirmed_reloc": 1
+      "total_jobs": 1562,
+      "eu_em_jobs": 18,
+      "confirmed_reloc": 0
     },
     {
       "company": "Tide",
       "ats": "greenhouse",
       "slug": "tide",
       "status": "ok",
-      "total_jobs": 91,
+      "total_jobs": 89,
       "eu_em_jobs": 15,
       "confirmed_reloc": 0
     },
@@ -93,7 +148,7 @@
       "ats": "greenhouse",
       "slug": "mongodb",
       "status": "ok",
-      "total_jobs": 455,
+      "total_jobs": 445,
       "eu_em_jobs": 7,
       "confirmed_reloc": 0
     },
@@ -102,7 +157,7 @@
       "ats": "greenhouse",
       "slug": "intercom",
       "status": "ok",
-      "total_jobs": 160,
+      "total_jobs": 159,
       "eu_em_jobs": 5,
       "confirmed_reloc": 0
     },
@@ -111,16 +166,16 @@
       "ats": "greenhouse",
       "slug": "deliveroo",
       "status": "ok",
-      "total_jobs": 188,
+      "total_jobs": 180,
       "eu_em_jobs": 4,
       "confirmed_reloc": 0
     },
     {
-      "company": "GitLab",
+      "company": "Finom",
       "ats": "greenhouse",
-      "slug": "gitlab",
+      "slug": "finom",
       "status": "ok",
-      "total_jobs": 228,
+      "total_jobs": 46,
       "eu_em_jobs": 4,
       "confirmed_reloc": 0
     },
@@ -129,7 +184,7 @@
       "ats": "ashby",
       "slug": "legora",
       "status": "ok",
-      "total_jobs": 320,
+      "total_jobs": 315,
       "eu_em_jobs": 4,
       "confirmed_reloc": 0
     },
@@ -138,25 +193,16 @@
       "ats": "greenhouse",
       "slug": "cloudflare",
       "status": "ok",
-      "total_jobs": 561,
+      "total_jobs": 558,
       "eu_em_jobs": 3,
       "confirmed_reloc": 0
     },
     {
-      "company": "Elastic",
+      "company": "GitLab",
       "ats": "greenhouse",
-      "slug": "elastic",
+      "slug": "gitlab",
       "status": "ok",
-      "total_jobs": 324,
-      "eu_em_jobs": 3,
-      "confirmed_reloc": 0
-    },
-    {
-      "company": "H&M Group",
-      "ats": "smartrecruiters",
-      "slug": "HMGroup",
-      "status": "ok",
-      "total_jobs": 1399,
+      "total_jobs": 231,
       "eu_em_jobs": 3,
       "confirmed_reloc": 0
     },
@@ -165,7 +211,25 @@
       "ats": "ashby",
       "slug": "openai",
       "status": "ok",
-      "total_jobs": 908,
+      "total_jobs": 891,
+      "eu_em_jobs": 3,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Proton",
+      "ats": "greenhouse",
+      "slug": "proton",
+      "status": "ok",
+      "total_jobs": 42,
+      "eu_em_jobs": 3,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Siteimprove",
+      "ats": "lever_eu",
+      "slug": "siteimprove",
+      "status": "ok",
+      "total_jobs": 11,
       "eu_em_jobs": 3,
       "confirmed_reloc": 0
     },
@@ -183,7 +247,25 @@
       "ats": "ashby",
       "slug": "alan",
       "status": "ok",
-      "total_jobs": 122,
+      "total_jobs": 117,
+      "eu_em_jobs": 2,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Elastic",
+      "ats": "greenhouse",
+      "slug": "elastic",
+      "status": "ok",
+      "total_jobs": 318,
+      "eu_em_jobs": 2,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "H&M Group",
+      "ats": "smartrecruiters",
+      "slug": "HMGroup",
+      "status": "ok",
+      "total_jobs": 1376,
       "eu_em_jobs": 2,
       "confirmed_reloc": 0
     },
@@ -192,7 +274,7 @@
       "ats": "greenhouse",
       "slug": "hellofresh",
       "status": "ok",
-      "total_jobs": 340,
+      "total_jobs": 332,
       "eu_em_jobs": 2,
       "confirmed_reloc": 0
     },
@@ -201,7 +283,16 @@
       "ats": "ashby",
       "slug": "mollie",
       "status": "ok",
-      "total_jobs": 41,
+      "total_jobs": 42,
+      "eu_em_jobs": 2,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Pennylane",
+      "ats": "ashby",
+      "slug": "pennylane",
+      "status": "ok",
+      "total_jobs": 209,
       "eu_em_jobs": 2,
       "confirmed_reloc": 0
     },
@@ -210,7 +301,7 @@
       "ats": "greenhouse",
       "slug": "reddit",
       "status": "ok",
-      "total_jobs": 175,
+      "total_jobs": 172,
       "eu_em_jobs": 2,
       "confirmed_reloc": 0
     },
@@ -219,7 +310,7 @@
       "ats": "greenhouse",
       "slug": "stripe",
       "status": "ok",
-      "total_jobs": 741,
+      "total_jobs": 729,
       "eu_em_jobs": 2,
       "confirmed_reloc": 0
     },
@@ -228,7 +319,7 @@
       "ats": "greenhouse",
       "slug": "toast",
       "status": "ok",
-      "total_jobs": 306,
+      "total_jobs": 314,
       "eu_em_jobs": 2,
       "confirmed_reloc": 0
     },
@@ -237,7 +328,7 @@
       "ats": "greenhouse",
       "slug": "truecaller",
       "status": "ok",
-      "total_jobs": 38,
+      "total_jobs": 39,
       "eu_em_jobs": 2,
       "confirmed_reloc": 0
     },
@@ -251,11 +342,20 @@
       "confirmed_reloc": 0
     },
     {
+      "company": "ALTEN",
+      "ats": "smartrecruiters",
+      "slug": "ALTEN",
+      "status": "ok",
+      "total_jobs": 1189,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
       "company": "Adyen",
       "ats": "greenhouse",
       "slug": "adyen",
       "status": "ok",
-      "total_jobs": 206,
+      "total_jobs": 200,
       "eu_em_jobs": 1,
       "confirmed_reloc": 0
     },
@@ -264,16 +364,34 @@
       "ats": "greenhouse",
       "slug": "airbnb",
       "status": "ok",
-      "total_jobs": 189,
+      "total_jobs": 196,
       "eu_em_jobs": 1,
       "confirmed_reloc": 0
     },
     {
-      "company": "Channable",
-      "ats": "recruitee",
-      "slug": "channable",
+      "company": "Chainalysis",
+      "ats": "ashby",
+      "slug": "chainalysis-careers",
       "status": "ok",
-      "total_jobs": 8,
+      "total_jobs": 54,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "DNB Carnegie",
+      "ats": "lever",
+      "slug": "dnb",
+      "status": "ok",
+      "total_jobs": 82,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "DataSnipper",
+      "ats": "ashby",
+      "slug": "datasnipper",
+      "status": "ok",
+      "total_jobs": 27,
       "eu_em_jobs": 1,
       "confirmed_reloc": 0
     },
@@ -282,7 +400,16 @@
       "ats": "ashby",
       "slug": "deepl",
       "status": "ok",
-      "total_jobs": 6,
+      "total_jobs": 7,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Einride",
+      "ats": "jobylon",
+      "slug": "3143",
+      "status": "ok",
+      "total_jobs": 24,
       "eu_em_jobs": 1,
       "confirmed_reloc": 0
     },
@@ -291,7 +418,7 @@
       "ats": "greenhouse",
       "slug": "gocardless",
       "status": "ok",
-      "total_jobs": 27,
+      "total_jobs": 28,
       "eu_em_jobs": 1,
       "confirmed_reloc": 0
     },
@@ -305,20 +432,65 @@
       "confirmed_reloc": 0
     },
     {
-      "company": "Okta",
-      "ats": "greenhouse",
-      "slug": "okta",
+      "company": "Maersk",
+      "ats": "workday",
+      "slug": "maersk.wd3.myworkdayjobs.com|maersk|Maersk_Careers",
       "status": "ok",
-      "total_jobs": 332,
+      "total_jobs": 47,
       "eu_em_jobs": 1,
       "confirmed_reloc": 0
     },
     {
-      "company": "Pennylane",
-      "ats": "ashby",
-      "slug": "pennylane",
+      "company": "OHB Sweden",
+      "ats": "teamtailor",
+      "slug": "ohbsweden",
       "status": "ok",
-      "total_jobs": 208,
+      "total_jobs": 23,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Okta",
+      "ats": "greenhouse",
+      "slug": "okta",
+      "status": "ok",
+      "total_jobs": 328,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Sendcloud",
+      "ats": "teamtailor",
+      "slug": "sendcloud",
+      "status": "ok",
+      "total_jobs": 30,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "SimCorp",
+      "ats": "workday",
+      "slug": "simcorp.wd3.myworkdayjobs.com|simcorp|simcorp_jobs",
+      "status": "ok",
+      "total_jobs": 121,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Synthesia",
+      "ats": "ashby",
+      "slug": "synthesia",
+      "status": "ok",
+      "total_jobs": 14,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Tetra Pak",
+      "ats": "sf_rss",
+      "slug": "jobs.tetrapak.com",
+      "status": "ok",
+      "total_jobs": 235,
       "eu_em_jobs": 1,
       "confirmed_reloc": 0
     },
@@ -332,12 +504,66 @@
       "confirmed_reloc": 0
     },
     {
+      "company": "Veo Technologies",
+      "ats": "lever",
+      "slug": "veo",
+      "status": "ok",
+      "total_jobs": 27,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Visma e-conomic",
+      "ats": "teamtailor",
+      "slug": "vismaeconomic",
+      "status": "ok",
+      "total_jobs": 10,
+      "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
       "company": "Wise",
       "ats": "smartrecruiters",
       "slug": "Wise",
       "status": "ok",
-      "total_jobs": 319,
+      "total_jobs": 288,
       "eu_em_jobs": 1,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "3Shape",
+      "ats": "teamtailor",
+      "slug": "3shape",
+      "status": "ok",
+      "total_jobs": 6,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "ALIPES",
+      "ats": "teamtailor",
+      "slug": "alipes",
+      "status": "ok",
+      "total_jobs": 7,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Abacus Medicine",
+      "ats": "teamtailor",
+      "slug": "abacusmedicine",
+      "status": "ok",
+      "total_jobs": 14,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Alfa Laval",
+      "ats": "workday",
+      "slug": "alfalaval.wd3.myworkdayjobs.com|alfalaval|Alfa_Laval_jobs",
+      "status": "ok",
+      "total_jobs": 211,
+      "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
     {
@@ -345,7 +571,16 @@
       "ats": "greenhouse",
       "slug": "algolia",
       "status": "ok",
-      "total_jobs": 25,
+      "total_jobs": 20,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Antaros Medical",
+      "ats": "teamtailor",
+      "slug": "antarosmedical",
+      "status": "ok",
+      "total_jobs": 6,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -354,7 +589,16 @@
       "ats": "greenhouse",
       "slug": "apaleo",
       "status": "ok",
-      "total_jobs": 11,
+      "total_jobs": 8,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "AstraZeneca",
+      "ats": "workday",
+      "slug": "astrazeneca.wd3.myworkdayjobs.com|astrazeneca|Careers",
+      "status": "ok",
+      "total_jobs": 66,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -363,7 +607,7 @@
       "ats": "ashby",
       "slug": "attio",
       "status": "ok",
-      "total_jobs": 23,
+      "total_jobs": 24,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -372,7 +616,34 @@
       "ats": "greenhouse",
       "slug": "auto1group",
       "status": "ok",
-      "total_jobs": 512,
+      "total_jobs": 504,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "BUX",
+      "ats": "teamtailor",
+      "slug": "getbux",
+      "status": "ok",
+      "total_jobs": 3,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Better Collective",
+      "ats": "recruitee",
+      "slug": "bettercollective",
+      "status": "ok",
+      "total_jobs": 6,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "BioArctic",
+      "ats": "teamtailor",
+      "slug": "bioarctic",
+      "status": "ok",
+      "total_jobs": 5,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -381,7 +652,7 @@
       "ats": "greenhouse",
       "slug": "bitpanda",
       "status": "ok",
-      "total_jobs": 24,
+      "total_jobs": 20,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -395,11 +666,29 @@
       "confirmed_reloc": 0
     },
     {
+      "company": "Bol.com",
+      "ats": "greenhouse",
+      "slug": "bolcom",
+      "status": "ok",
+      "total_jobs": 34,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Boliden",
+      "ats": "workday",
+      "slug": "boliden.wd3.myworkdayjobs.com|boliden|BolidenJobs",
+      "status": "ok",
+      "total_jobs": 11,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
       "company": "Braze",
       "ats": "greenhouse",
       "slug": "braze",
       "status": "ok",
-      "total_jobs": 377,
+      "total_jobs": 372,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -408,7 +697,7 @@
       "ats": "greenhouse",
       "slug": "brex",
       "status": "ok",
-      "total_jobs": 283,
+      "total_jobs": 282,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -426,7 +715,7 @@
       "ats": "greenhouse",
       "slug": "catawiki",
       "status": "ok",
-      "total_jobs": 22,
+      "total_jobs": 21,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -436,6 +725,15 @@
       "slug": "celonis",
       "status": "ok",
       "total_jobs": 251,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Channable",
+      "ats": "recruitee",
+      "slug": "channable",
+      "status": "ok",
+      "total_jobs": 7,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -462,7 +760,7 @@
       "ats": "ashby",
       "slug": "cohere",
       "status": "ok",
-      "total_jobs": 135,
+      "total_jobs": 139,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -471,7 +769,7 @@
       "ats": "greenhouse",
       "slug": "coinbase",
       "status": "ok",
-      "total_jobs": 221,
+      "total_jobs": 220,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -480,7 +778,7 @@
       "ats": "greenhouse",
       "slug": "collibra",
       "status": "ok",
-      "total_jobs": 20,
+      "total_jobs": 21,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -489,7 +787,52 @@
       "ats": "greenhouse",
       "slug": "contentful",
       "status": "ok",
-      "total_jobs": 44,
+      "total_jobs": 16,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Coolblue",
+      "ats": "smartrecruiters",
+      "slug": "coolblue",
+      "status": "ok",
+      "total_jobs": 378,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "CorPower Ocean",
+      "ats": "teamtailor",
+      "slug": "corpowerocean",
+      "status": "ok",
+      "total_jobs": 18,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Coretura",
+      "ats": "teamtailor",
+      "slug": "coretura",
+      "status": "ok",
+      "total_jobs": 1,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Corti",
+      "ats": "ashby",
+      "slug": "corti",
+      "status": "ok",
+      "total_jobs": 5,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Danske Commodities",
+      "ats": "teamtailor",
+      "slug": "danskecommoditiesas",
+      "status": "ok",
+      "total_jobs": 5,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -498,7 +841,7 @@
       "ats": "greenhouse",
       "slug": "databricks",
       "status": "ok",
-      "total_jobs": 745,
+      "total_jobs": 731,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -507,7 +850,7 @@
       "ats": "greenhouse",
       "slug": "datadog",
       "status": "ok",
-      "total_jobs": 392,
+      "total_jobs": 394,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -516,7 +859,7 @@
       "ats": "smartrecruiters",
       "slug": "DeliveryHero",
       "status": "ok",
-      "total_jobs": 800,
+      "total_jobs": 795,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -525,7 +868,7 @@
       "ats": "greenhouse",
       "slug": "discord",
       "status": "ok",
-      "total_jobs": 23,
+      "total_jobs": 24,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -534,7 +877,7 @@
       "ats": "greenhouse",
       "slug": "doordashusa",
       "status": "ok",
-      "total_jobs": 389,
+      "total_jobs": 392,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -543,7 +886,52 @@
       "ats": "ashby",
       "slug": "elevenlabs",
       "status": "ok",
-      "total_jobs": 87,
+      "total_jobs": 79,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Embark Studios",
+      "ats": "teamtailor",
+      "slug": "embarkstudios",
+      "status": "ok",
+      "total_jobs": 4,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Ericsson",
+      "ats": "eightfold",
+      "slug": "jobs.ericsson.com|ericsson.com",
+      "status": "ok",
+      "total_jobs": 50,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "FLATPAY",
+      "ats": "teamtailor",
+      "slug": "flatpay",
+      "status": "ok",
+      "total_jobs": 100,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Famly",
+      "ats": "recruitee",
+      "slug": "famly",
+      "status": "ok",
+      "total_jobs": 5,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Fidamy",
+      "ats": "ashby",
+      "slug": "fidamy",
+      "status": "ok",
+      "total_jobs": 7,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -566,11 +954,20 @@
       "confirmed_reloc": 0
     },
     {
+      "company": "Fourthline",
+      "ats": "greenhouse",
+      "slug": "fourthline",
+      "status": "ok",
+      "total_jobs": 3,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
       "company": "FreeNow",
       "ats": "greenhouse",
       "slug": "freenow",
       "status": "ok",
-      "total_jobs": 18,
+      "total_jobs": 0,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -579,7 +976,7 @@
       "ats": "greenhouse",
       "slug": "grafanalabs",
       "status": "ok",
-      "total_jobs": 111,
+      "total_jobs": 102,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -588,7 +985,25 @@
       "ats": "greenhouse",
       "slug": "gymshark",
       "status": "ok",
-      "total_jobs": 6,
+      "total_jobs": 11,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Hitachi Energy",
+      "ats": "workday",
+      "slug": "hitachi.wd1.myworkdayjobs.com|hitachi|hitachi",
+      "status": "ok",
+      "total_jobs": 153,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "IMC",
+      "ats": "greenhouse",
+      "slug": "imc",
+      "status": "ok",
+      "total_jobs": 142,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -597,7 +1012,7 @@
       "ats": "greenhouse",
       "slug": "jetbrains",
       "status": "ok",
-      "total_jobs": 7,
+      "total_jobs": 6,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -606,7 +1021,25 @@
       "ats": "lever",
       "slug": "jobandtalent",
       "status": "ok",
-      "total_jobs": 30,
+      "total_jobs": 29,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Klarna",
+      "ats": "deel",
+      "slug": "klarna",
+      "status": "ok",
+      "total_jobs": 95,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Koenigsegg",
+      "ats": "jobylon",
+      "slug": "2137",
+      "status": "ok",
+      "total_jobs": 5,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -615,7 +1048,16 @@
       "ats": "greenhouse",
       "slug": "launchdarkly",
       "status": "ok",
-      "total_jobs": 32,
+      "total_jobs": 29,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Lenus eHealth",
+      "ats": "teamtailor",
+      "slug": "lenus",
+      "status": "ok",
+      "total_jobs": 8,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -624,7 +1066,16 @@
       "ats": "ashby",
       "slug": "linear",
       "status": "ok",
-      "total_jobs": 32,
+      "total_jobs": 33,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Linkfire",
+      "ats": "smartrecruiters",
+      "slug": "linkfire",
+      "status": "ok",
+      "total_jobs": 1,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -633,7 +1084,7 @@
       "ats": "ashby",
       "slug": "lottie",
       "status": "ok",
-      "total_jobs": 1,
+      "total_jobs": 3,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -642,7 +1093,7 @@
       "ats": "ashby",
       "slug": "lovable",
       "status": "ok",
-      "total_jobs": 78,
+      "total_jobs": 77,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -651,7 +1102,25 @@
       "ats": "greenhouse",
       "slug": "lyft",
       "status": "ok",
-      "total_jobs": 141,
+      "total_jobs": 158,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Lyten",
+      "ats": "workday",
+      "slug": "lyten.wd503.myworkdayjobs.com|lyten|Lyten_EU_Career_Site",
+      "status": "ok",
+      "total_jobs": 28,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "MFT Energy",
+      "ats": "teamtailor",
+      "slug": "mftenergyas",
+      "status": "ok",
+      "total_jobs": 2,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -660,7 +1129,7 @@
       "ats": "ashby",
       "slug": "marshmallow",
       "status": "ok",
-      "total_jobs": 11,
+      "total_jobs": 9,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -678,7 +1147,7 @@
       "ats": "greenhouse",
       "slug": "mirakl",
       "status": "ok",
-      "total_jobs": 24,
+      "total_jobs": 23,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -696,7 +1165,16 @@
       "ats": "greenhouse",
       "slug": "n26",
       "status": "ok",
-      "total_jobs": 22,
+      "total_jobs": 21,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Neko Health",
+      "ats": "ashby",
+      "slug": "neko-health",
+      "status": "ok",
+      "total_jobs": 94,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -714,7 +1192,7 @@
       "ats": "greenhouse",
       "slug": "netskope",
       "status": "ok",
-      "total_jobs": 132,
+      "total_jobs": 131,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -723,7 +1201,7 @@
       "ats": "greenhouse",
       "slug": "newrelic",
       "status": "ok",
-      "total_jobs": 41,
+      "total_jobs": 39,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -732,7 +1210,7 @@
       "ats": "ashby",
       "slug": "notion",
       "status": "ok",
-      "total_jobs": 173,
+      "total_jobs": 176,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -741,7 +1219,7 @@
       "ats": "greenhouse",
       "slug": "pagerduty",
       "status": "ok",
-      "total_jobs": 43,
+      "total_jobs": 44,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -755,11 +1233,29 @@
       "confirmed_reloc": 0
     },
     {
+      "company": "Pandektes",
+      "ats": "ashby",
+      "slug": "pandektes",
+      "status": "ok",
+      "total_jobs": 5,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
       "company": "Perplexity",
       "ats": "ashby",
       "slug": "perplexity",
       "status": "ok",
-      "total_jobs": 152,
+      "total_jobs": 150,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Persequor",
+      "ats": "smartrecruiters",
+      "slug": "persequor",
+      "status": "ok",
+      "total_jobs": 1,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -773,11 +1269,20 @@
       "confirmed_reloc": 0
     },
     {
+      "company": "Picnic",
+      "ats": "smartrecruiters",
+      "slug": "picnic",
+      "status": "ok",
+      "total_jobs": 2,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
       "company": "Pinterest",
       "ats": "greenhouse",
       "slug": "pinterest",
       "status": "ok",
-      "total_jobs": 129,
+      "total_jobs": 122,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -795,7 +1300,7 @@
       "ats": "greenhouse",
       "slug": "planetscale",
       "status": "ok",
-      "total_jobs": 4,
+      "total_jobs": 5,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -804,7 +1309,16 @@
       "ats": "ashby",
       "slug": "pleo",
       "status": "ok",
-      "total_jobs": 22,
+      "total_jobs": 21,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Podimo",
+      "ats": "teamtailor",
+      "slug": "podimo",
+      "status": "ok",
+      "total_jobs": 10,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -827,11 +1341,20 @@
       "confirmed_reloc": 0
     },
     {
+      "company": "Queue-IT",
+      "ats": "teamtailor",
+      "slug": "queueit",
+      "status": "ok",
+      "total_jobs": 4,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
       "company": "Raisin",
       "ats": "greenhouse",
       "slug": "raisin",
       "status": "ok",
-      "total_jobs": 30,
+      "total_jobs": 29,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -840,7 +1363,16 @@
       "ats": "ashby",
       "slug": "ramp",
       "status": "ok",
-      "total_jobs": 183,
+      "total_jobs": 180,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "RaySearch Laboratories",
+      "ats": "teamtailor",
+      "slug": "raysearchlaboratories",
+      "status": "ok",
+      "total_jobs": 9,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -849,7 +1381,7 @@
       "ats": "ashby",
       "slug": "resend",
       "status": "ok",
-      "total_jobs": 11,
+      "total_jobs": 15,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -858,7 +1390,34 @@
       "ats": "greenhouse",
       "slug": "robinhood",
       "status": "ok",
-      "total_jobs": 214,
+      "total_jobs": 218,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Roku",
+      "ats": "greenhouse",
+      "slug": "roku",
+      "status": "ok",
+      "total_jobs": 92,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "SECOMEA",
+      "ats": "teamtailor",
+      "slug": "secomea",
+      "status": "ok",
+      "total_jobs": 7,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "SYBO",
+      "ats": "teamtailor",
+      "slug": "sybo",
+      "status": "ok",
+      "total_jobs": 5,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -867,7 +1426,43 @@
       "ats": "greenhouse",
       "slug": "samsara",
       "status": "ok",
-      "total_jobs": 312,
+      "total_jobs": 315,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Sandvik Coromant",
+      "ats": "workday",
+      "slug": "sandvik.wd3.myworkdayjobs.com|sandvik|coromant-jobs",
+      "status": "ok",
+      "total_jobs": 22,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Satcube",
+      "ats": "teamtailor",
+      "slug": "satcube",
+      "status": "ok",
+      "total_jobs": 4,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Saxo Bank",
+      "ats": "workday",
+      "slug": "saxobank.wd3.myworkdayjobs.com|saxobank|CareeratSaxoBank",
+      "status": "ok",
+      "total_jobs": 14,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Scania Group",
+      "ats": "sf_sitemap",
+      "slug": "jobs.scania.com",
+      "status": "ok",
+      "total_jobs": 701,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -876,7 +1471,7 @@
       "ats": "greenhouse",
       "slug": "scout24",
       "status": "ok",
-      "total_jobs": 13,
+      "total_jobs": 10,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -886,6 +1481,15 @@
       "slug": "sentry",
       "status": "ok",
       "total_jobs": 36,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Sharkmob",
+      "ats": "teamtailor",
+      "slug": "sharkmob",
+      "status": "ok",
+      "total_jobs": 6,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -903,7 +1507,7 @@
       "ats": "greenhouse",
       "slug": "solarisbank",
       "status": "ok",
-      "total_jobs": 13,
+      "total_jobs": 15,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -912,7 +1516,7 @@
       "ats": "greenhouse",
       "slug": "squarespace",
       "status": "ok",
-      "total_jobs": 20,
+      "total_jobs": 27,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -930,7 +1534,25 @@
       "ats": "greenhouse",
       "slug": "staffbase",
       "status": "ok",
-      "total_jobs": 26,
+      "total_jobs": 27,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Stegra",
+      "ats": "teamtailor",
+      "slug": "stegra",
+      "status": "ok",
+      "total_jobs": 14,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Stream",
+      "ats": "ashby",
+      "slug": "stream",
+      "status": "ok",
+      "total_jobs": 7,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -939,7 +1561,7 @@
       "ats": "greenhouse",
       "slug": "sumup",
       "status": "ok",
-      "total_jobs": 326,
+      "total_jobs": 317,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -948,7 +1570,7 @@
       "ats": "greenhouse",
       "slug": "sumologic",
       "status": "ok",
-      "total_jobs": 25,
+      "total_jobs": 27,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -957,16 +1579,34 @@
       "ats": "ashby",
       "slug": "supabase",
       "status": "ok",
-      "total_jobs": 83,
+      "total_jobs": 81,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
     {
-      "company": "Synthesia",
-      "ats": "ashby",
-      "slug": "synthesia",
+      "company": "Templafy",
+      "ats": "teamtailor",
+      "slug": "templafy",
       "status": "ok",
-      "total_jobs": 11,
+      "total_jobs": 2,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Too Good To Go",
+      "ats": "ashby",
+      "slug": "toogoodtogo",
+      "status": "ok",
+      "total_jobs": 54,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Trackman",
+      "ats": "recruitee",
+      "slug": "trackman",
+      "status": "ok",
+      "total_jobs": 46,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -975,7 +1615,7 @@
       "ats": "greenhouse",
       "slug": "transfergo",
       "status": "ok",
-      "total_jobs": 14,
+      "total_jobs": 13,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -993,7 +1633,7 @@
       "ats": "greenhouse",
       "slug": "trustpilot",
       "status": "ok",
-      "total_jobs": 41,
+      "total_jobs": 39,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -1002,7 +1642,7 @@
       "ats": "greenhouse",
       "slug": "twilio",
       "status": "ok",
-      "total_jobs": 103,
+      "total_jobs": 108,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -1016,11 +1656,29 @@
       "confirmed_reloc": 0
     },
     {
+      "company": "Valtech",
+      "ats": "greenhouse",
+      "slug": "valtech",
+      "status": "ok",
+      "total_jobs": 134,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
       "company": "Vanta",
       "ats": "ashby",
       "slug": "vanta",
       "status": "ok",
-      "total_jobs": 37,
+      "total_jobs": 38,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Voodoo",
+      "ats": "ashby",
+      "slug": "voodoo",
+      "status": "ok",
+      "total_jobs": 98,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -1029,7 +1687,7 @@
       "ats": "ashby",
       "slug": "wayflyer",
       "status": "ok",
-      "total_jobs": 16,
+      "total_jobs": 17,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -1038,7 +1696,7 @@
       "ats": "smartrecruiters",
       "slug": "WesternDigital",
       "status": "ok",
-      "total_jobs": 371,
+      "total_jobs": 364,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -1047,7 +1705,16 @@
       "ats": "greenhouse",
       "slug": "xometry",
       "status": "ok",
-      "total_jobs": 270,
+      "total_jobs": 272,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
+    },
+    {
+      "company": "Zendesk",
+      "ats": "workday",
+      "slug": "zendesk.wd1.myworkdayjobs.com|zendesk|zendesk",
+      "status": "ok",
+      "total_jobs": 92,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
     },
@@ -1059,6 +1726,471 @@
       "total_jobs": 20,
       "eu_em_jobs": 0,
       "confirmed_reloc": 0
+    },
+    {
+      "company": "n8n",
+      "ats": "ashby",
+      "slug": "n8n",
+      "status": "ok",
+      "total_jobs": 76,
+      "eu_em_jobs": 0,
+      "confirmed_reloc": 0
     }
-  ]
+  ],
+  "us": {
+    "companies_scanned": 44,
+    "companies_ok": 44,
+    "total_raw_jobs": 11379,
+    "us_em_total": 101,
+    "rejected_restricted": 2,
+    "active_counts": {
+      "us_reloc_and_visa": 1,
+      "us_visa_sponsor": 19,
+      "us_h1b_active": 62,
+      "us_h1b_transfer": 17,
+      "new": 0
+    },
+    "sources": [
+      {
+        "company": "Anthropic",
+        "ats": "greenhouse",
+        "slug": "anthropic",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 730,
+        "eu_em_jobs": 19,
+        "confirmed_reloc": 19
+      },
+      {
+        "company": "Klaviyo",
+        "ats": "greenhouse",
+        "slug": "klaviyo",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 110,
+        "eu_em_jobs": 3,
+        "confirmed_reloc": 1
+      },
+      {
+        "company": "NVIDIA",
+        "ats": "workday",
+        "slug": "nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 1332,
+        "eu_em_jobs": 14,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Airbnb",
+        "ats": "greenhouse",
+        "slug": "airbnb",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 193,
+        "eu_em_jobs": 8,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Figma",
+        "ats": "greenhouse",
+        "slug": "figma",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 152,
+        "eu_em_jobs": 8,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Brex",
+        "ats": "greenhouse",
+        "slug": "brex",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 283,
+        "eu_em_jobs": 6,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Zoox",
+        "ats": "lever",
+        "slug": "zoox",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 281,
+        "eu_em_jobs": 6,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Mercury",
+        "ats": "greenhouse",
+        "slug": "mercury",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 58,
+        "eu_em_jobs": 4,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Reddit",
+        "ats": "greenhouse",
+        "slug": "reddit",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 172,
+        "eu_em_jobs": 4,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Scale AI",
+        "ats": "greenhouse",
+        "slug": "scaleai",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 150,
+        "eu_em_jobs": 4,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Adobe",
+        "ats": "workday",
+        "slug": "adobe.wd5.myworkdayjobs.com|adobe|external_experienced",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 173,
+        "eu_em_jobs": 3,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Duolingo",
+        "ats": "greenhouse",
+        "slug": "duolingo",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 61,
+        "eu_em_jobs": 3,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Upstart",
+        "ats": "greenhouse",
+        "slug": "upstart",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 58,
+        "eu_em_jobs": 3,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "AlphaSense",
+        "ats": "greenhouse",
+        "slug": "alphasense",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 163,
+        "eu_em_jobs": 2,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Coinbase",
+        "ats": "greenhouse",
+        "slug": "coinbase",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 220,
+        "eu_em_jobs": 2,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "DoorDash",
+        "ats": "greenhouse",
+        "slug": "doordashusa",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 392,
+        "eu_em_jobs": 2,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Instacart",
+        "ats": "greenhouse",
+        "slug": "instacart",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 70,
+        "eu_em_jobs": 2,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "MongoDB",
+        "ats": "greenhouse",
+        "slug": "mongodb",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 448,
+        "eu_em_jobs": 2,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Robinhood",
+        "ats": "greenhouse",
+        "slug": "robinhood",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 215,
+        "eu_em_jobs": 2,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "SeatGeek",
+        "ats": "greenhouse",
+        "slug": "seatgeek",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 34,
+        "eu_em_jobs": 2,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "BitGo",
+        "ats": "greenhouse",
+        "slug": "bitgo",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 50,
+        "eu_em_jobs": 1,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Netskope",
+        "ats": "greenhouse",
+        "slug": "netskope",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 132,
+        "eu_em_jobs": 1,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Okta",
+        "ats": "greenhouse",
+        "slug": "okta",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 330,
+        "eu_em_jobs": 1,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Smartsheet",
+        "ats": "greenhouse",
+        "slug": "smartsheet",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 76,
+        "eu_em_jobs": 1,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Adyen",
+        "ats": "greenhouse",
+        "slug": "adyen",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 201,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Affirm",
+        "ats": "greenhouse",
+        "slug": "affirm",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 211,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Block",
+        "ats": "greenhouse",
+        "slug": "block",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 172,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Chainalysis",
+        "ats": "ashby",
+        "slug": "chainalysis-careers",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 54,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Cloudflare",
+        "ats": "greenhouse",
+        "slug": "cloudflare",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 559,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Cohere",
+        "ats": "ashby",
+        "slug": "cohere",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 139,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Databricks",
+        "ats": "greenhouse",
+        "slug": "databricks",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 730,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Datadog",
+        "ats": "greenhouse",
+        "slug": "datadog",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 393,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Discord",
+        "ats": "greenhouse",
+        "slug": "discord",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 24,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Elastic",
+        "ats": "greenhouse",
+        "slug": "elastic",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 318,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Lyft",
+        "ats": "greenhouse",
+        "slug": "lyft",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 159,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Notion",
+        "ats": "ashby",
+        "slug": "notion",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 176,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Palantir",
+        "ats": "lever",
+        "slug": "palantir",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 315,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Pinterest",
+        "ats": "greenhouse",
+        "slug": "pinterest",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 126,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Ramp",
+        "ats": "ashby",
+        "slug": "ramp",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 180,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Samsara",
+        "ats": "greenhouse",
+        "slug": "samsara",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 318,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Stripe",
+        "ats": "greenhouse",
+        "slug": "stripe",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 731,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Toast",
+        "ats": "greenhouse",
+        "slug": "toast",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 318,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Vanta",
+        "ats": "ashby",
+        "slug": "vanta",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 38,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      },
+      {
+        "company": "Zscaler",
+        "ats": "greenhouse",
+        "slug": "zscaler",
+        "region": "US",
+        "status": "ok",
+        "total_jobs": 334,
+        "eu_em_jobs": 0,
+        "confirmed_reloc": 0
+      }
+    ]
+  }
 }

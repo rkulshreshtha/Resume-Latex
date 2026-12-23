@@ -28,6 +28,9 @@
     --amber: #f59e0b;
     --amber-soft: rgba(245, 158, 11, 0.12);
     --amber-border: rgba(245, 158, 11, 0.35);
+    --teal: #2dd4bf;
+    --teal-soft: rgba(45, 212, 191, 0.12);
+    --teal-border: rgba(45, 212, 191, 0.35);
     --rose: #fb7185;
     --rose-soft: rgba(251, 113, 133, 0.12);
     --shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
@@ -58,6 +61,9 @@
     --amber: #d97706;
     --amber-soft: rgba(217, 119, 6, 0.1);
     --amber-border: rgba(217, 119, 6, 0.3);
+    --teal: #0d9488;
+    --teal-soft: rgba(13, 148, 136, 0.1);
+    --teal-border: rgba(13, 148, 136, 0.3);
     --rose: #e11d48;
     --rose-soft: rgba(225, 29, 72, 0.08);
     --shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
@@ -229,6 +235,7 @@
   .c-sky { color: var(--sky); }
   .c-violet { color: var(--violet); }
   .c-amber { color: var(--amber); }
+  .c-teal { color: var(--teal); }
 
   /* Filter Toolbar */
   .filters-box {
@@ -304,6 +311,7 @@
   .chip.active-sky { background: var(--sky-soft); border-color: var(--sky-border); color: var(--sky); }
   .chip.active-violet { background: var(--violet-soft); border-color: var(--violet-border); color: var(--violet); }
   .chip.active-amber { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
+  .chip.active-teal { background: var(--teal-soft); border-color: var(--teal-border); color: var(--teal); }
 
   .toggle-label {
     display: inline-flex;
@@ -442,6 +450,7 @@
   .b-reloc-visa { background: var(--accent-soft); border-color: var(--accent-border); color: var(--accent); }
   .b-reloc { background: var(--sky-soft); border-color: var(--sky-border); color: var(--sky); }
   .b-visa { background: var(--violet-soft); border-color: var(--violet-border); color: var(--violet); }
+  .b-ft { background: var(--teal-soft); border-color: var(--teal-border); color: var(--teal); }
   .b-verify { background: var(--amber-soft); border-color: var(--amber-border); color: var(--amber); }
   .b-new { background: var(--rose-soft); border-color: rgba(251,113,133,0.4); color: var(--rose); }
   .b-sal { color: var(--text); border-color: var(--border-strong); font-weight: 660; }
@@ -457,6 +466,7 @@
   }
   .evidence-box.ev-reloc { border-left-color: var(--sky); }
   .evidence-box.ev-visa { border-left-color: var(--violet); }
+  .evidence-box.ev-ft { border-left-color: var(--teal); }
   .evidence-box.ev-verify { border-left-color: var(--amber); }
   .evidence-title {
     font-size: 10.5px;
@@ -634,6 +644,106 @@
     z-index: 100;
   }
   .toast.show { opacity: 1; transform: translateY(0); }
+
+  /* Salary Analysis tab */
+  table.sal-table { font-size: 11.9px; width: 100%; }
+  table.sal-table th, table.sal-table td { padding: 8px 8px; }
+  table.sal-table th { font-size: 10.5px; letter-spacing: 0.04em; }
+  .sal-num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .sal-sub { font-size: 10.8px; color: var(--text-faint); margin-top: 2px; line-height: 1.3; }
+  .sal-sub-wrap { font-size: 10.8px; color: var(--text-faint); margin-top: 2px; line-height: 1.32; }
+  .sal-row { cursor: pointer; }
+  .sal-row.open td { background: var(--bg-card-hover); border-bottom-color: transparent; }
+  .sal-detail td {
+    background: var(--bg-input);
+    padding: 13px 14px 15px;
+    border-bottom: 1px solid var(--border-strong);
+  }
+  .sal-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 10px;
+  }
+  .sal-mini-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 12px 13px;
+  }
+  .sal-mini-card h4 {
+    margin: 0 0 8px;
+    font-size: 11.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--text-muted);
+  }
+  .sal-mini-table { width: 100%; font-size: 12px; border-collapse: collapse; }
+  .sal-mini-table th, .sal-mini-table td {
+    padding: 4px 6px;
+    border-bottom: 1px solid var(--border);
+    text-align: left;
+    position: static;
+    background: transparent;
+  }
+  .sal-mini-table th { font-size: 10.5px; color: var(--text-faint); }
+  .sal-mini-table tr:last-child td { border-bottom: none; }
+  .sal-mini-table tr.sal-hi td { color: var(--accent); font-weight: 600; }
+  .sal-badge {
+    display: inline-block;
+    font-size: 10.5px;
+    font-weight: 600;
+    padding: 2px 7px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .sal-badge-expat { background: var(--accent-soft); color: var(--accent); border: 1px solid var(--accent-border); }
+  .sal-badge-ref { background: var(--sky-soft); color: var(--sky); border: 1px solid var(--sky-border); }
+  .sal-badge-closed { background: var(--rose-soft); color: var(--rose); border: 1px solid rgba(251,113,133,0.35); }
+  .sal-badge-zero { background: var(--teal-soft); color: var(--teal); border: 1px solid var(--teal-border); }
+  .sal-target-cell { font-weight: 700; color: var(--text); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .sal-input-sm {
+    width: 82px;
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 6px 8px;
+    color: var(--text);
+    font-size: 13px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .sal-ctrl-label {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: var(--text-muted);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    white-space: nowrap;
+  }
+  .sal-fx-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 8px;
+    font-size: 11.5px;
+    color: var(--text-faint);
+  }
+  .sal-fx-pill {
+    background: var(--bg-input);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 2px 8px;
+    font-variant-numeric: tabular-nums;
+  }
+  .sal-chevron {
+    display: inline-block;
+    color: var(--text-faint);
+    font-size: 11px;
+    margin-right: 5px;
+    transition: transform 0.15s;
+  }
+  .sal-row.open .sal-chevron { transform: rotate(90deg); color: var(--accent); }
 </style>
 </head>
 <body>
@@ -657,7 +767,9 @@
       </div>
     </div>
     <nav class="tabs">
-      <button class="tab active" data-tab="jobs">Jobs Feed <span class="count" id="tabJobsCount">0</span></button>
+      <button class="tab active" data-tab="jobs">🇪🇺 EU Jobs Feed <span class="count" id="tabJobsCount">0</span></button>
+      <button class="tab" data-tab="us">🇺🇸 US H-1B Roles <span class="count" id="tabUsCount">0</span></button>
+      <button class="tab" data-tab="salary">💰 Salary Analysis <span class="count" id="tabSalaryCount">0</span></button>
       <button class="tab" data-tab="watchlist">Watchlist &amp; Health <span class="count" id="tabSourcesCount">0</span></button>
       <button class="tab" data-tab="linkedin">LinkedIn &amp; Prompts</button>
     </nav>
@@ -705,6 +817,7 @@
           <button class="chip" data-tier="relocation_and_visa">✈️✅ Reloc + Visa</button>
           <button class="chip" data-tier="relocation">✈️ Relocation</button>
           <button class="chip" data-tier="visa_only">✅ Visa Only</button>
+          <button class="chip" data-tier="dk_fast_track">🇩🇰 DK Fast-Track</button>
           <button class="chip" data-tier="verify">⚠️ Needs Verify</button>
           <button class="chip" data-tier="closed">Closed</button>
         </div>
@@ -739,10 +852,173 @@
     <div id="jobsContainer"></div>
   </section>
 
+  <!-- US H-1B TAB -->
+  <section class="panel" id="panel-us">
+    <div class="callout" style="border-left-color:var(--violet);">
+      <strong>FY2023 USCIS H-1B Sponsor Data (Caveat):</strong> Counts reflect 2023 H-1B filings (<em>Initial</em> = new cap-subject petitions relevant from India; <em>Continuing</em> = US transfers/extensions). Policies shifted in 2025–2026 (wage-weighted lottery selection, higher prevailing wages, and ongoing litigation/rules around petition fees) — always confirm current sponsorship early. Because you are at <strong>PayPal</strong>, also consider an <strong>L-1A</strong> intracompany manager transfer.
+    </div>
+
+    <div class="kpi-grid" id="usKpiGrid"></div>
+
+    <div class="filters-box">
+      <div class="filter-row">
+        <div class="search-wrap">
+          <span class="search-icon">⌕</span>
+          <input type="text" id="usSearchInput" placeholder="Search title, company, city, state, tech stack, or visa quote..." />
+        </div>
+        <select class="ctrl" id="usStateFilter"><option value="all">All US Hubs / States</option></select>
+        <select class="ctrl" id="usModeFilter">
+          <option value="all">Any Work Mode</option>
+          <option value="Remote">Remote</option>
+          <option value="Hybrid">Hybrid</option>
+          <option value="Onsite">Onsite</option>
+        </select>
+        <select class="ctrl" id="usStatusFilter">
+          <option value="all">All Statuses</option>
+          <option value="unreviewed">Unreviewed</option>
+          <option value="saved">Saved</option>
+          <option value="applied">Applied</option>
+          <option value="interviewing">Interviewing</option>
+          <option value="dismissed">Dismissed</option>
+        </select>
+        <select class="ctrl" id="usSortSelect">
+          <option value="best">Sort: Tier &amp; Match</option>
+          <option value="match">Sort: Highest Match</option>
+          <option value="h1b">Sort: 2023 H-1B Initials</option>
+          <option value="newest">Sort: Newest Posted</option>
+          <option value="company">Sort: Company A–Z</option>
+        </select>
+      </div>
+
+      <div class="filter-row" style="justify-content:space-between;">
+        <div class="chip-group" id="usTierChips">
+          <button class="chip active" data-us-tier="all_active">All Active</button>
+          <button class="chip" data-us-tier="us_reloc_and_visa">✈️✅ Work Auth + Reloc</button>
+          <button class="chip" data-us-tier="us_visa_sponsor">✅ Visa Sponsor</button>
+          <button class="chip" data-us-tier="us_h1b_active">🏛️ 2023 H-1B Init</button>
+          <button class="chip" data-us-tier="us_h1b_transfer">🔄 2023 Cont Only</button>
+          <button class="chip" data-us-tier="closed">Closed</button>
+        </div>
+
+        <div class="chip-group" id="usLevelChips">
+          <button class="chip active" data-us-level="all">All Levels</button>
+          <button class="chip" data-us-level="EM">EM</button>
+          <button class="chip" data-us-level="Senior EM">Senior EM</button>
+          <button class="chip" data-us-level="leader">Head / Director</button>
+        </div>
+      </div>
+
+      <div class="filter-row" style="justify-content:space-between;">
+        <div class="chip-group">
+          <label class="toggle-label"><input type="checkbox" id="usSalaryOnly" /> Salary disclosed only</label>
+          <label class="toggle-label"><input type="checkbox" id="usNewOnly" /> New (last 3 days)</label>
+          <label class="toggle-label"><input type="checkbox" id="usHideDismissed" checked /> Hide dismissed</label>
+        </div>
+        <div class="chip-group">
+          <button class="btn btn-sm" id="usViewCardsBtn">Cards</button>
+          <button class="btn btn-sm" id="usViewTableBtn">Table</button>
+          <button class="btn btn-sm" id="usResetBtn">Reset Filters</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-bar">
+      <div id="usResultsSummary">Showing 0 US roles</div>
+      <div id="usScanNoiseInfo"></div>
+    </div>
+
+    <div id="usJobsContainer"></div>
+  </section>
+
+  <!-- SALARY ANALYSIS TAB -->
+  <section class="panel" id="panel-salary">
+    <div class="callout" style="border-left-color:var(--accent);">
+      <strong>How Salary Expectations Are Simulated (Dec 2026 Baseline):</strong> Anchored to your net take-home in Bengaluru (default <strong>₹3.0L/mo</strong>) using <strong>Numbeo 2026 Cost-of-Living-Plus-Rent multipliers</strong> (London = <code>4.27×</code> Bengaluru) and <strong>2026 single-filer tax + social security rules</strong>. Savings don't scale by local rent—so the default <strong>50/50 split</strong> scales 50% of your net by city CoL and converts the other 50% at spot FX. Always compare <em>Required Gross</em> against <em>Posted / Market EM</em> so you never under-anchor in high-pay hubs (UK, US, NL, DK). Click any row for the full 4-scenario breakdown, tax notes, and copy-paste target.
+      <div class="sal-fx-bar" id="salFxBar"></div>
+    </div>
+
+    <div class="kpi-grid" id="salKpiGrid"></div>
+
+    <div class="filters-box">
+      <div class="filter-row">
+        <div class="search-wrap" style="flex:1 1 240px;">
+          <span class="search-icon">⌕</span>
+          <input type="text" id="salSearchInput" placeholder="Search city, country, company, expat regime, or tax note..." />
+        </div>
+        <label class="sal-ctrl-label">India Net (₹L/mo)
+          <input type="number" class="sal-input-sm" id="salIndiaNet" value="3.00" min="0.5" max="15" step="0.25" />
+        </label>
+        <label class="sal-ctrl-label">Spend / Save
+          <select class="ctrl" id="salSpendMode">
+            <option value="0.40">40% spend / 60% save</option>
+            <option value="0.50" selected>50% spend / 50% save (Default)</option>
+            <option value="0.65">65% spend / 35% save</option>
+            <option value="1.00">100% pure PPP (all spent)</option>
+          </select>
+        </label>
+        <select class="ctrl" id="salSortSelect">
+          <option value="default">Sort: Region &amp; Active Roles</option>
+          <option value="roles">Sort: Most Active Roles</option>
+          <option value="col">Sort: CoL Multiplier (High–Low)</option>
+          <option value="gross_inr">Sort: Required Gross (₹/yr)</option>
+          <option value="target_inr">Sort: Target EM Mid (₹/yr)</option>
+          <option value="tax">Sort: Effective Tax % (Low–High)</option>
+        </select>
+      </div>
+
+      <div class="filter-row" style="justify-content:space-between;">
+        <div class="chip-group" id="salRegionChips">
+          <button class="chip active" data-sal-region="all">All Locations</button>
+          <button class="chip" data-sal-region="EU">🇪🇺 EU &amp; UK</button>
+          <button class="chip" data-sal-region="US">🇺🇸 US H-1B</button>
+        </div>
+        <div class="chip-group" id="salTaxChips">
+          <button class="chip active" data-sal-tax="std">Standard Tax</button>
+          <button class="chip" data-sal-tax="exp">With Expat Relief</button>
+        </div>
+      </div>
+
+      <div class="filter-row" style="justify-content:space-between;">
+        <div class="chip-group">
+          <label class="toggle-label"><input type="checkbox" id="salPensionToggle" /> Add 5% pension / 401(k) buffer</label>
+          <label class="toggle-label"><input type="checkbox" id="salActiveOnly" /> Active dashboard hubs only</label>
+        </div>
+        <div class="chip-group">
+          <button class="btn btn-sm" id="salResetBtn">Reset</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="results-bar">
+      <div id="salResultsSummary">Showing 0 locations</div>
+      <div style="font-size:11.5px;color:var(--text-faint);">Click any row to expand 4-scenario table &amp; tax notes</div>
+    </div>
+
+    <div class="table-wrap">
+      <table class="sal-table">
+        <thead>
+          <tr>
+            <th style="width:23%;">Location &amp; Roles</th>
+            <th style="width:7%;">CoL ×</th>
+            <th style="width:10%;">Net / mo</th>
+            <th style="width:13%;">Req. Gross / yr</th>
+            <th style="width:8%;">Tax</th>
+            <th style="width:11%;">Expat Relief</th>
+            <th style="width:14%;">Posted / Mkt</th>
+            <th style="width:14%;">Salary Target</th>
+          </tr>
+        </thead>
+        <tbody id="salTableBody"></tbody>
+      </table>
+    </div>
+
+    <div class="callout" style="margin-top:14px;border-left-color:var(--amber);font-size:12px;" id="salFootNote"></div>
+  </section>
+
   <!-- WATCHLIST TAB -->
   <section class="panel" id="panel-watchlist">
     <div class="callout">
-      <strong>Direct ATS Monitoring (Zero Subscriptions):</strong> Every row below is queried straight from its public company ATS API or pinned career URL. Add any new company in <code>eu-em-dashboard/config/companies.json</code> or pin a single posting URL with:
+      <strong>Direct ATS Monitoring (Zero Subscriptions):</strong> Every row below is queried straight from its public company ATS API or pinned career URL. EU watchlist lives in <code>config/companies.json</code>; US H-1B sponsor watchlist lives in <code>config/us_h1b_companies.json</code>. Pin a single EU posting URL with:
       <pre class="code-box">python3 eu-em-dashboard/scripts/fetch_jobs.py --add-url "https://join.com/..." --company "Acme" --hub "DE"
 python3 eu-em-dashboard/scripts/fetch_jobs.py</pre>
     </div>
@@ -751,6 +1027,11 @@ python3 eu-em-dashboard/scripts/fetch_jobs.py</pre>
         <span class="search-icon">⌕</span>
         <input type="text" id="sourceSearch" placeholder="Filter company, ATS, or status..." />
       </div>
+      <select class="ctrl" id="regionFilter">
+        <option value="all">All Regions</option>
+        <option value="EU">🇪🇺 Europe</option>
+        <option value="US">🇺🇸 US H-1B</option>
+      </select>
       <select class="ctrl" id="atsFilter"><option value="all">All Sources</option></select>
     </div>
     <div class="table-wrap">
@@ -758,11 +1039,12 @@ python3 eu-em-dashboard/scripts/fetch_jobs.py</pre>
         <thead>
           <tr>
             <th>Company / Feed</th>
+            <th>Region</th>
             <th>ATS</th>
             <th>Status</th>
             <th>Total Postings</th>
-            <th>EU EM Roles</th>
-            <th>Confirmed Reloc/Visa</th>
+            <th>EM Roles</th>
+            <th>Explicit Reloc/Visa</th>
           </tr>
         </thead>
         <tbody id="watchlistBody"></tbody>
@@ -851,9 +1133,10 @@ function initials(name) {
 }
 function tierMeta(tier) {
   return {
-    relocation_and_visa: { label: "✈️✅ Reloc + Visa", cls: "b-reloc-visa", evCls: "", rank: 4 },
-    relocation:          { label: "✈️ Relocation",    cls: "b-reloc",      evCls: "ev-reloc", rank: 3 },
-    visa_only:           { label: "✅ Visa Sponsor",   cls: "b-visa",       evCls: "ev-visa", rank: 2 },
+    relocation_and_visa: { label: "✈️✅ Reloc + Visa", cls: "b-reloc-visa", evCls: "", rank: 5 },
+    relocation:          { label: "✈️ Relocation",    cls: "b-reloc",      evCls: "ev-reloc", rank: 4 },
+    visa_only:           { label: "✅ Visa Sponsor",   cls: "b-visa",       evCls: "ev-visa", rank: 3 },
+    dk_fast_track:       { label: "🇩🇰 DK Fast-Track", cls: "b-ft",        evCls: "ev-ft", rank: 2 },
     verify:              { label: "⚠️ Needs Verify",   cls: "b-verify",     evCls: "ev-verify", rank: 1 },
   }[tier] || { label: tier, cls: "", evCls: "", rank: 0 };
 }
@@ -875,12 +1158,33 @@ document.getElementById("themeBtn").addEventListener("click", () => {
   initTheme();
 });
 
+let usUi = {
+  tier: "all_active",
+  level: "all",
+  state: "all",
+  mode: "all",
+  status: "all",
+  sort: "best",
+  search: "",
+  salaryOnly: false,
+  newOnly: false,
+  hideDismissed: true,
+};
+
+const ALL_SOURCES = [
+  ...(DATA.sources || []).map(s => ({ ...s, region: s.region || "EU" })),
+  ...(DATA.us_sources || []).map(s => ({ ...s, region: s.region || "US" })),
+];
+
 // Header metadata
 const m = DATA.meta || {};
+const um = DATA.us_meta || {};
 document.getElementById("lastUpdated").textContent = `Updated ${m.generated_ist || m.generated_at || "—"} · Scan #${m.scan_count || 1}`;
 document.getElementById("scanNoiseInfo").textContent =
   `${m.companies_ok || 0}/${m.companies_scanned || 0} sources OK · ${(m.total_raw_jobs || 0).toLocaleString()} scanned · ${m.rejected_no_reloc || 0} EU EM roles filtered out (no reloc/visa)`;
-document.getElementById("tabSourcesCount").textContent = (DATA.sources || []).length;
+document.getElementById("usScanNoiseInfo").textContent =
+  `${um.companies_ok || 0}/${um.companies_scanned || 0} US sponsors OK · ${(um.total_raw_jobs || 0).toLocaleString()} scanned · ${um.rejected_restricted || 0} restricted/no-reloc roles excluded`;
+document.getElementById("tabSourcesCount").textContent = ALL_SOURCES.length;
 
 // Country dropdown
 const countryCounts = {};
@@ -895,8 +1199,21 @@ Object.entries(countryCounts).sort((a, b) => b[1] - a[1]).forEach(([c, cnt]) => 
   countrySel.appendChild(opt);
 });
 
+// US State/Hub dropdown
+const usStateCounts = {};
+(DATA.us_jobs || []).filter(j => j.status === "active").forEach(j => {
+  (j.countries || []).forEach(c => { usStateCounts[c] = (usStateCounts[c] || 0) + 1; });
+});
+const usStateSel = document.getElementById("usStateFilter");
+Object.entries(usStateCounts).sort((a, b) => b[1] - a[1]).forEach(([c, cnt]) => {
+  const opt = document.createElement("option");
+  opt.value = c;
+  opt.textContent = `${c} (${cnt})`;
+  usStateSel.appendChild(opt);
+});
+
 // ATS dropdown
-const atsSet = new Set((DATA.sources || []).map(s => s.ats));
+const atsSet = new Set(ALL_SOURCES.map(s => s.ats));
 const atsSel = document.getElementById("atsFilter");
 [...atsSet].sort().forEach(a => {
   const opt = document.createElement("option");
@@ -911,7 +1228,8 @@ function renderKPIs() {
   const rv = active.filter(j => j.tier === "relocation_and_visa").length;
   const rOnly = active.filter(j => j.tier === "relocation").length;
   const vOnly = active.filter(j => j.tier === "visa_only").length;
-  const newCnt = active.filter(j => isConfirmed(j) && j.is_new).length;
+  const dkFt = active.filter(j => j.tier === "dk_fast_track" || j.dk_fast_track).length;
+  const newCnt = active.filter(j => (isConfirmed(j) || j.tier === "dk_fast_track") && j.is_new).length;
   const savedCnt = active.filter(j => ["saved","applied","interviewing"].includes(getJobStatus(j.id))).length;
   const countries = new Set(active.filter(isConfirmed).flatMap(j => j.countries || [])).size;
 
@@ -919,9 +1237,9 @@ function renderKPIs() {
     { label: "Reloc + Visa", val: rv, sub: "Explicit dual support", cls: "c-accent", action: () => setTier("relocation_and_visa"), active: ui.tier === "relocation_and_visa" },
     { label: "Relocation Support", val: rOnly, sub: "Moving / housing / help", cls: "c-sky", action: () => setTier("relocation"), active: ui.tier === "relocation" },
     { label: "Visa Sponsorship", val: vOnly, sub: "Work permit / Blue Card", cls: "c-violet", action: () => setTier("visa_only"), active: ui.tier === "visa_only" },
+    { label: "DK Fast-Track", val: dkFt, sub: "Certified SIRI sponsors", cls: "c-teal", action: () => setTier("dk_fast_track"), active: ui.tier === "dk_fast_track" },
     { label: "New Roles", val: newCnt, sub: "Seen in last 3 days", cls: "c-amber", action: () => { ui.tier = "confirmed"; ui.newOnly = true; document.getElementById("newOnly").checked = true; syncChips(); render(); }, active: ui.newOnly },
     { label: "Countries", val: countries, sub: "Confirmed hubs covered", cls: "", action: () => setTier("confirmed"), active: false },
-    { label: "Tracked", val: savedCnt, sub: "Saved / Applied / Interview", cls: "c-sky", action: () => { ui.tier = "confirmed"; ui.status = "all"; ui.hideDismissed = true; syncChips(); render(); }, active: false },
   ];
   const grid = document.getElementById("kpiGrid");
   grid.innerHTML = "";
@@ -945,10 +1263,11 @@ function setTier(t) {
 
 function syncChips() {
   document.querySelectorAll("#tierChips .chip").forEach(ch => {
-    ch.classList.remove("active","active-sky","active-violet","active-amber");
+    ch.classList.remove("active","active-sky","active-violet","active-amber","active-teal");
     if (ch.dataset.tier === ui.tier) {
       if (ui.tier === "relocation") ch.classList.add("active-sky");
       else if (ui.tier === "visa_only") ch.classList.add("active-violet");
+      else if (ui.tier === "dk_fast_track") ch.classList.add("active-teal");
       else if (ui.tier === "verify") ch.classList.add("active-amber");
       else ch.classList.add("active");
     }
@@ -969,6 +1288,7 @@ function filterJobs() {
     } else {
       if (j.status !== "active") return false;
       if (ui.tier === "confirmed" && !isConfirmed(j)) return false;
+      if (ui.tier === "dk_fast_track" && !(j.tier === "dk_fast_track" || j.dk_fast_track)) return false;
       if (["relocation_and_visa","relocation","visa_only","verify"].includes(ui.tier) && j.tier !== ui.tier) return false;
     }
     if (ui.level === "EM" && j.level !== "EM") return false;
@@ -1076,6 +1396,7 @@ function renderJobs(list) {
 
       <div class="badges">
         <span class="badge ${tm.cls}">${esc(tm.label)}</span>
+        ${j.dk_fast_track && j.tier !== "dk_fast_track" ? `<span class="badge b-ft">🇩🇰 Fast-Track Certified</span>` : ""}
         <span class="badge">${esc(j.level)}</span>
         ${j.work_mode && j.work_mode !== "Unspecified" ? `<span class="badge">${esc(j.work_mode)}</span>` : ""}
         ${j.salary ? `<span class="badge b-sal">💰 ${esc(j.salary)}</span>` : ""}
@@ -1149,16 +1470,20 @@ function wireStatusSelects(root) {
 function renderWatchlist() {
   const q = (document.getElementById("sourceSearch").value || "").toLowerCase();
   const ats = document.getElementById("atsFilter").value;
-  const rows = (DATA.sources || []).filter(s => {
+  const region = document.getElementById("regionFilter").value;
+  const rows = ALL_SOURCES.filter(s => {
+    if (region !== "all" && s.region !== region) return false;
     if (ats !== "all" && s.ats !== ats) return false;
-    if (q && !`${s.company} ${s.ats} ${s.slug} ${s.status}`.toLowerCase().includes(q)) return false;
+    if (q && !`${s.company} ${s.ats} ${s.slug} ${s.status} ${s.region}`.toLowerCase().includes(q)) return false;
     return true;
   });
   document.getElementById("watchlistBody").innerHTML = rows.map(s => {
     const ok = s.status === "ok";
     const badgeCls = ok ? "b-reloc-visa" : (s.status === "disabled" ? "" : "b-new");
+    const regBadge = s.region === "US" ? '<span class="badge b-visa">🇺🇸 US</span>' : '<span class="badge b-reloc">🇪🇺 EU</span>';
     return `<tr>
       <td><strong>${esc(s.company)}</strong><div style="font-size:11px;color:var(--text-faint);max-width:340px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(s.slug)}</div></td>
+      <td>${regBadge}</td>
       <td><span class="badge b-ats">${esc(s.ats)}</span></td>
       <td><span class="badge ${badgeCls}">${esc(s.status)}</span></td>
       <td>${(s.total_jobs || 0).toLocaleString()}</td>
@@ -1191,9 +1516,17 @@ function renderLinkedIn() {
   }).join("");
 
   const boards = [
+    { name: "Arbeitnow Visa Feed (Auto-scanned)", url: "https://www.arbeitnow.com/visa-sponsorship-jobs?search=engineering+manager", desc: "Already auto-scanned via API (pages 1–5 + ?visa_sponsorship=true)." },
+    { name: "Arbetsförmedlingen / Platsbanken (Auto-scanned)", url: "https://arbetsformedlingen.se/platsbanken/annonser?q=engineering%20manager", desc: "Already auto-scanned via Sweden's official JobTech Dev open API." },
+    { name: "JobFluent Barcelona (Manual + Preply/Proton tracked)", url: "https://www.jobfluent.com/jobs-barcelona/engineering-manager", desc: "Direct Preply (Ashby) & Proton (Greenhouse) boards added to watchlist." },
+    { name: "EnglishJobs.de (Germany)", url: "https://englishjobs.de/in/muenchen/engineering_manager", desc: "Aggregator for English-speaking roles across Munich & Germany." },
+    { name: "EURES (EU Official Portal)", url: "https://europa.eu/eures/portal/jv-se/search?page=1&resultsPerPage=10&orderBy=BEST_MATCH&keywordsEverywhere=engineering%20manager&lang=en", desc: "JS-rendered EU portal (no open public search API); check manually." },
+    { name: "Make it in Germany (Bot-gated)", url: "https://www.make-it-in-germany.com/en/working-in-germany/job-listings?tx_solr%5Bq%5D=engineering+manager", desc: "Protected by Radware bot check — open directly in your browser." },
+    { name: "Work in Sweden", url: "https://jobs.workinsweden.com/", desc: "Swedish expat portal (most roles mirror Arbetsförmedlingen)." },
+    { name: "Careers in Gothenburg", url: "https://careersingothenburg.com/?query=engineering+manager&english=true", desc: "English-speaking Gothenburg portal (JS-rendered; check manually)." },
+    { name: "TrueUp.io", url: "https://www.trueup.io/", desc: "Global tech hiring tracker (no public API); great for spotting growing EU employers." },
+    { name: "The European Engineer (Newsletter)", url: "https://www.theeuropeanengineer.com/", desc: "Substack newsletter (not a job board) — useful for EU tech market insights." },
     { name: "Wellfound (Startups w/ Visa)", url: "https://wellfound.com/jobs", desc: "Filter by Engineering Manager + Europe + Visa Sponsorship." },
-    { name: "Arbeitnow (Free EU Feed)", url: "https://www.arbeitnow.com/", desc: "Already auto-scanned by fetch_jobs.py (pages 1–5)." },
-    { name: "Next Level Jobs EU", url: "https://nextleveljobs.eu/", desc: "High-salary €100k+ EU EM / Head of Eng listings." },
     { name: "Relocate.me (Reference)", url: "https://relocate.me/search?query=Engineering+Manager", desc: "Cross-check public titles, then find the direct ATS URL to apply free." },
   ];
   document.getElementById("boardsGrid").innerHTML = boards.map(b => `
@@ -1212,10 +1545,618 @@ function renderLinkedIn() {
     navigator.clipboard.writeText(rp).then(() => toast("Copied refresh prompt!"));
 }
 
+function usTierMeta(tier) {
+  return {
+    us_reloc_and_visa: { label: "✈️✅ Work Auth + Reloc", cls: "b-reloc-visa", evCls: "", rank: 4 },
+    us_visa_sponsor:   { label: "✅ Visa Sponsor",        cls: "b-visa",       evCls: "ev-visa", rank: 3 },
+    us_h1b_active:     { label: "🏛️ 2023 H-1B Init",     cls: "b-ft",         evCls: "ev-ft", rank: 2 },
+    us_h1b_transfer:   { label: "🔄 2023 Cont Only",     cls: "b-verify",     evCls: "ev-verify", rank: 1 },
+  }[tier] || { label: tier, cls: "", evCls: "", rank: 0 };
+}
+
+function makeUsTailorPrompt(j) {
+  const h = j.h1b_2023 || {};
+  return `Tailor my 2-page Engineering Manager LaTeX CV (${m.source_resume || "rkulshreshtha_resume_EM_2page.tex"}) for this US role:\n- Company: ${j.company} (FY2023 H-1B: ${h.init_app || 0} Initial / ${h.cont_app || 0} Continuing)\n- Role: ${j.title}\n- Location: ${j.location}\n- URL: ${j.url}\n- Visa / H-1B notes: ${(j.evidence || []).join(" | ")}\n- Focus keywords matched: ${(j.matched_keywords || []).join(", ")}\nKeep all facts strictly truthful to my master CV (rkulshreshtha_resume.tex), note readiness for US relocation from Bengaluru, India (H-1B sponsorship / L-1A where eligible), and output a new .tex file + summary of changes.`;
+}
+
+function setUsTier(t) {
+  usUi.tier = t;
+  usUi.newOnly = false;
+  document.getElementById("usNewOnly").checked = false;
+  renderUs();
+}
+
+function renderUsKPIs() {
+  const active = (DATA.us_jobs || []).filter(j => j.status === "active");
+  const rv = active.filter(j => j.tier === "us_reloc_and_visa").length;
+  const vs = active.filter(j => j.tier === "us_visa_sponsor").length;
+  const hInit = active.filter(j => j.tier === "us_h1b_active").length;
+  const hCont = active.filter(j => j.tier === "us_h1b_transfer").length;
+  const newCnt = active.filter(j => j.is_new).length;
+  const cos = new Set(active.map(j => j.company)).size;
+
+  const cards = [
+    { label: "Work Auth + Reloc", val: rv, sub: "Explicit dual US support", cls: "c-accent", action: () => setUsTier("us_reloc_and_visa"), active: usUi.tier === "us_reloc_and_visa" },
+    { label: "Visa Sponsor", val: vs, sub: "Explicit JD sponsorship", cls: "c-violet", action: () => setUsTier("us_visa_sponsor"), active: usUi.tier === "us_visa_sponsor" },
+    { label: "2023 H-1B Init", val: hInit, sub: "Cap-subject history (silent)", cls: "c-teal", action: () => setUsTier("us_h1b_active"), active: usUi.tier === "us_h1b_active" },
+    { label: "2023 Cont Only", val: hCont, sub: "Transfers/extensions only", cls: "c-amber", action: () => setUsTier("us_h1b_transfer"), active: usUi.tier === "us_h1b_transfer" },
+    { label: "New Roles", val: newCnt, sub: "Seen in last 3 days", cls: "c-sky", action: () => { usUi.tier = "all_active"; usUi.newOnly = true; document.getElementById("usNewOnly").checked = true; renderUs(); }, active: usUi.newOnly },
+    { label: "US Companies", val: cos, sub: "With active EM openings", cls: "", action: () => setUsTier("all_active"), active: false },
+  ];
+  const grid = document.getElementById("usKpiGrid");
+  grid.innerHTML = "";
+  cards.forEach(c => {
+    const btn = document.createElement("button");
+    btn.className = "kpi" + (c.active ? " active-kpi" : "");
+    btn.innerHTML = `<div class="kpi-label">${esc(c.label)}</div><div class="kpi-val ${c.cls}">${c.val}</div><div class="kpi-sub">${esc(c.sub)}</div>`;
+    btn.addEventListener("click", c.action);
+    grid.appendChild(btn);
+  });
+  document.getElementById("tabUsCount").textContent = rv + vs;
+}
+
+function syncUsChips() {
+  document.querySelectorAll("#usTierChips .chip").forEach(ch => {
+    ch.classList.remove("active","active-sky","active-violet","active-amber","active-teal");
+    if (ch.dataset.usTier === usUi.tier) {
+      if (usUi.tier === "us_visa_sponsor") ch.classList.add("active-violet");
+      else if (usUi.tier === "us_h1b_active") ch.classList.add("active-teal");
+      else if (usUi.tier === "us_h1b_transfer") ch.classList.add("active-amber");
+      else ch.classList.add("active");
+    }
+  });
+  document.querySelectorAll("#usLevelChips .chip").forEach(ch => {
+    ch.classList.toggle("active", ch.dataset.usLevel === usUi.level);
+  });
+  document.getElementById("usViewCardsBtn").classList.toggle("btn-primary", ui.view === "cards");
+  document.getElementById("usViewTableBtn").classList.toggle("btn-primary", ui.view === "table");
+}
+
+function filterUsJobs() {
+  const q = usUi.search.trim().toLowerCase();
+  return (DATA.us_jobs || []).filter(j => {
+    if (usUi.tier === "closed") {
+      if (j.status !== "closed") return false;
+    } else {
+      if (j.status !== "active") return false;
+      if (usUi.tier !== "all_active" && j.tier !== usUi.tier) return false;
+    }
+    if (usUi.level === "EM" && j.level !== "EM") return false;
+    if (usUi.level === "Senior EM" && j.level !== "Senior EM") return false;
+    if (usUi.level === "leader" && !["Head of Eng","Director"].includes(j.level)) return false;
+    if (usUi.state !== "all" && !(j.countries || []).includes(usUi.state)) return false;
+    if (usUi.mode !== "all" && j.work_mode !== usUi.mode) return false;
+
+    const st = getJobStatus(j.id);
+    if (usUi.hideDismissed && st === "dismissed" && usUi.status !== "dismissed") return false;
+    if (usUi.status !== "all" && st !== usUi.status) return false;
+    if (usUi.salaryOnly && !j.salary) return false;
+    if (usUi.newOnly && !j.is_new) return false;
+
+    if (q) {
+      const hay = [
+        j.title, j.company, j.location, (j.countries || []).join(" "),
+        (j.evidence || []).join(" "), (j.matched_keywords || []).join(" "),
+        (j.tags || []).join(" "), j.salary, userState.notes[j.id] || ""
+      ].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }).sort((a, b) => {
+    if (usUi.sort === "match") return (b.match_score || 0) - (a.match_score || 0);
+    if (usUi.sort === "h1b") {
+      const diff = ((b.h1b_2023 || {}).init_app || 0) - ((a.h1b_2023 || {}).init_app || 0);
+      return diff || (((b.h1b_2023 || {}).cont_app || 0) - ((a.h1b_2023 || {}).cont_app || 0));
+    }
+    if (usUi.sort === "company") return String(a.company).localeCompare(String(b.company));
+    if (usUi.sort === "newest") return String(b.posted_at || b.first_seen || "").localeCompare(String(a.posted_at || a.first_seen || ""));
+    const ra = usTierMeta(a.tier).rank, rb = usTierMeta(b.tier).rank;
+    if (rb !== ra) return rb - ra;
+    if ((b.match_score || 0) !== (a.match_score || 0)) return (b.match_score || 0) - (a.match_score || 0);
+    return ((b.h1b_2023 || {}).init_app || 0) - ((a.h1b_2023 || {}).init_app || 0);
+  });
+}
+
+function renderUsJobs(list) {
+  const container = document.getElementById("usJobsContainer");
+  document.getElementById("usResultsSummary").textContent = `Showing ${list.length} US role${list.length === 1 ? "" : "s"}`;
+
+  if (!list.length) {
+    container.innerHTML = `<div class="empty"><strong>No US roles match your current filters.</strong><br/>Try resetting filters or switching tier chips.</div>`;
+    return;
+  }
+
+  if (ui.view === "table") {
+    let rows = list.map(j => {
+      const tm = usTierMeta(j.tier);
+      const st = getJobStatus(j.id);
+      const h = j.h1b_2023 || {};
+      const ev = (j.evidence || [])[0] || "";
+      return `<tr>
+        <td><strong>${esc(j.company)}</strong><div style="font-size:11px;color:var(--text-faint)">${esc(j.source)}</div></td>
+        <td><a href="${esc(j.url)}" target="_blank" rel="noopener"><strong>${esc(j.title)}</strong></a>
+            <div style="font-size:11.5px;color:var(--text-muted);margin-top:2px;">${esc(j.level)}${j.salary ? " · " + esc(j.salary) : ""}</div></td>
+        <td>${esc(j.flag)} ${esc(j.location)}<div style="font-size:11px;color:var(--text-faint)">${esc(j.work_mode)}</div></td>
+        <td style="white-space:nowrap;"><strong>${h.init_app || 0}</strong> init / ${h.cont_app || 0} cont</td>
+        <td><span class="badge ${tm.cls}">${esc(tm.label)}</span>
+            <div style="font-size:11px;color:var(--text-muted);margin-top:3px;max-width:270px;">${esc(ev.slice(0, 120))}${ev.length > 120 ? "…" : ""}</div></td>
+        <td><strong>${j.match_score || 0}%</strong></td>
+        <td style="white-space:nowrap;">
+          <select class="status-sel ${st !== "unreviewed" ? "status-" + st : ""}" data-status-id="${esc(j.id)}">
+            ${["unreviewed","saved","applied","interviewing","dismissed"].map(o => `<option value="${o}" ${st===o?"selected":""}>${o[0].toUpperCase()+o.slice(1)}</option>`).join("")}
+          </select>
+        </td>
+        <td style="white-space:nowrap;"><a class="btn btn-primary btn-sm" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a></td>
+      </tr>`;
+    }).join("");
+    container.innerHTML = `<div class="table-wrap"><table><thead><tr>
+      <th>Company</th><th>Role</th><th>Location</th><th>2023 H-1B</th><th>Visa Evidence</th><th>Match</th><th>Status</th><th>Link</th>
+    </tr></thead><tbody>${rows}</tbody></table></div>`;
+    wireStatusSelects(container);
+    return;
+  }
+
+  const grid = document.createElement("div");
+  grid.className = "jobs-grid";
+  list.forEach(j => {
+    const tm = usTierMeta(j.tier);
+    const st = getJobStatus(j.id);
+    const h = j.h1b_2023 || {};
+    const note = userState.notes[j.id] || "";
+    const scoreCls = (j.match_score || 0) >= 70 ? "score-high" : ((j.match_score || 0) >= 48 ? "score-mid" : "");
+    const bdTitle = Object.entries(j.score_breakdown || {}).map(([k, v]) => `${k}: ${v}`).join("\n");
+
+    const card = document.createElement("article");
+    card.className = "card" + (j.status === "closed" ? " is-closed" : "") + (st === "dismissed" ? " is-dismissed" : "");
+    card.innerHTML = `
+      <div class="card-head">
+        <div class="company-row">
+          <div class="avatar" style="background:${avatarColor(j.company)}">${esc(initials(j.company))}</div>
+          <div class="co-meta">
+            <div class="co-name">${esc(j.company)} <span class="badge b-ats">${esc(j.source)}</span>${j.is_new ? '<span class="badge b-new">NEW</span>' : ''}</div>
+            <div class="co-sub" title="${esc(j.location)}">${esc(j.flag)} ${esc(j.location)}</div>
+          </div>
+        </div>
+        <div class="score-badge ${scoreCls}" title="${esc(bdTitle)}">
+          <div class="sv">${j.match_score || 0}%</div>
+          <div class="sl">Match</div>
+        </div>
+      </div>
+
+      <h3 class="job-title"><a href="${esc(j.url)}" target="_blank" rel="noopener">${esc(j.title)}</a></h3>
+
+      <div class="badges">
+        <span class="badge ${tm.cls}">${esc(tm.label)}</span>
+        <span class="badge b-ft" title="${esc(h.entity || j.company)}">🏛️ 2023 H-1B: ${h.init_app || 0} Init / ${h.cont_app || 0} Cont</span>
+        <span class="badge">${esc(j.level)}</span>
+        ${j.work_mode && j.work_mode !== "Unspecified" ? `<span class="badge">${esc(j.work_mode)}</span>` : ""}
+        ${j.salary ? `<span class="badge b-sal">💰 ${esc(j.salary)}</span>` : ""}
+        ${j.posted_at ? `<span class="badge">📅 ${esc(j.posted_at)}</span>` : (j.first_seen ? `<span class="badge">Seen ${esc(j.first_seen)}</span>` : "")}
+      </div>
+
+      <div class="evidence-box ${tm.evCls}">
+        <div class="evidence-title">Visa / H-1B Evidence</div>
+        ${(j.evidence || []).map(line => `<div class="evidence-line">“${esc(line)}”</div>`).join("") || `<div class="evidence-line">No quote extracted.</div>`}
+      </div>
+
+      ${(j.matched_keywords || []).length ? `<div class="kw-row">${j.matched_keywords.slice(0, 8).map(k => `<span class="kw">${esc(k)}</span>`).join("")}</div>` : ""}
+
+      <div class="notes-area ${note ? "open" : ""}" data-notes-wrap="${esc(j.id)}">
+        <textarea placeholder="Personal notes (hiring manager, referral, H-1B transfer/cap notes)..." data-note-id="${esc(j.id)}">${esc(note)}</textarea>
+      </div>
+
+      <div class="card-foot">
+        <div class="foot-left">
+          <select class="status-sel ${st !== "unreviewed" ? "status-" + st : ""}" data-status-id="${esc(j.id)}">
+            ${["unreviewed","saved","applied","interviewing","dismissed"].map(o => `<option value="${o}" ${st===o?"selected":""}>${o[0].toUpperCase()+o.slice(1)}</option>`).join("")}
+          </select>
+          <button class="btn btn-sm" data-toggle-note="${esc(j.id)}">📝 Note</button>
+          <button class="btn btn-sm" data-us-copy-prompt="${esc(j.id)}" title="Copy tailored US CV prompt">📋 CV Prompt</button>
+        </div>
+        <div class="foot-right">
+          <a class="btn btn-primary btn-sm" href="${esc(j.url)}" target="_blank" rel="noopener">Apply ↗</a>
+        </div>
+      </div>
+    `;
+    grid.appendChild(card);
+  });
+  container.innerHTML = "";
+  container.appendChild(grid);
+  wireStatusSelects(container);
+
+  container.querySelectorAll("[data-toggle-note]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const wrap = container.querySelector(`[data-notes-wrap="${CSS.escape(btn.dataset.toggleNote)}"]`);
+      wrap.classList.toggle("open");
+      if (wrap.classList.contains("open")) wrap.querySelector("textarea").focus();
+    });
+  });
+  container.querySelectorAll("[data-note-id]").forEach(ta => {
+    ta.addEventListener("input", () => {
+      userState.notes[ta.dataset.noteId] = ta.value;
+      saveUserState();
+    });
+  });
+  container.querySelectorAll("[data-us-copy-prompt]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const j = (DATA.us_jobs || []).find(x => x.id === btn.dataset.usCopyPrompt);
+      if (!j) return;
+      navigator.clipboard.writeText(makeUsTailorPrompt(j)).then(() => toast("Copied tailored US CV prompt!"));
+    });
+  });
+}
+
+function renderUs() {
+  renderUsKPIs();
+  syncUsChips();
+  renderUsJobs(filterUsJobs());
+}
+
+// =========================================================================
+// SALARY ANALYSIS TAB (2026 Tax + PPP Simulator)
+// =========================================================================
+const SAL_DATA = DATA.salary_analysis || { locations: [], fx_inr: {} };
+const SAL_FX = SAL_DATA.fx_inr || { GBP: 118.0, EUR: 98.7, USD: 92.2, DKK: 13.23, SEK: 8.81 };
+
+let salUi = {
+  region: "all",
+  taxMode: "std",
+  indiaNetLakhs: 3.0,
+  spendFrac: 0.50,
+  pension5: false,
+  activeOnly: false,
+  sort: "default",
+  search: "",
+  expandedId: null,
+};
+
+function salTaxUk(g) {
+  const pa = Math.max(0, 12570 - Math.max(0, (g - 100000) / 2));
+  const t = Math.max(0, g - pa);
+  const it = Math.min(t, 37700) * 0.20 + Math.min(Math.max(t - 37700, 0), 87440) * 0.40 + Math.max(t - 125140, 0) * 0.45;
+  const ni = Math.min(Math.max(g - 12570, 0), 37700) * 0.08 + Math.max(g - 50270, 0) * 0.02;
+  return [it, ni, g - it - ni];
+}
+function salDeEstg(zve) {
+  const x = Math.max(0, zve);
+  if (x <= 12348) return 0;
+  if (x <= 17799) { const y = (x - 12348) / 10000; return (914.51 * y + 1400) * y; }
+  if (x <= 69878) { const z = (x - 17799) / 10000; return (173.10 * z + 2397) * z + 1034.87; }
+  if (x <= 277825) return 0.42 * x - 11135.63;
+  return 0.45 * x - 19470.38;
+}
+function salTaxDe(g) {
+  const social = Math.min(g, 101400) * (0.093 + 0.013) + Math.min(g, 69750) * (0.0815 + 0.020);
+  const ded = Math.min(g, 101400) * 0.093 + Math.min(g, 69750) * 0.099 + 1230;
+  const it = salDeEstg(Math.max(0, g - ded));
+  const soli = it > 20350 ? Math.min(it * 0.055, (it - 20350) * 0.119) : 0;
+  return [it + soli, social, g - it - soli - social];
+}
+function salTaxNl(g, exp) {
+  const t = g * (exp && g >= 68000 ? 0.70 : 1.0);
+  const raw = Math.min(t, 38883) * 0.3575 + Math.min(Math.max(t - 38883, 0), 79137 - 38883) * 0.3756 + Math.max(t - 79137, 0) * 0.4950;
+  const gen = Math.max(0, 3115 - Math.max(0, t - 29736) * 0.06337);
+  const lab = t <= 45592 ? Math.min(5685, t * 0.125) : Math.max(0, 5685 - (t - 45592) * 0.0651);
+  const tot = Math.max(0, raw - gen - lab);
+  return [tot, 0, g - tot];
+}
+function salTaxEs(g, exp) {
+  const cap = 5101.20 * 12;
+  let ss = Math.min(g, cap) * 0.0648;
+  if (g > cap) {
+    const ex = g - cap;
+    ss += Math.min(ex, cap * 0.10) * 0.0015 + Math.min(Math.max(ex - cap * 0.10, 0), cap * 0.40) * 0.0017 + Math.max(ex - cap * 0.50, 0) * 0.0020;
+  }
+  if (exp) {
+    const it = Math.min(g, 600000) * 0.24 + Math.max(g - 600000, 0) * 0.47;
+    return [it, ss, g - it - ss];
+  }
+  const t = Math.max(0, g - ss - 2000);
+  const br = [[12450,0.19],[20200,0.24],[35200,0.30],[60000,0.37],[300000,0.45],[Infinity,0.47]];
+  let it = 0, prev = 0;
+  for (const [c, r] of br) { if (t <= prev) break; it += (Math.min(t, c) - prev) * r; prev = c; }
+  it = Math.max(0, it - 5550 * 0.19);
+  return [it, ss, g - it - ss];
+}
+function salTaxDk(g, exp) {
+  const am = g * 0.08, rem = g - am;
+  if (exp && g >= 65400 * 12) { const it = rem * 0.27; return [it, am, g - it - am]; }
+  const it = Math.max(0, rem - 54100) * 0.371 + Math.max(0, rem - 641200) * 0.075 + Math.max(0, rem - 777900) * 0.075 + Math.max(0, rem - 2592700) * 0.05;
+  return [it, am, g - it - am];
+}
+function salTaxSe(g, mun, exp) {
+  const eff = g * (exp && g >= 88801 * 12 ? 0.75 : 1.0);
+  const t = Math.max(0, eff - 17300);
+  const it = Math.max(0, t * mun + Math.max(0, t - 643000) * 0.20 - Math.min(35000, t * 0.04));
+  return [it, 0, g - it];
+}
+function salTaxIt(g, exp) {
+  const inps = g * 0.0919, base = Math.max(0, g - inps);
+  const t = exp ? Math.max(0, base - Math.min(g, 600000) * 0.50) : base;
+  const it = Math.min(t, 28000) * 0.23 + Math.min(Math.max(t - 28000, 0), 22000) * 0.35 + Math.max(t - 50000, 0) * 0.43 + t * 0.025;
+  return [it, inps, g - it - inps];
+}
+function salTaxFr(g, exp) {
+  const soc = Math.min(g, 47100) * 0.22 + Math.max(g - 47100, 0) * 0.155;
+  let nb = g - soc * 0.68;
+  if (exp) nb *= 0.70;
+  const t = Math.max(0, nb - Math.min(14426, nb * 0.10));
+  const br = [[11497,0],[29315,0.11],[83823,0.30],[180294,0.41],[Infinity,0.45]];
+  let it = 0, prev = 0;
+  for (const [c, r] of br) { if (t <= prev) break; it += (Math.min(t, c) - prev) * r; prev = c; }
+  return [it, soc, g - it - soc];
+}
+function salUsState(g, st) {
+  if (st === "TX") return 0;
+  if (st === "WA") return g * 0.0058;
+  if (st === "CA") {
+    const t = Math.max(0, g - 5706);
+    const br = [[11079,0.01],[26264,0.02],[41452,0.04],[57542,0.06],[72724,0.08],[371479,0.093],[445771,0.103],[742953,0.113],[Infinity,0.123]];
+    let s = 0, prev = 0;
+    for (const [c, r] of br) { if (t <= prev) break; s += (Math.min(t, c) - prev) * r; prev = c; }
+    return s + g * 0.012;
+  }
+  if (st === "NY_NYC") {
+    const t = Math.max(0, g - 8000);
+    const ny = Math.min(t,8500)*0.04 + Math.min(Math.max(t-8500,0),3200)*0.045 + Math.min(Math.max(t-11700,0),2200)*0.0525 + Math.min(Math.max(t-13900,0),66750)*0.055 + Math.min(Math.max(t-80650,0),134750)*0.06 + Math.max(t-215400,0)*0.0685;
+    const nyc = Math.min(t,12000)*0.03078 + Math.min(Math.max(t-12000,0),13000)*0.03762 + Math.min(Math.max(t-25000,0),25000)*0.03819 + Math.max(t-50000,0)*0.03876;
+    return ny + nyc;
+  }
+  if (st === "MA") return Math.max(0, g - 4400) * 0.05;
+  if (st === "OR") { const t = Math.max(0, g - 2800); return Math.min(t,4400)*0.0475 + Math.min(Math.max(t-4400,0),6650)*0.0675 + Math.min(Math.max(t-11050,0),113950)*0.0875 + Math.max(t-125000,0)*0.099; }
+  if (st === "DC") { const t = Math.max(0, g - 15750); return Math.min(t,10000)*0.04 + Math.min(Math.max(t-10000,0),30000)*0.06 + Math.min(Math.max(t-40000,0),20000)*0.065 + Math.min(Math.max(t-60000,0),190000)*0.085 + Math.max(t-250000,0)*0.0925; }
+  if (st === "PA") return g * 0.0407;
+  if (st === "NC") return Math.max(0, g - 12750) * 0.0399;
+  if (st === "CO") return Math.max(0, g - 15750) * 0.044;
+  return Math.max(0, g - 15750) * 0.045;
+}
+function salTaxUs(g, st) {
+  const t = Math.max(0, g - 15750);
+  const br = [[12400,0.10],[50400,0.12],[105700,0.22],[201750,0.24],[256050,0.32],[640600,0.35],[Infinity,0.37]];
+  let fed = 0, prev = 0;
+  for (const [c, r] of br) { if (t <= prev) break; fed += (Math.min(t, c) - prev) * r; prev = c; }
+  const stTax = salUsState(g, st);
+  const fica = Math.min(g, 184500) * 0.062 + g * 0.0145 + Math.max(g - 200000, 0) * 0.009;
+  return [fed + stTax, fica, g - fed - stTax - fica];
+}
+function salTaxFn(code, g, exp) {
+  if (code === "UK") return salTaxUk(g);
+  if (code === "DE") return salTaxDe(g);
+  if (code === "NL") return salTaxNl(g, exp);
+  if (code === "ES") return salTaxEs(g, exp);
+  if (code === "DK") return salTaxDk(g, exp);
+  if (code === "SE_STHLM") return salTaxSe(g, 0.306, exp);
+  if (code === "SE_LUND") return salTaxSe(g, 0.324, exp);
+  if (code === "IT") return salTaxIt(g, exp);
+  if (code === "FR") return salTaxFr(g, exp);
+  if (code.startsWith("US_")) return salTaxUs(g, code.slice(3));
+  return [0, 0, g];
+}
+function salSolveGross(targetNet, code, exp, pension5) {
+  let lo = targetNet, hi = targetNet * 2.8;
+  for (let i = 0; i < 80; i++) {
+    const mid = (lo + hi) / 2;
+    const taxBase = pension5 ? mid * 0.95 : mid;
+    const net = salTaxFn(code, taxBase, exp)[2];
+    if (net < targetNet) lo = mid; else hi = mid;
+  }
+  const gross = (lo + hi) / 2;
+  const taxBase = pension5 ? gross * 0.95 : gross;
+  const [it, soc] = salTaxFn(code, taxBase, exp);
+  return {
+    gross_yr: gross,
+    gross_mo: gross / 12,
+    pension_yr: pension5 ? gross * 0.05 : 0,
+    it, soc,
+    tot_tax: it + soc,
+    eff_pct: gross > 0 ? ((it + soc) / gross) * 100 : 0,
+    net_yr: targetNet,
+    net_mo: targetNet / 12,
+  };
+}
+function salFmt(sym, n) {
+  return sym + Math.round(n).toLocaleString("en-US");
+}
+function salFmtK(sym, n) {
+  return sym + Math.round(n / 1000).toLocaleString("en-US") + "K";
+}
+function salComputeRow(loc, sf, exp) {
+  const indiaMo = Math.max(50000, (salUi.indiaNetLakhs || 3) * 100000);
+  const netMo = (indiaMo * sf * loc.col_mult + indiaMo * (1 - sf)) / loc.fx_inr;
+  return salSolveGross(netMo * 12, loc.tax_code, exp && !!loc.expat_scheme, salUi.pension5);
+}
+
+function renderSalary() {
+  const locs = SAL_DATA.locations || [];
+  document.getElementById("tabSalaryCount").textContent = locs.length;
+  const fxBar = document.getElementById("salFxBar");
+  fxBar.innerHTML = Object.entries(SAL_FX).map(([c, r]) => `<span class="sal-fx-pill">1 ${esc(c)} = ₹${esc(r)}</span>`).join("") +
+    `<span class="sal-fx-pill">Anchor: London ${esc(SAL_DATA.london_anchor_index || 79.7)} = ${esc(SAL_DATA.london_anchor_mult || 4.27)}× Bengaluru</span>`;
+  document.getElementById("salFootNote").textContent = (SAL_DATA.closed_pan_eu_note || "") +
+    " All tax calculations model a single filer with no church tax, no municipal deductions beyond standard allowances, and exclude employer pension/RSUs/bonuses and US healthcare premiums. Verify final offers with a local tax advisor.";
+
+  // KPI strip
+  const euLocs = locs.filter(l => l.region === "EU");
+  const usLocs = locs.filter(l => l.region === "US");
+  const expatCount = locs.filter(l => !!l.expat_scheme).length;
+  const lon = locs.find(l => l.id === "london_uk");
+  const lonRes = lon ? salComputeRow(lon, salUi.spendFrac, false) : null;
+  const ber = locs.find(l => l.id === "berlin_de");
+  const berRes = ber ? salComputeRow(ber, salUi.spendFrac, false) : null;
+  document.getElementById("salKpiGrid").innerHTML = `
+    <div class="kpi" style="cursor:default;"><div class="kpi-label">Locations Covered</div><div class="kpi-val">${locs.length}</div><div class="kpi-sub">${euLocs.length} EU/UK · ${usLocs.length} US H-1B</div></div>
+    <div class="kpi" style="cursor:default;"><div class="kpi-label">Expat Tax Relief Hubs</div><div class="kpi-val c-accent">${expatCount}</div><div class="kpi-sub">NL, DK, SE, ES, IT, FR</div></div>
+    <div class="kpi" style="cursor:default;"><div class="kpi-label">London Baseline</div><div class="kpi-val c-sky">${lonRes ? salFmtK("£", lonRes.gross_yr) : "—"}</div><div class="kpi-sub">${lonRes ? salFmt("£", lonRes.net_mo) + "/mo net · " + lonRes.eff_pct.toFixed(1) + "% tax" : ""}</div></div>
+    <div class="kpi" style="cursor:default;"><div class="kpi-label">Berlin Baseline</div><div class="kpi-val c-violet">${berRes ? salFmtK("€", berRes.gross_yr) : "—"}</div><div class="kpi-sub">${berRes ? salFmt("€", berRes.net_mo) + "/mo net · " + berRes.eff_pct.toFixed(1) + "% tax" : ""}</div></div>
+    <div class="kpi" style="cursor:default;"><div class="kpi-label">Bengaluru Anchor</div><div class="kpi-val c-amber">₹${Number(salUi.indiaNetLakhs).toFixed(2)}L</div><div class="kpi-sub">net/mo · ${Math.round(salUi.spendFrac * 100)}% spend / ${Math.round((1 - salUi.spendFrac) * 100)}% save</div></div>
+  `;
+
+  document.querySelectorAll("#salRegionChips .chip").forEach(c => c.classList.toggle("active", c.dataset.salRegion === salUi.region));
+  document.querySelectorAll("#salTaxChips .chip").forEach(c => c.classList.toggle("active", c.dataset.salTax === salUi.taxMode));
+
+  const q = salUi.search.trim().toLowerCase();
+  const rows = locs.map(loc => {
+    const std = salComputeRow(loc, salUi.spendFrac, false);
+    const exp = loc.expat_scheme ? salComputeRow(loc, salUi.spendFrac, true) : null;
+    const active = (salUi.taxMode === "exp" && exp) ? exp : std;
+    return { loc, std, exp, active, grossInr: active.gross_yr * loc.fx_inr, targetMidInr: ((loc.target_low + loc.target_high) / 2) * loc.fx_inr };
+  }).filter(({ loc }) => {
+    if (salUi.region !== "all" && loc.region !== salUi.region) return false;
+    if (salUi.activeOnly && loc.hub_status !== "active") return false;
+    if (q) {
+      const hay = [loc.city, loc.country, loc.expat_scheme, loc.tax_note, ...(loc.companies || [])].join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (salUi.sort === "roles") rows.sort((a, b) => b.loc.active_roles - a.loc.active_roles || a.loc.city.localeCompare(b.loc.city));
+  else if (salUi.sort === "col") rows.sort((a, b) => b.loc.col_mult - a.loc.col_mult);
+  else if (salUi.sort === "gross_inr") rows.sort((a, b) => b.grossInr - a.grossInr);
+  else if (salUi.sort === "target_inr") rows.sort((a, b) => b.targetMidInr - a.targetMidInr);
+  else if (salUi.sort === "tax") rows.sort((a, b) => a.active.eff_pct - b.active.eff_pct);
+  else rows.sort((a, b) => (a.loc.region === b.loc.region ? b.loc.active_roles - a.loc.active_roles : a.loc.region === "EU" ? -1 : 1));
+
+  document.getElementById("salResultsSummary").textContent =
+    `Showing ${rows.length} of ${locs.length} locations (${salUi.taxMode === "exp" ? "Expat Relief applied where eligible" : "Standard 2026 tax"}${salUi.pension5 ? " · +5% pension/401k buffer" : ""})`;
+
+  const tbody = document.getElementById("salTableBody");
+  if (!rows.length) {
+    tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--text-muted);padding:32px;">No matching locations.</td></tr>`;
+    return;
+  }
+
+  tbody.innerHTML = rows.map(({ loc, std, exp, active }) => {
+    const isOpen = salUi.expandedId === loc.id;
+    const sym = loc.symbol;
+    const statusChip = loc.hub_status === "reference"
+      ? ` <span class="sal-badge sal-badge-ref">Ref (H&amp;M)</span>`
+      : loc.hub_status === "closed" ? ` <span class="sal-badge sal-badge-closed">Closed</span>` : "";
+    const zeroTaxChip = (loc.tax_code === "US_TX" || loc.tax_code === "US_WA")
+      ? ` <span class="sal-badge sal-badge-zero">0% State Tax</span>` : "";
+    const expSavings = exp ? Math.max(0, std.gross_yr - exp.gross_yr) : 0;
+    const postedLine = (loc.posted_low && loc.posted_high)
+      ? `<div><strong>${salFmtK(sym, loc.posted_low)}–${salFmtK(sym, loc.posted_high).replace(sym,"")}</strong> <span style="font-size:10px;color:var(--accent);">posted</span></div>`
+      : "";
+    const expCell = exp
+      ? `<div class="sal-num">${salFmt(sym, exp.gross_yr)}</div><div class="sal-sub" style="color:var(--accent);">-${salFmtK(sym, expSavings)}/yr · ${exp.eff_pct.toFixed(1)}% tax</div>`
+      : `<span style="color:var(--text-faint);">—</span>`;
+    const netInrL = ((active.net_mo * loc.fx_inr) / 100000).toFixed(2);
+    const grossInrCr = ((active.gross_yr * loc.fx_inr) / 10000000).toFixed(2);
+
+    let html = `
+      <tr class="sal-row${isOpen ? " open" : ""}" data-sal-toggle="${esc(loc.id)}">
+        <td>
+          <div><span class="sal-chevron">▸</span>${esc(loc.flag)} <strong>${esc(loc.city)}</strong>, <span style="color:var(--text-muted);">${esc(loc.country)}</span>${statusChip}${zeroTaxChip}</div>
+          <div class="sal-sub" style="padding-left:16px;">${loc.active_roles} active role${loc.active_roles === 1 ? "" : "s"}${(loc.companies || []).length ? " · " + esc(loc.companies.slice(0, 3).join(", ")) : ""}</div>
+        </td>
+        <td class="sal-num"><strong>${loc.col_mult.toFixed(2)}×</strong><div class="sal-sub">Idx ${loc.numbeo_index.toFixed(1)}</div></td>
+        <td class="sal-num"><strong>${salFmt(sym, active.net_mo)}</strong><div class="sal-sub">₹${netInrL}L/mo</div></td>
+        <td class="sal-num"><strong>${salFmt(sym, active.gross_yr)}</strong><div class="sal-sub">${salFmt(sym, active.gross_mo)}/mo · ₹${grossInrCr}Cr</div></td>
+        <td class="sal-num">${salFmtK(sym, active.tot_tax)}<div class="sal-sub">${active.eff_pct.toFixed(1)}% eff.</div></td>
+        <td>${expCell}</td>
+        <td class="sal-num">${postedLine}<div class="sal-sub">Mkt ${salFmtK(sym, loc.market_low)}–${salFmtK(sym, loc.market_high).replace(sym,"")}</div></td>
+        <td>
+          <div class="sal-target-cell">${salFmtK(sym, loc.target_low)}–${salFmtK(sym, loc.target_high).replace(sym,"")}</div>
+          <div class="sal-sub-wrap">${esc(loc.target_note)}</div>
+        </td>
+      </tr>
+    `;
+
+    if (isOpen) {
+      const scenRows = [
+        ["40% spend / 60% save", 0.40],
+        ["50% spend / 50% save", 0.50],
+        ["65% spend / 35% save", 0.65],
+        ["100% pure PPP", 1.00],
+      ].map(([lbl, sf]) => {
+        const sr = salComputeRow(loc, sf, salUi.taxMode === "exp");
+        const hi = Math.abs(sf - salUi.spendFrac) < 0.001 ? ` class="sal-hi"` : "";
+        return `<tr${hi}><td>${lbl}</td><td class="sal-num">${salFmt(sym, sr.net_mo)}</td><td class="sal-num">${salFmt(sym, sr.gross_yr)}</td><td class="sal-num">${sr.eff_pct.toFixed(1)}%</td></tr>`;
+      }).join("");
+
+      const taxCompare = exp ? `
+        <table class="sal-mini-table">
+          <thead><tr><th>Regime</th><th>Gross / yr</th><th>Tax+Soc</th><th>Eff %</th></tr></thead>
+          <tbody>
+            <tr><td>Standard 2026</td><td class="sal-num">${salFmt(sym, std.gross_yr)}</td><td class="sal-num">${salFmt(sym, std.tot_tax)}</td><td class="sal-num">${std.eff_pct.toFixed(1)}%</td></tr>
+            <tr class="sal-hi"><td>Expat Relief</td><td class="sal-num">${salFmt(sym, exp.gross_yr)}</td><td class="sal-num">${salFmt(sym, exp.tot_tax)}</td><td class="sal-num">${exp.eff_pct.toFixed(1)}%</td></tr>
+          </tbody>
+        </table>
+        <div class="sal-sub-wrap" style="margin-top:6px;"><strong>Scheme:</strong> ${esc(loc.expat_scheme)}</div>
+      ` : `
+        <table class="sal-mini-table">
+          <thead><tr><th>Item (Annual)</th><th>Amount</th></tr></thead>
+          <tbody>
+            <tr><td>Gross Salary</td><td class="sal-num">${salFmt(sym, active.gross_yr)}</td></tr>
+            <tr><td>Income Tax</td><td class="sal-num">${salFmt(sym, active.it)}</td></tr>
+            <tr><td>Social / NI / FICA</td><td class="sal-num">${salFmt(sym, active.soc)}</td></tr>
+            ${salUi.pension5 ? `<tr><td>5% Pension / 401(k)</td><td class="sal-num">${salFmt(sym, active.pension_yr)}</td></tr>` : ""}
+            <tr class="sal-hi"><td>Cash Net / yr (${salFmt(sym, active.net_mo)}/mo)</td><td class="sal-num">${salFmt(sym, active.net_yr)}</td></tr>
+          </tbody>
+        </table>
+        <div class="sal-sub-wrap" style="margin-top:6px;">No special inbound expat tax regime in ${esc(loc.country)}.</div>
+      `;
+
+      const postedHtml = (loc.posted_samples || []).length
+        ? `<div class="sal-sub-wrap" style="margin-top:6px;"><strong>Disclosed dashboard roles:</strong><br/>` +
+          loc.posted_samples.map(p => `• ${esc(p.company)} — ${esc(p.salary)}`).join("<br/>") + `</div>`
+        : "";
+
+      html += `
+        <tr class="sal-detail">
+          <td colspan="8">
+            <div class="sal-detail-grid">
+              <div class="sal-mini-card">
+                <h4>4-Scenario Breakdown (₹${Number(salUi.indiaNetLakhs).toFixed(2)}L/mo Net)</h4>
+                <table class="sal-mini-table">
+                  <thead><tr><th>Split</th><th>Net/mo</th><th>Gross/yr</th><th>Tax%</th></tr></thead>
+                  <tbody>${scenRows}</tbody>
+                </table>
+              </div>
+              <div class="sal-mini-card">
+                <h4>${exp ? "Standard vs. Expat Relief" : "Annual Tax & Social Breakdown"}</h4>
+                ${taxCompare}
+              </div>
+              <div class="sal-mini-card">
+                <h4>Tax, Market &amp; Application Target</h4>
+                <div class="sal-sub-wrap" style="color:var(--text-muted);">${esc(loc.tax_note)}</div>
+                ${postedHtml}
+                <div style="margin-top:10px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+                  <button class="btn btn-primary btn-sm" data-sal-copy="${esc(loc.id)}">Copy Target: ${esc(loc.paste_text)}</button>
+                </div>
+              </div>
+            </div>
+          </td>
+        </tr>
+      `;
+    }
+    return html;
+  }).join("");
+
+  tbody.querySelectorAll("[data-sal-toggle]").forEach(tr => {
+    tr.addEventListener("click", () => {
+      const id = tr.dataset.salToggle;
+      salUi.expandedId = salUi.expandedId === id ? null : id;
+      renderSalary();
+    });
+  });
+  tbody.querySelectorAll("[data-sal-copy]").forEach(btn => {
+    btn.addEventListener("click", e => {
+      e.stopPropagation();
+      const loc = locs.find(l => l.id === btn.dataset.salCopy);
+      if (!loc) return;
+      navigator.clipboard.writeText(loc.paste_text).then(() => toast(`Copied target for ${loc.city}!`));
+    });
+  });
+}
+
 function render() {
   renderKPIs();
   syncChips();
   renderJobs(filterJobs());
+  renderUs();
+  renderSalary();
 }
 
 // Event bindings
@@ -1256,6 +2197,64 @@ document.getElementById("resetBtn").addEventListener("click", () => {
 });
 document.getElementById("sourceSearch").addEventListener("input", renderWatchlist);
 document.getElementById("atsFilter").addEventListener("change", renderWatchlist);
+document.getElementById("regionFilter").addEventListener("change", renderWatchlist);
+
+// US Tab bindings
+document.querySelectorAll("#usTierChips .chip").forEach(ch => {
+  ch.addEventListener("click", () => { usUi.tier = ch.dataset.usTier; renderUs(); });
+});
+document.querySelectorAll("#usLevelChips .chip").forEach(ch => {
+  ch.addEventListener("click", () => { usUi.level = ch.dataset.usLevel; renderUs(); });
+});
+document.getElementById("usSearchInput").addEventListener("input", e => { usUi.search = e.target.value; renderUs(); });
+document.getElementById("usStateFilter").addEventListener("change", e => { usUi.state = e.target.value; renderUs(); });
+document.getElementById("usModeFilter").addEventListener("change", e => { usUi.mode = e.target.value; renderUs(); });
+document.getElementById("usStatusFilter").addEventListener("change", e => { usUi.status = e.target.value; renderUs(); });
+document.getElementById("usSortSelect").addEventListener("change", e => { usUi.sort = e.target.value; renderUs(); });
+document.getElementById("usSalaryOnly").addEventListener("change", e => { usUi.salaryOnly = e.target.checked; renderUs(); });
+document.getElementById("usNewOnly").addEventListener("change", e => { usUi.newOnly = e.target.checked; renderUs(); });
+document.getElementById("usHideDismissed").addEventListener("change", e => { usUi.hideDismissed = e.target.checked; renderUs(); });
+document.getElementById("usViewCardsBtn").addEventListener("click", () => { ui.view = "cards"; userState.view = "cards"; saveUserState(); render(); });
+document.getElementById("usViewTableBtn").addEventListener("click", () => { ui.view = "table"; userState.view = "table"; saveUserState(); render(); });
+document.getElementById("usResetBtn").addEventListener("click", () => {
+  usUi = { tier:"all_active", level:"all", state:"all", mode:"all", status:"all", sort:"best", search:"", salaryOnly:false, newOnly:false, hideDismissed:true };
+  document.getElementById("usSearchInput").value = "";
+  document.getElementById("usStateFilter").value = "all";
+  document.getElementById("usModeFilter").value = "all";
+  document.getElementById("usStatusFilter").value = "all";
+  document.getElementById("usSortSelect").value = "best";
+  document.getElementById("usSalaryOnly").checked = false;
+  document.getElementById("usNewOnly").checked = false;
+  document.getElementById("usHideDismissed").checked = true;
+  renderUs();
+});
+
+// Salary Analysis Tab bindings
+document.querySelectorAll("#salRegionChips .chip").forEach(ch => {
+  ch.addEventListener("click", () => { salUi.region = ch.dataset.salRegion; renderSalary(); });
+});
+document.querySelectorAll("#salTaxChips .chip").forEach(ch => {
+  ch.addEventListener("click", () => { salUi.taxMode = ch.dataset.salTax; renderSalary(); });
+});
+document.getElementById("salSearchInput").addEventListener("input", e => { salUi.search = e.target.value; renderSalary(); });
+document.getElementById("salIndiaNet").addEventListener("input", e => {
+  const v = parseFloat(e.target.value);
+  if (!isNaN(v) && v >= 0.5 && v <= 20) { salUi.indiaNetLakhs = v; renderSalary(); }
+});
+document.getElementById("salSpendMode").addEventListener("change", e => { salUi.spendFrac = parseFloat(e.target.value); renderSalary(); });
+document.getElementById("salSortSelect").addEventListener("change", e => { salUi.sort = e.target.value; renderSalary(); });
+document.getElementById("salPensionToggle").addEventListener("change", e => { salUi.pension5 = e.target.checked; renderSalary(); });
+document.getElementById("salActiveOnly").addEventListener("change", e => { salUi.activeOnly = e.target.checked; renderSalary(); });
+document.getElementById("salResetBtn").addEventListener("click", () => {
+  salUi = { region:"all", taxMode:"std", indiaNetLakhs:3.0, spendFrac:0.50, pension5:false, activeOnly:false, sort:"default", search:"", expandedId:null };
+  document.getElementById("salSearchInput").value = "";
+  document.getElementById("salIndiaNet").value = "3.00";
+  document.getElementById("salSpendMode").value = "0.50";
+  document.getElementById("salSortSelect").value = "default";
+  document.getElementById("salPensionToggle").checked = false;
+  document.getElementById("salActiveOnly").checked = false;
+  renderSalary();
+});
 
 // Export / Import state
 document.getElementById("exportBtn").addEventListener("click", () => {

@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T09:20:13+00:00",
-  "scan_count": 1,
+  "last_updated": "2026-12-22T19:51:44+00:00",
+  "scan_count": 10,
   "jobs": {
     "018c4df941cf": {
       "id": "018c4df941cf",
@@ -53,10 +53,11 @@
         "fintech",
         "banking"
       ],
+      "dk_fast_track": false,
       "status": "active",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "is_new": false,
+      "last_seen": "2026-12-22",
+      "is_new": true,
       "closed_at": null
     },
     "28462c2a6ad5": {
@@ -110,10 +111,11 @@
         "fintech",
         "banking"
       ],
+      "dk_fast_track": false,
       "status": "active",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "is_new": false,
+      "last_seen": "2026-12-22",
+      "is_new": true,
       "closed_at": null
     },
     "7a6063cbac3b": {
@@ -168,10 +170,11 @@
         "fintech",
         "banking"
       ],
+      "dk_fast_track": false,
       "status": "active",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "is_new": false,
+      "last_seen": "2026-12-22",
+      "is_new": true,
       "closed_at": null
     },
     "7c33144a0f13": {
@@ -221,10 +224,11 @@
       },
       "excerpt": "JOIN helps thousands of businesses find the right people – faster, fairer, and with less friction. Our platform handles millions of candidate interactions, and our clients praise JOIN’s attention to detail and unmatched user experience.",
       "tags": [],
+      "dk_fast_track": false,
       "status": "active",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
-      "is_new": false,
+      "last_seen": "2026-12-22",
+      "is_new": true,
       "closed_at": null
     },
     "66bf91b99a85": {
@@ -299,11 +303,12 @@
         "ai",
         "automation"
       ],
-      "status": "active",
+      "dk_fast_track": false,
+      "status": "closed",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
       "is_new": false,
-      "closed_at": null
+      "closed_at": "2026-12-22"
     },
     "bb3014f32a46": {
       "id": "bb3014f32a46",
@@ -355,10 +360,1682 @@
       "tags": [
         "ai"
       ],
+      "dk_fast_track": false,
       "status": "active",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-19",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "c79bc20feebb": {
+      "id": "c79bc20feebb",
+      "company": "Brevo",
+      "title": "Engineering Manager - Anti-Fraud & Compliance",
+      "level": "EM",
+      "department": "",
+      "location": "Paris, France",
+      "countries": [
+        "France"
+      ],
+      "flag": "🇫🇷",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://www.arbeitnow.fr/jobs/companies/brevo/engineering-manager-anti-fraud-compliance-paris-france-494198",
+      "source": "arbeitnow",
+      "posted_at": "2026-12-20",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "Flexible for life: A remote-friendly setup, budget to support your home workspace, and relocation assistance for international talents."
+      ],
+      "negative_notes": [],
+      "match_score": 79,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "roadmap",
+        "payment",
+        "fraud",
+        "trust",
+        "compliance",
+        "latency",
+        "reliability",
+        "observability",
+        "monitoring",
+        "incident"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "At Brevo, we’re not just building a CRM. With our technology, we’re helping millions of organizations build lasting relationships with their customers.",
+      "tags": [
+        "Anti-fraud"
+      ],
+      "dk_fast_track": false,
+      "status": "closed",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
       "is_new": false,
+      "closed_at": "2026-12-22"
+    },
+    "ab8cf4c78c15": {
+      "id": "ab8cf4c78c15",
+      "company": "Kernel",
+      "title": "Engineering Manager",
+      "level": "EM",
+      "department": "Engineering",
+      "location": "London, UK",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Onsite",
+      "salary": "£130K – £170K • Offers Equity",
+      "url": "https://jobs.ashbyhq.com/kernel/6a376c27-320c-4c91-bcbb-4e07ed564e78",
+      "source": "web-discovery",
+      "posted_at": "2026-12-11",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "We sponsor visas for exceptional candidates and provide relocation support for those moving to London."
+      ],
+      "negative_notes": [],
+      "match_score": 70,
+      "matched_keywords": [
+        "engineering manager",
+        "risk",
+        "agents"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 0,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "excerpt": "Agents are starting to sell, buy and operate on behalf of companies. But before an agent can close a deal, qualify an account, route a lead or assess risk, it has to answer a basic question: which company is this?",
+      "tags": [
+        "ai",
+        "ashby"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "3f7f260a4974": {
+      "id": "3f7f260a4974",
+      "company": "Wayve",
+      "title": "Sensor Calibration Engineering Manager",
+      "level": "EM",
+      "department": "AV Engineering",
+      "location": "Sunnyvale, California USA; London, UK",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Hybrid",
+      "salary": "$295.5K – $375.1K",
+      "url": "https://jobs.ashbyhq.com/wayve/235cf33e-48ae-45f2-b0a8-7580912d329a",
+      "source": "web-discovery",
+      "posted_at": "2026-12-09",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "✈️ Relocation support and visa sponsorship where applicable"
+      ],
+      "negative_notes": [],
+      "match_score": 70,
+      "matched_keywords": [
+        "engineering manager",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 0,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "excerpt": "We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that.",
+      "tags": [
+        "ai",
+        "autonomous-vehicles",
+        "ashby"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "2ebced694446": {
+      "id": "2ebced694446",
+      "company": "Wayve",
+      "title": "Engineering Manager - Compute and Data Platform",
+      "level": "EM",
+      "department": "AI Platform",
+      "location": "London, UK",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/wayve/6ac4d9d0-f0e2-47a1-b0ef-712c9bde1d4d",
+      "source": "web-discovery",
+      "posted_at": "2026-11-04",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "✈️ Relocation support and visa sponsorship where applicable"
+      ],
+      "negative_notes": [],
+      "match_score": 82,
+      "matched_keywords": [
+        "engineering manager",
+        "platform",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 4,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "excerpt": "We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that.",
+      "tags": [
+        "ai",
+        "autonomous-vehicles",
+        "ashby"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "390b9eff6ef0": {
+      "id": "390b9eff6ef0",
+      "company": "Wayve",
+      "title": "Engineering Manager, Runtime Platform, Robot Software",
+      "level": "EM",
+      "department": "Vehicle SW Engineering",
+      "location": "London, UK",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/wayve/34758430-ea52-4ebd-a850-0ea518a41385",
+      "source": "web-discovery",
+      "posted_at": "2026-12-06",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "✈️ Relocation support and visa sponsorship where applicable"
+      ],
+      "negative_notes": [],
+      "match_score": 72,
+      "matched_keywords": [
+        "engineering manager",
+        "platform",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 4,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "excerpt": "We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that.",
+      "tags": [
+        "ai",
+        "autonomous-vehicles",
+        "ashby"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "070d99fcaf60": {
+      "id": "070d99fcaf60",
+      "company": "Wayve",
+      "title": "Engineering Manager, Experiment Platform, Robot Software",
+      "level": "EM",
+      "department": "Vehicle SW Engineering",
+      "location": "London, UK",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/wayve/438bc870-6abc-42a2-be78-1bc746a56a90",
+      "source": "web-discovery",
+      "posted_at": "2026-10-19",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "✈️ Relocation support and visa sponsorship where applicable"
+      ],
+      "negative_notes": [],
+      "match_score": 65,
+      "matched_keywords": [
+        "engineering manager",
+        "platform",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 4,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "excerpt": "We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that.",
+      "tags": [
+        "ai",
+        "autonomous-vehicles",
+        "ashby"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "779592aa85c5": {
+      "id": "779592aa85c5",
+      "company": "Wayve",
+      "title": "Engineering Manager, Data Enrichment",
+      "level": "EM",
+      "department": "Simulation, Evaluation, Validation",
+      "location": "London, UK",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/wayve/f0c54810-4391-4965-93ca-2000a24199b6",
+      "source": "web-discovery",
+      "posted_at": "2026-10-14",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "✈️ Relocation support and visa sponsorship where applicable"
+      ],
+      "negative_notes": [],
+      "match_score": 55,
+      "matched_keywords": [
+        "engineering manager",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 0,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "excerpt": "We build the embodied intelligence that moves real vehicles safely, and the ecosystem a billion machines will run on in the future. Very few people in AI can say this. Every role here, whatever the team, plugs into that.",
+      "tags": [
+        "ai",
+        "autonomous-vehicles",
+        "ashby"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "36edfc0e322c": {
+      "id": "36edfc0e322c",
+      "company": "Satispay",
+      "title": "Senior Engineering Manager - Consumer Domain",
+      "level": "Senior EM",
+      "department": "Tech & Product",
+      "location": "Milan, Italy",
+      "countries": [
+        "Italy"
+      ],
+      "flag": "🇮🇹",
+      "work_mode": "Hybrid",
+      "salary": "€97,200",
+      "url": "https://jobs.ashbyhq.com/satispay/bbe0dade-c817-4fae-9acb-558b5b3910f3",
+      "source": "web-discovery",
+      "posted_at": "2026-10-05",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "💰 Financial resources: Stock Option Plan, meal vouchers, relocation support if you’re moving countries."
+      ],
+      "negative_notes": [],
+      "match_score": 90,
+      "matched_keywords": [
+        "engineering manager",
+        "banking",
+        "bank",
+        "financial",
+        "consumer"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 0,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "Traditional banking has never really given you control over your financial life.",
+      "tags": [
+        "fintech",
+        "payments",
+        "ashby"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "68249d6f7787": {
+      "id": "68249d6f7787",
+      "company": "Ebury",
+      "title": "Senior Security Engineering Manager (Relocation Supported)",
+      "level": "Senior EM",
+      "department": "Technology",
+      "location": "Madrid; León, Spain",
+      "countries": [
+        "Spain"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://job-boards.eu.greenhouse.io/ebury/jobs/5080980101",
+      "source": "web-discovery",
+      "posted_at": "2026-12-21",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "*Relocation can be supported for candidates applying outside of Madrid."
+      ],
+      "negative_notes": [],
+      "match_score": 95,
+      "matched_keywords": [
+        "engineering manager",
+        "security"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 4,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "Ebury helps ambitious businesses unlock global growth, and we take the same approach with our people.",
+      "tags": [
+        "fintech",
+        "security",
+        "greenhouse"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "29683e820443": {
+      "id": "29683e820443",
+      "company": "Granola",
+      "title": "Engineering Manager",
+      "level": "EM",
+      "department": "Tech",
+      "location": "London, UK",
+      "countries": [
+        "UK"
+      ],
+      "flag": "🇬🇧",
+      "work_mode": "Onsite",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/granola/bcbf9372-124e-42d6-8100-bddc2de8a169",
+      "source": "web-discovery",
+      "posted_at": "2026-10-07",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "We are happy to offer relocation assistance to candidates who'll be moving to London to join us."
+      ],
+      "negative_notes": [],
+      "match_score": 38,
+      "matched_keywords": [
+        "engineering manager",
+        "ai",
+        "llm"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 0,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 5
+      },
+      "excerpt": "Granola is the AI notepad for people who spend their days in meetings. We build software that transforms raw conversation into clear, structured, and actionable notes combining transcription with flexible LLM workflows directly on your desktop.",
+      "tags": [
+        "ai",
+        "ashby"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "8cb8e1c579a5": {
+      "id": "8cb8e1c579a5",
+      "company": "Siteimprove",
+      "title": "Senior Engineering Manager, Content Platform",
+      "level": "Senior EM",
+      "department": "Platform & Data",
+      "location": "Copenhagen",
+      "countries": [
+        "Denmark"
+      ],
+      "flag": "🇩🇰",
+      "work_mode": "Hybrid",
+      "salary": "DKK 638,976–798,720",
+      "url": "https://jobs.eu.lever.co/siteimprove/3989497a-9a11-4ffa-8be2-27f96abd6976",
+      "source": "lever_eu",
+      "posted_at": "2026-09-09",
+      "tier": "dk_fast_track",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "Certified on Denmark's SIRI Fast-Track Scheme (eligible for fast-track work permit sponsorship). JD does not explicitly specify relocation cost coverage — confirm during recruiter screen."
+      ],
+      "negative_notes": [],
+      "match_score": 66,
+      "matched_keywords": [
+        "engineering manager",
+        "cross-functional",
+        "delivery",
+        "trust",
+        "risk",
+        "compliance",
+        "identity",
+        "distributed systems",
+        "reliability",
+        "availability",
+        "legacy",
+        "modernization"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "Siteimprove.ai is a unified platform that brings together accessibility, analytics, SEO/AEO, and content strategy into a single, continuous flow.",
+      "tags": [
+        "saas",
+        "analytics",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "c1dfc95be8a3": {
+      "id": "c1dfc95be8a3",
+      "company": "Chainalysis",
+      "title": "Manager Engineering, Aggregation & Search",
+      "level": "EM",
+      "department": "R&D",
+      "location": "Aarhus Office",
+      "countries": [
+        "Denmark"
+      ],
+      "flag": "🇩🇰",
+      "work_mode": "Hybrid",
+      "salary": "DKK 870,000 – DKK 1,175,000 • Offers Equity • Offers Bonus",
+      "url": "https://jobs.ashbyhq.com/chainalysis-careers/9ddcf0b9-e91d-48ee-9ae7-4363fd024a51",
+      "source": "ashby",
+      "posted_at": "2026-11-30",
+      "tier": "dk_fast_track",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "Certified on Denmark's SIRI Fast-Track Scheme (eligible for fast-track work permit sponsorship). JD does not explicitly specify relocation cost coverage — confirm during recruiter screen."
+      ],
+      "negative_notes": [],
+      "match_score": 100,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "transaction",
+        "transactions",
+        "trust",
+        "safety",
+        "risk",
+        "regulatory"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "Aggregations & Search at Chainalysis builds the data and serving capabilities that make blockchain intelligence usable across our products.",
+      "tags": [
+        "fintech",
+        "crypto",
+        "data",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "0e9939d707d1": {
+      "id": "0e9939d707d1",
+      "company": "Siteimprove",
+      "title": "Senior Engineering Manager, Accessibility",
+      "level": "Senior EM",
+      "department": "Platform & Data",
+      "location": "Copenhagen",
+      "countries": [
+        "Denmark"
+      ],
+      "flag": "🇩🇰",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.eu.lever.co/siteimprove/ffb48add-967b-4ed9-8880-cca465fc4aeb",
+      "source": "lever_eu",
+      "posted_at": "2026-10-01",
+      "tier": "dk_fast_track",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "Certified on Denmark's SIRI Fast-Track Scheme (eligible for fast-track work permit sponsorship). JD does not explicitly specify relocation cost coverage — confirm during recruiter screen."
+      ],
+      "negative_notes": [],
+      "match_score": 92,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "performance management",
+        "cross-functional",
+        "roadmap",
+        "delivery",
+        "risk",
+        "compliance",
+        "audit",
+        "identity",
+        "reliability",
+        "observability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 25,
+        "Tech Stack": 15,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "Siteimprove helps organisations make their digital content accessible to everyone.",
+      "tags": [
+        "saas",
+        "analytics",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "709fe3253d1e": {
+      "id": "709fe3253d1e",
+      "company": "Siteimprove",
+      "title": "Senior Engineering Manager, Search Insights",
+      "level": "Senior EM",
+      "department": "Platform & Data",
+      "location": "Copenhagen",
+      "countries": [
+        "Denmark"
+      ],
+      "flag": "🇩🇰",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.eu.lever.co/siteimprove/af12acbf-5c25-4d45-aa06-83858e63a3e0",
+      "source": "lever_eu",
+      "posted_at": "2026-03-06",
+      "tier": "dk_fast_track",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "Certified on Denmark's SIRI Fast-Track Scheme (eligible for fast-track work permit sponsorship). JD does not explicitly specify relocation cost coverage — confirm during recruiter screen."
+      ],
+      "negative_notes": [],
+      "match_score": 84,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "cross-functional",
+        "distributed team",
+        "roadmap",
+        "delivery",
+        "technical leadership",
+        "product partnership",
+        "risk",
+        "identity",
+        "saas",
+        "microservices"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 12,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "Siteimprove.ai is a unified platform that brings together accessibility, analytics, SEO/AEO, and content strategy into a single, continuous flow.",
+      "tags": [
+        "saas",
+        "analytics",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "660c86fbda52": {
+      "id": "660c86fbda52",
+      "company": "Visma e-conomic",
+      "title": "Product Engineering Manager",
+      "level": "EM",
+      "department": "",
+      "location": "København, Denmark",
+      "countries": [
+        "Denmark"
+      ],
+      "flag": "🇩🇰",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://career.e-conomic.com/jobs/8812463-product-engineering-manager",
+      "source": "teamtailor",
+      "posted_at": "2026-11-30",
+      "tier": "dk_fast_track",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "Certified on Denmark's SIRI Fast-Track Scheme (eligible for fast-track work permit sponsorship). JD does not explicitly specify relocation cost coverage — confirm during recruiter screen."
+      ],
+      "negative_notes": [],
+      "match_score": 82,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "career growth",
+        "fintech",
+        "credit",
+        "trust"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 5
+      },
+      "excerpt": "Visma e-conomic A/S and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.",
+      "tags": [
+        "fintech",
+        "saas",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "f3915dce427a": {
+      "id": "f3915dce427a",
+      "company": "Veo Technologies",
+      "title": "Engineering Manager - Elite Clubs",
+      "level": "EM",
+      "department": "Engineering",
+      "location": "Copenhagen Office",
+      "countries": [
+        "Denmark"
+      ],
+      "flag": "🇩🇰",
+      "work_mode": "Onsite",
+      "salary": "",
+      "url": "https://jobs.lever.co/veo/7d82230a-2fe9-4b3d-be81-1ccc155aeae9",
+      "source": "lever",
+      "posted_at": "2026-12-04",
+      "tier": "dk_fast_track",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "Certified on Denmark's SIRI Fast-Track Scheme (eligible for fast-track work permit sponsorship). JD does not explicitly specify relocation cost coverage — confirm during recruiter screen."
+      ],
+      "negative_notes": [],
+      "match_score": 31,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "delivery",
+        "technical leadership",
+        "monitoring",
+        "rest",
+        "platform",
+        "ai"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 12,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "excerpt": "Veo is an AI-powered sports camera and analysis ecosystem built for one job: turning what happens on a pitch into proof. Capture, viewing, data and analytics, sharing all in one system, all pointed at the same thing.",
+      "tags": [
+        "sports-tech",
+        "video",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "d44044122f6f": {
+      "id": "d44044122f6f",
+      "company": "Lunar Bank",
+      "title": "Engineering Manager",
+      "level": "EM",
+      "department": "",
+      "location": "København, Denmark",
+      "countries": [
+        "Denmark"
+      ],
+      "flag": "🇩🇰",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://jobs.lunar.app/jobs/8768313-engineering-manager",
+      "source": "teamtailor",
+      "posted_at": "2026-11-19",
+      "tier": "visa_only",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "We sponsor work visas."
+      ],
+      "negative_notes": [
+        "Relocation costs are not covered."
+      ],
+      "match_score": 82,
+      "matched_keywords": [
+        "engineering manager",
+        "people management",
+        "hiring",
+        "payments",
+        "payment",
+        "banking",
+        "bank",
+        "credit",
+        "compliance",
+        "financial",
+        "microservices",
+        "microservice"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 12,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "Lunar and our selected partners use cookies and similar technologies (together “cookies”) that are necessary to present this website, and to ensure you get the best experience of it.",
+      "tags": [
+        "fintech",
+        "banking",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "c4af329d75c0": {
+      "id": "c4af329d75c0",
+      "company": "Preply",
+      "title": "Engineering Manager",
+      "level": "EM",
+      "department": "Engineering",
+      "location": "Barcelona",
+      "countries": [
+        "Spain"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/preply/002fd527-1350-46c4-9882-427746a85dda",
+      "source": "ashby",
+      "posted_at": "2026-07-03",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "We offer an attractive relocation package to join us in our Preply Barcelona Hub."
+      ],
+      "negative_notes": [],
+      "match_score": 64,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "stakeholder",
+        "delivery",
+        "autonomous",
+        "empathy",
+        "technical leadership",
+        "safety",
+        "financial",
+        "identity"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 17,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 5
+      },
+      "excerpt": "At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.",
+      "tags": [
+        "edtech",
+        "marketplace",
+        "ai"
+      ],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "4928e099d63f": {
+      "id": "4928e099d63f",
+      "company": "Preply",
+      "title": "Senior Engineering Manager (GenAI & Agentic Platforms)",
+      "level": "Senior EM",
+      "department": "Engineering",
+      "location": "Barcelona",
+      "countries": [
+        "Spain"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/preply/ff54daff-108a-424c-8c67-8335873d4652",
+      "source": "ashby",
+      "posted_at": "2026-09-28",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "We offer an attractive relocation package to join us in our Preply Barcelona Hub"
+      ],
+      "negative_notes": [],
+      "match_score": 74,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "performance management",
+        "stakeholder",
+        "delivery",
+        "career growth",
+        "safety",
+        "financial",
+        "identity",
+        "distributed systems",
+        "reliability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 25,
+        "Tech Stack": 2,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.",
+      "tags": [
+        "edtech",
+        "marketplace",
+        "ai"
+      ],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "cf78d00201e8": {
+      "id": "cf78d00201e8",
+      "company": "Preply",
+      "title": "Engineering Manager for Martech team",
+      "level": "EM",
+      "department": "Engineering",
+      "location": "Barcelona",
+      "countries": [
+        "Spain"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/preply/19eb6660-965b-4d11-86b3-1c026b8f5c8f",
+      "source": "ashby",
+      "posted_at": "2026-10-08",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "We offer an attractive relocation package to join us in our Preply Barcelona Hub."
+      ],
+      "negative_notes": [],
+      "match_score": 74,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "stakeholder",
+        "delivery",
+        "autonomous",
+        "empathy",
+        "technical leadership",
+        "financial",
+        "identity",
+        "scalable",
+        "reliability",
+        "observability"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 25,
+        "Tech Stack": 8,
+        "AI & Agentic Engineering": 8
+      },
+      "excerpt": "At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.",
+      "tags": [
+        "edtech",
+        "marketplace",
+        "ai"
+      ],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "8aa294b43ecb": {
+      "id": "8aa294b43ecb",
+      "company": "Preply",
+      "title": "Senior Engineering Manager (Data Platform)",
+      "level": "Senior EM",
+      "department": "Engineering",
+      "location": "Barcelona",
+      "countries": [
+        "Spain"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/preply/620ca5c3-3b5e-43d8-b523-f5217f807fb6",
+      "source": "ashby",
+      "posted_at": "2026-10-09",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "We offer an attractive relocation package to join us in our Preply Barcelona Hub"
+      ],
+      "negative_notes": [],
+      "match_score": 97,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "cross-functional",
+        "stakeholder",
+        "delivery",
+        "autonomous",
+        "empathy",
+        "technical leadership",
+        "trust",
+        "safety",
+        "compliance"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 12,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.",
+      "tags": [
+        "edtech",
+        "marketplace",
+        "ai"
+      ],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "f01c901e324f": {
+      "id": "f01c901e324f",
+      "company": "Preply",
+      "title": "Engineering Manager (DevX/Backend Platform)",
+      "level": "EM",
+      "department": "Engineering",
+      "location": "Barcelona",
+      "countries": [
+        "Spain"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/preply/53af5576-4a74-42fe-a5d2-9ba90c7f4d8d",
+      "source": "ashby",
+      "posted_at": "2026-11-20",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "We offer an attractive relocation package to join us in our Preply Barcelona Hub;"
+      ],
+      "negative_notes": [],
+      "match_score": 64,
+      "matched_keywords": [
+        "engineering manager",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "career growth",
+        "technical leadership",
+        "financial",
+        "identity",
+        "scalable",
+        "reliability",
+        "monitoring"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 21,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 5
+      },
+      "excerpt": "At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.",
+      "tags": [
+        "edtech",
+        "marketplace",
+        "ai"
+      ],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "53ea49188c5e": {
+      "id": "53ea49188c5e",
+      "company": "Preply",
+      "title": "Senior Engineering Manager",
+      "level": "Senior EM",
+      "department": "Engineering",
+      "location": "Barcelona",
+      "countries": [
+        "Spain"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/preply/e732616e-a3ef-4306-b134-49245fa5a75c",
+      "source": "ashby",
+      "posted_at": "2026-12-01",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "We offer an attractive relocation package to join us in our Preply Barcelona Hub."
+      ],
+      "negative_notes": [],
+      "match_score": 67,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "performance management",
+        "cross-functional",
+        "delivery",
+        "autonomous",
+        "empathy",
+        "technical leadership",
+        "engineering excellence",
+        "safety",
+        "financial"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 12,
+        "Architecture & Scale": 17,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 8
+      },
+      "excerpt": "At Preply, we create life-changing learning experiences. We help people discover the magic of the perfect tutor, build a personalized learning journey, and stay motivated to keep growing.",
+      "tags": [
+        "edtech",
+        "marketplace",
+        "ai"
+      ],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "2a602c6b4b85": {
+      "id": "2a602c6b4b85",
+      "company": "Axis Communications Aktiebolag",
+      "title": "Engineering Manager - Radar Algorithm & FW",
+      "level": "EM",
+      "department": "",
+      "location": "Lund, Sverige",
+      "countries": [
+        "Sweden"
+      ],
+      "flag": "🇸🇪",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://arbetsformedlingen.se/platsbanken/annonser/31859115",
+      "source": "jobtech_se",
+      "posted_at": "2026-12-16",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "Therefore, we offer great benefits, e.g. flexible working hours, classic Swedish fika on Fridays, breakfast every day, corporate bonus, physical training grants, insurances, your very own Axis bicycle and relocation assistance if needed..."
+      ],
+      "negative_notes": [],
+      "match_score": 29,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "stakeholder",
+        "safety",
+        "rest",
+        "security"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 8,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "Do you see yourself as a team-oriented person who is driven to develop and inspire others toward a shared goal?",
+      "tags": [
+        "sweden",
+        "platsbanken"
+      ],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "2242e7bf09a3": {
+      "id": "2242e7bf09a3",
+      "company": "Sunday Gmbh",
+      "title": "Engineering Manager (f/m/d)",
+      "level": "EM",
+      "department": "",
+      "location": "Hamburg",
+      "countries": [
+        "Germany"
+      ],
+      "flag": "🇩🇪",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://www.arbeitnow.com/jobs/companies/sunday-gmbh/engineering-manager-hamburg-247419",
+      "source": "arbeitnow",
+      "posted_at": "2026-12-15",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "We support every ambition - from learning German to a relocation bonus that helps you settle in and make Hamburg feel like home."
+      ],
+      "negative_notes": [],
+      "match_score": 43,
+      "matched_keywords": [
+        "engineering manager",
+        "hiring",
+        "performance management",
+        "delivery",
+        "empathy",
+        "risk",
+        "rest",
+        "platform",
+        "ci/cd",
+        "mobile",
+        "ai",
+        "ai tools"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 8,
+        "Tech Stack": 5,
+        "AI & Agentic Engineering": 5
+      },
+      "excerpt": "Sunday creates pocket-sized friends for the mass market. We turn idle moments into meaningful connections for millions of users worldwide.",
+      "tags": [
+        "Sunday"
+      ],
+      "dk_fast_track": false,
+      "status": "closed",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-22",
+      "is_new": false,
+      "closed_at": "2026-12-22"
+    },
+    "87219b305a72": {
+      "id": "87219b305a72",
+      "company": "Sunday GmbH",
+      "title": "Engineering Manager (f/m/d)",
+      "level": "EM",
+      "department": "Engineering",
+      "location": "Hamburg, Germany",
+      "countries": [
+        "Germany"
+      ],
+      "flag": "🇩🇪",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://jobs.ashbyhq.com/Sunday-GmbH/af84f89f-933f-48b1-bf17-b4c34849dc63",
+      "source": "web-discovery",
+      "posted_at": "2026-10-23",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "Easy Arrival to Sunday : From signing to settling in Hamburg, we’ve got you covered. Need a visa? No problem.",
+        "We support every ambition - from learning German to a relocation bonus that helps you settle in and make Hamburg feel like home."
+      ],
+      "negative_notes": [],
+      "match_score": 43,
+      "matched_keywords": [
+        "engineering manager"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 4,
+        "Domain (Fintech / Consumer / Platform)": 0,
+        "Architecture & Scale": 0,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "Sunday creates pocket-sized friends for the mass market. As Engineering Manager, you will lead Sunday's engineering team of approximately ten engineers across Unity game development and SDK.",
+      "tags": [
+        "gaming",
+        "mobile",
+        "ashby"
+      ],
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "2243db4099d4": {
+      "id": "2243db4099d4",
+      "company": "JOIN",
+      "title": "Engineering Manager",
+      "level": "EM",
+      "department": "",
+      "location": "Barcelona, Spain",
+      "countries": [
+        "Spain"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://join.com/companies/join/17037461-engineering-manager",
+      "source": "join.com",
+      "posted_at": "2025-08-29",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "🏠 Relocation support – Assistance with paperwork, travel, and one month of furnished accommodation."
+      ],
+      "negative_notes": [],
+      "match_score": 51,
+      "matched_keywords": [
+        "engineering manager",
+        "mentoring",
+        "hiring",
+        "cross-functional",
+        "distributed team",
+        "delivery",
+        "one-on-one",
+        "saas",
+        "graphql",
+        "platform",
+        "cloud",
+        "sql"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 12,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "JOIN helps thousands of businesses find the right people – faster, fairer, and with less friction. Our platform handles millions of candidate interactions, and our clients praise JOIN’s attention to detail and unmatched user experience.",
+      "tags": [],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "b86c71e2386e": {
+      "id": "b86c71e2386e",
+      "company": "Affirm",
+      "title": "Senior Manager, Software Engineering (Card)",
+      "level": "Senior EM",
+      "department": "",
+      "location": "Remote Spain",
+      "countries": [
+        "Spain"
+      ],
+      "flag": "🇪🇸",
+      "work_mode": "Remote",
+      "salary": "€119,000 - €155,000",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8043027003",
+      "source": "greenhouse",
+      "posted_at": "2026-12-01",
+      "tier": "visa_only",
+      "has_relocation": false,
+      "has_visa": true,
+      "evidence": [
+        "We are able to offer visa sponsorship for this role, but do require that someone is based in Spain for the role."
+      ],
+      "negative_notes": [],
+      "match_score": 57,
+      "matched_keywords": [
+        "hiring",
+        "cross-functional",
+        "roadmap",
+        "stakeholder",
+        "delivery",
+        "rewards",
+        "credit",
+        "risk",
+        "wallet",
+        "scalable",
+        "reliability",
+        "rest"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 17,
+        "Architecture & Scale": 17,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 2
+      },
+      "excerpt": "At Affirm, we exist for the moments that matter—giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most.",
+      "tags": [],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "b3bfdc9f480b": {
+      "id": "b3bfdc9f480b",
+      "company": "Axis Communications",
+      "title": "Engineering Manager - Radar Algorithm & FW",
+      "level": "EM",
+      "department": "",
+      "location": "Sweden - Lund",
+      "countries": [
+        "Sweden"
+      ],
+      "flag": "🇸🇪",
+      "work_mode": "Onsite",
+      "salary": "",
+      "url": "https://axis.wd3.myworkdayjobs.com/External_Career_Site/job/Sweden---Lund/Engineering-Manager---Radar-Algorithm---FW_R-124063",
+      "source": "workday",
+      "posted_at": "2026-12-16",
+      "tier": "relocation",
+      "has_relocation": true,
+      "has_visa": false,
+      "evidence": [
+        "Therefore, we offer great benefits, e.g. flexible working hours, classic Swedish fika on Fridays, breakfast every day, corporate bonus, physical training grants, insurances, your very own Axis bicycle and relocation assistance if needed..."
+      ],
+      "negative_notes": [],
+      "match_score": 29,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "hiring",
+        "stakeholder",
+        "safety",
+        "rest",
+        "security"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 17,
+        "Domain (Fintech / Consumer / Platform)": 4,
+        "Architecture & Scale": 8,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "Do you see yourself as a team-oriented person who is driven to develop and inspire others toward a shared goal?",
+      "tags": [
+        "sweden",
+        "security",
+        "work-in-sweden"
+      ],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "5d0185bcb46f": {
+      "id": "5d0185bcb46f",
+      "company": "SimCorp",
+      "title": "Engineering Manager – Cloud, AI, and Enterprise Software at Scale – Corporate Actions",
+      "level": "EM",
+      "department": "",
+      "location": "Copenhagen; Denmark",
+      "countries": [
+        "Denmark"
+      ],
+      "flag": "🇩🇰",
+      "work_mode": "Unspecified",
+      "salary": "",
+      "url": "https://simcorp.wd3.myworkdayjobs.com/SimCorp_Jobs/job/Copenhagen/Engineering-Manager---Cloud--AI--and-Enterprise-Software-at-Scale---Corporate-Actions-_R-212308",
+      "source": "workday",
+      "posted_at": "2026-07-17",
+      "tier": "dk_fast_track",
+      "has_relocation": false,
+      "has_visa": false,
+      "evidence": [
+        "Certified on Denmark's SIRI Fast-Track Scheme (eligible for fast-track work permit sponsorship). JD does not explicitly specify relocation cost coverage — confirm during recruiter screen."
+      ],
+      "negative_notes": [],
+      "match_score": 91,
+      "matched_keywords": [
+        "engineering manager",
+        "scrum",
+        "delivery",
+        "technical leadership",
+        "engineering excellence",
+        "fintech",
+        "transaction",
+        "transactions",
+        "trust",
+        "risk",
+        "financial",
+        "saas"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 21,
+        "Domain (Fintech / Consumer / Platform)": 25,
+        "Architecture & Scale": 25,
+        "Tech Stack": 10,
+        "AI & Agentic Engineering": 10
+      },
+      "excerpt": "Join SimCorp's Corporate Actions Product Area and lead 1-2 teams in building the technology that automates corporate action events processing for some of the world's leading investment managers.",
+      "tags": [
+        "denmark",
+        "fintech",
+        "saas"
+      ],
+      "dk_fast_track": true,
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "is_new": true,
+      "closed_at": null
+    },
+    "ef7e39a96901": {
+      "id": "ef7e39a96901",
+      "company": "GreenFlux",
+      "title": "Engineering Manager",
+      "level": "EM",
+      "department": "IT Development",
+      "location": "Amsterdam, Netherlands",
+      "countries": [
+        "Netherlands"
+      ],
+      "flag": "🇳🇱",
+      "work_mode": "Hybrid",
+      "salary": "",
+      "url": "https://greenflux.recruitee.com/o/engineering-manager-6",
+      "source": "recruitee",
+      "posted_at": "2026-10-21",
+      "tier": "relocation_and_visa",
+      "has_relocation": true,
+      "has_visa": true,
+      "evidence": [
+        "We are striving towards an international and inclusive team, so we also offer Visa sponsorship and relocation compensation to expats."
+      ],
+      "negative_notes": [],
+      "match_score": 50,
+      "matched_keywords": [
+        "engineering manager",
+        "coaching",
+        "stakeholder",
+        "agile",
+        "delivery",
+        "autonomous",
+        "risk",
+        "saas",
+        "scalability",
+        "reliability",
+        "platform",
+        "cloud"
+      ],
+      "score_breakdown": {
+        "Leadership & Delivery": 25,
+        "Domain (Fintech / Consumer / Platform)": 8,
+        "Architecture & Scale": 17,
+        "Tech Stack": 0,
+        "AI & Agentic Engineering": 0
+      },
+      "excerpt": "Smart Electric Vehicle Charging Solutions. That’s the business we are in!",
+      "tags": [
+        "netherlands",
+        "ev",
+        "mobility",
+        "platform"
+      ],
+      "dk_fast_track": false,
+      "status": "active",
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "is_new": true,
       "closed_at": null
     }
   }

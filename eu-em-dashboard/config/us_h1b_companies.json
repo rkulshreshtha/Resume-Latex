@@ -1,0 +1,698 @@
+{
+  "description": "Verified US tech, fintech, AI, and SaaS employers from H1B_Visa-2023.xlsx with live public ATS endpoints. Counts reflect FY2023 USCIS H-1B Employer Data Hub filings (Initial vs Continuing approvals).",
+  "companies": [
+    {
+      "name": "Anthropic",
+      "ats": "greenhouse",
+      "slug": "anthropic",
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 0,
+        "cont_den": 0,
+        "entity": "ANTHROPIC PBC D B A ANTHROPIC INC"
+      }
+    },
+    {
+      "name": "Klaviyo",
+      "ats": "greenhouse",
+      "slug": "klaviyo",
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "KLAVIYO INC"
+      }
+    },
+    {
+      "name": "DoorDash",
+      "ats": "greenhouse",
+      "slug": "doordashusa",
+      "tags": [
+        "marketplace",
+        "data"
+      ],
+      "h1b_2023": {
+        "init_app": 12,
+        "init_den": 0,
+        "cont_app": 135,
+        "cont_den": 5,
+        "entity": "DOORDASH INC"
+      }
+    },
+    {
+      "name": "Stripe",
+      "ats": "greenhouse",
+      "slug": "stripe",
+      "tags": [
+        "fintech",
+        "payments"
+      ],
+      "h1b_2023": {
+        "init_app": 7,
+        "init_den": 0,
+        "cont_app": 57,
+        "cont_den": 4,
+        "entity": "STRIPE INC"
+      }
+    },
+    {
+      "name": "Coinbase",
+      "ats": "greenhouse",
+      "slug": "coinbase",
+      "tags": [
+        "fintech",
+        "crypto"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 39,
+        "cont_den": 3,
+        "entity": "COINBASE INC"
+      }
+    },
+    {
+      "name": "Reddit",
+      "ats": "greenhouse",
+      "slug": "reddit",
+      "tags": [
+        "consumer",
+        "platform"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 35,
+        "cont_den": 1,
+        "entity": "REDDIT INC"
+      }
+    },
+    {
+      "name": "Lyft",
+      "ats": "greenhouse",
+      "slug": "lyft",
+      "tags": [
+        "marketplace",
+        "mobility"
+      ],
+      "h1b_2023": {
+        "init_app": 4,
+        "init_den": 2,
+        "cont_app": 95,
+        "cont_den": 4,
+        "entity": "LYFT INC"
+      }
+    },
+    {
+      "name": "Databricks",
+      "ats": "greenhouse",
+      "slug": "databricks",
+      "tags": [
+        "data",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 4,
+        "init_den": 1,
+        "cont_app": 74,
+        "cont_den": 2,
+        "entity": "DATABRICKS INC"
+      }
+    },
+    {
+      "name": "Pinterest",
+      "ats": "greenhouse",
+      "slug": "pinterest",
+      "tags": [
+        "consumer",
+        "data"
+      ],
+      "h1b_2023": {
+        "init_app": 3,
+        "init_den": 0,
+        "cont_app": 50,
+        "cont_den": 1,
+        "entity": "PINTEREST INC"
+      }
+    },
+    {
+      "name": "Airbnb",
+      "ats": "greenhouse",
+      "slug": "airbnb",
+      "tags": [
+        "marketplace",
+        "travel"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 69,
+        "cont_den": 1,
+        "entity": "AIRBNB INC"
+      }
+    },
+    {
+      "name": "MongoDB",
+      "ats": "greenhouse",
+      "slug": "mongodb",
+      "tags": [
+        "data",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 28,
+        "cont_den": 0,
+        "entity": "MONGODB INC"
+      }
+    },
+    {
+      "name": "Datadog",
+      "ats": "greenhouse",
+      "slug": "datadog",
+      "tags": [
+        "observability",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 12,
+        "cont_den": 0,
+        "entity": "DATADOG INC"
+      }
+    },
+    {
+      "name": "Robinhood",
+      "ats": "greenhouse",
+      "slug": "robinhood",
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 36,
+        "cont_den": 4,
+        "entity": "ROBINHOOD MARKETS INC"
+      }
+    },
+    {
+      "name": "Affirm",
+      "ats": "greenhouse",
+      "slug": "affirm",
+      "tags": [
+        "fintech",
+        "payments"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 39,
+        "cont_den": 1,
+        "entity": "AFFIRM INC"
+      }
+    },
+    {
+      "name": "Adyen",
+      "ats": "greenhouse",
+      "slug": "adyen",
+      "tags": [
+        "fintech",
+        "payments"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 5,
+        "cont_den": 0,
+        "entity": "ADYEN N V"
+      }
+    },
+    {
+      "name": "Block",
+      "ats": "greenhouse",
+      "slug": "block",
+      "tags": [
+        "fintech",
+        "payments"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 140,
+        "cont_den": 1,
+        "entity": "AFTERPAY US INC + BLOCK INC"
+      }
+    },
+    {
+      "name": "Brex",
+      "ats": "greenhouse",
+      "slug": "brex",
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 16,
+        "cont_den": 0,
+        "entity": "BREX INC"
+      }
+    },
+    {
+      "name": "Cloudflare",
+      "ats": "greenhouse",
+      "slug": "cloudflare",
+      "tags": [
+        "infra",
+        "security"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 30,
+        "cont_den": 0,
+        "entity": "CLOUDFLARE INC"
+      }
+    },
+    {
+      "name": "Discord",
+      "ats": "greenhouse",
+      "slug": "discord",
+      "tags": [
+        "consumer",
+        "platform"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 5,
+        "cont_den": 0,
+        "entity": "DISCORD INC"
+      }
+    },
+    {
+      "name": "Duolingo",
+      "ats": "greenhouse",
+      "slug": "duolingo",
+      "tags": [
+        "consumer",
+        "edtech"
+      ],
+      "h1b_2023": {
+        "init_app": 4,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "DUOLINGO INC"
+      }
+    },
+    {
+      "name": "Figma",
+      "ats": "greenhouse",
+      "slug": "figma",
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "FIGMA INC"
+      }
+    },
+    {
+      "name": "Okta",
+      "ats": "greenhouse",
+      "slug": "okta",
+      "tags": [
+        "security",
+        "identity"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 52,
+        "cont_den": 0,
+        "entity": "OKTA INC"
+      }
+    },
+    {
+      "name": "Samsara",
+      "ats": "greenhouse",
+      "slug": "samsara",
+      "tags": [
+        "iot",
+        "platform"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 19,
+        "cont_den": 0,
+        "entity": "SAMSARA INC"
+      }
+    },
+    {
+      "name": "Toast",
+      "ats": "greenhouse",
+      "slug": "toast",
+      "tags": [
+        "fintech",
+        "payments"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 8,
+        "cont_den": 1,
+        "entity": "TOAST INC"
+      }
+    },
+    {
+      "name": "Elastic",
+      "ats": "greenhouse",
+      "slug": "elastic",
+      "tags": [
+        "data",
+        "observability"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 8,
+        "cont_den": 0,
+        "entity": "ELASTICSEARCH INC"
+      }
+    },
+    {
+      "name": "Instacart",
+      "ats": "greenhouse",
+      "slug": "instacart",
+      "tags": [
+        "marketplace"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 42,
+        "cont_den": 0,
+        "entity": "MAPLEBEAR INC D/B/A INSTACART"
+      }
+    },
+    {
+      "name": "Upstart",
+      "ats": "greenhouse",
+      "slug": "upstart",
+      "tags": [
+        "fintech",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 23,
+        "cont_den": 0,
+        "entity": "UPSTART NETWORK INC"
+      }
+    },
+    {
+      "name": "Zscaler",
+      "ats": "greenhouse",
+      "slug": "zscaler",
+      "tags": [
+        "security"
+      ],
+      "h1b_2023": {
+        "init_app": 2,
+        "init_den": 0,
+        "cont_app": 34,
+        "cont_den": 0,
+        "entity": "ZSCALER INC"
+      }
+    },
+    {
+      "name": "Netskope",
+      "ats": "greenhouse",
+      "slug": "netskope",
+      "tags": [
+        "security"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 9,
+        "cont_den": 0,
+        "entity": "NETSKOPE INC"
+      }
+    },
+    {
+      "name": "Scale AI",
+      "ats": "greenhouse",
+      "slug": "scaleai",
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 3,
+        "cont_den": 0,
+        "entity": "SCALE AI INC"
+      }
+    },
+    {
+      "name": "BitGo",
+      "ats": "greenhouse",
+      "slug": "bitgo",
+      "tags": [
+        "fintech",
+        "crypto"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "BITGO INC"
+      }
+    },
+    {
+      "name": "AlphaSense",
+      "ats": "greenhouse",
+      "slug": "alphasense",
+      "tags": [
+        "fintech",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "ALPHASENSE INC"
+      }
+    },
+    {
+      "name": "Mercury",
+      "ats": "greenhouse",
+      "slug": "mercury",
+      "tags": [
+        "fintech",
+        "banking"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 1,
+        "cont_den": 0,
+        "entity": "MERCURY TECHNOLOGIES INC"
+      }
+    },
+    {
+      "name": "SeatGeek",
+      "ats": "greenhouse",
+      "slug": "seatgeek",
+      "tags": [
+        "marketplace"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 6,
+        "cont_den": 0,
+        "entity": "SEATGEEK INC"
+      }
+    },
+    {
+      "name": "Smartsheet",
+      "ats": "greenhouse",
+      "slug": "smartsheet",
+      "tags": [
+        "saas"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 12,
+        "cont_den": 0,
+        "entity": "SMARTSHEET INC"
+      }
+    },
+    {
+      "name": "Notion",
+      "ats": "ashby",
+      "slug": "notion",
+      "tags": [
+        "saas",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 8,
+        "cont_den": 0,
+        "entity": "NOTION LABS INC"
+      }
+    },
+    {
+      "name": "Ramp",
+      "ats": "ashby",
+      "slug": "ramp",
+      "tags": [
+        "fintech"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 2,
+        "cont_den": 0,
+        "entity": "RAMP BUSINESS CORPORATION"
+      }
+    },
+    {
+      "name": "Vanta",
+      "ats": "ashby",
+      "slug": "vanta",
+      "tags": [
+        "security",
+        "saas"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 2,
+        "cont_den": 0,
+        "entity": "VANTA INC"
+      }
+    },
+    {
+      "name": "Cohere",
+      "ats": "ashby",
+      "slug": "cohere",
+      "tags": [
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 4,
+        "cont_den": 0,
+        "entity": "COHERE US INC"
+      }
+    },
+    {
+      "name": "Chainalysis",
+      "ats": "ashby",
+      "slug": "chainalysis-careers",
+      "tags": [
+        "fintech",
+        "crypto"
+      ],
+      "h1b_2023": {
+        "init_app": 0,
+        "init_den": 0,
+        "cont_app": 11,
+        "cont_den": 0,
+        "entity": "CHAINALYSIS INC"
+      }
+    },
+    {
+      "name": "Zoox",
+      "ats": "lever",
+      "slug": "zoox",
+      "tags": [
+        "autonomy",
+        "robotics"
+      ],
+      "h1b_2023": {
+        "init_app": 5,
+        "init_den": 0,
+        "cont_app": 76,
+        "cont_den": 2,
+        "entity": "ZOOX INC"
+      }
+    },
+    {
+      "name": "Palantir",
+      "ats": "lever",
+      "slug": "palantir",
+      "tags": [
+        "data",
+        "ai"
+      ],
+      "h1b_2023": {
+        "init_app": 1,
+        "init_den": 0,
+        "cont_app": 23,
+        "cont_den": 0,
+        "entity": "PALANTIR TECHNOLOGIES INC"
+      }
+    },
+    {
+      "name": "Adobe",
+      "ats": "workday",
+      "slug": "adobe.wd5.myworkdayjobs.com|adobe|external_experienced",
+      "tags": [
+        "saas",
+        "commerce"
+      ],
+      "h1b_2023": {
+        "init_app": 13,
+        "init_den": 2,
+        "cont_app": 208,
+        "cont_den": 13,
+        "entity": "ADOBE INC"
+      }
+    },
+    {
+      "name": "NVIDIA",
+      "ats": "workday",
+      "slug": "nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
+      "tags": [
+        "ai",
+        "infra"
+      ],
+      "h1b_2023": {
+        "init_app": 16,
+        "init_den": 0,
+        "cont_app": 378,
+        "cont_den": 1,
+        "entity": "NVIDIA CORPORATION"
+      }
+    }
+  ]
+}

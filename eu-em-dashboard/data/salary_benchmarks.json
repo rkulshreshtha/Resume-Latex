@@ -1,0 +1,3790 @@
+{
+  "generated_at": "2026-12-23T04:48:30+00:00",
+  "baseline_india_net_mo_inr": 300000.0,
+  "baseline_india_net_yr_inr": 3600000.0,
+  "default_spend_frac": 0.5,
+  "london_anchor_index": 79.7,
+  "london_anchor_mult": 4.27,
+  "fx_inr": {
+    "GBP": 118.0,
+    "EUR": 98.7,
+    "USD": 92.2,
+    "DKK": 13.23,
+    "SEK": 8.81
+  },
+  "curr_sym": {
+    "GBP": "£",
+    "EUR": "€",
+    "USD": "$",
+    "DKK": "DKK ",
+    "SEK": "SEK "
+  },
+  "closed_pan_eu_note": "Note: A closed n8n listing in jobs_state.json spanned 23 European countries (including Norway, Ireland, Poland, Estonia, Portugal, etc.; posted €108.6K–€149.3K) and is omitted from city rows to keep active hubs readable. Stockholm, Sweden is included as a reference row (H&M Pricing Foundation role).",
+  "locations": [
+    {
+      "id": "london_uk",
+      "region": "EU",
+      "city": "London",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "currency": "GBP",
+      "symbol": "£",
+      "fx_inr": 118.0,
+      "tax_code": "UK",
+      "numbeo_index": 79.7,
+      "col_mult": 4.27,
+      "hub_status": "active",
+      "active_roles": 11,
+      "total_roles": 11,
+      "companies": [
+        "Anthropic",
+        "Granola",
+        "Kernel",
+        "Monzo",
+        "Wayve"
+      ],
+      "posted_samples": [
+        {
+          "company": "Monzo",
+          "title": "Engineering Manager",
+          "salary": "£112,000 - £145,000"
+        },
+        {
+          "company": "Monzo",
+          "title": "Senior Engineering Manager",
+          "salary": "£138,000 - £175,000"
+        },
+        {
+          "company": "Anthropic",
+          "title": "Engineering Manager, Connectivity - London",
+          "salary": "£255,000 — £325,000"
+        },
+        {
+          "company": "Kernel",
+          "title": "Engineering Manager",
+          "salary": "£130K – £170K • Offers Equity"
+        }
+      ],
+      "posted_low": 112000,
+      "posted_high": 325000,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 6699,
+        "net_yr": 80390,
+        "gross_yr": 129440,
+        "gross_mo": 10787,
+        "income_tax_yr": 44451,
+        "social_yr": 4599,
+        "total_tax_yr": 49051,
+        "eff_tax_pct": 37.9,
+        "gross_yr_inr": 15273971,
+        "net_mo_inr": 790500
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 5868,
+            "net_yr": 70414,
+            "gross_yr": 104885,
+            "gross_mo": 8740,
+            "income_tax_yr": 30363,
+            "social_yr": 4108,
+            "total_tax_yr": 34471,
+            "eff_tax_pct": 32.9,
+            "gross_yr_inr": 12376386,
+            "net_mo_inr": 692400
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 6699,
+            "net_yr": 80390,
+            "gross_yr": 129440,
+            "gross_mo": 10787,
+            "income_tax_yr": 44451,
+            "social_yr": 4599,
+            "total_tax_yr": 49051,
+            "eff_tax_pct": 37.9,
+            "gross_yr_inr": 15273971,
+            "net_mo_inr": 790500
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 7946,
+            "net_yr": 95354,
+            "gross_yr": 157675,
+            "gross_mo": 13140,
+            "income_tax_yr": 57157,
+            "social_yr": 5164,
+            "total_tax_yr": 62321,
+            "eff_tax_pct": 39.5,
+            "gross_yr_inr": 18605669,
+            "net_mo_inr": 937650
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 10856,
+            "net_yr": 130271,
+            "gross_yr": 223556,
+            "gross_mo": 18630,
+            "income_tax_yr": 86803,
+            "social_yr": 6482,
+            "total_tax_yr": 93285,
+            "eff_tax_pct": 41.7,
+            "gross_yr_inr": 26379632,
+            "net_mo_inr": 1281000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 125000,
+      "market_high": 175000,
+      "target_low": 145000,
+      "target_high": 165000,
+      "target_note": "base (+ equity)",
+      "paste_text": "£145,000 – £165,000 base (+ equity)",
+      "tax_note": "2026/27 HMRC (England/Wales). Personal Allowance £12,570 tapers above £100K (62% effective marginal rate £100K–£125,140 incl. NI). No expat income tax discount; 5% salary-sacrifice pension cuts tax efficiently."
+    },
+    {
+      "id": "cardiff_uk",
+      "region": "EU",
+      "city": "Cardiff",
+      "country": "UK",
+      "flag": "🇬🇧",
+      "currency": "GBP",
+      "symbol": "£",
+      "fx_inr": 118.0,
+      "tax_code": "UK",
+      "numbeo_index": 51.4,
+      "col_mult": 2.75,
+      "hub_status": "active",
+      "active_roles": 3,
+      "total_roles": 3,
+      "companies": [
+        "Monzo"
+      ],
+      "posted_samples": [
+        {
+          "company": "Monzo",
+          "title": "Engineering Manager",
+          "salary": "£112,000 - £145,000"
+        },
+        {
+          "company": "Monzo",
+          "title": "Senior Engineering Manager",
+          "salary": "£138,000 - £175,000"
+        }
+      ],
+      "posted_low": 112000,
+      "posted_high": 175000,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 4767,
+        "net_yr": 57203,
+        "gross_yr": 80424,
+        "gross_mo": 6702,
+        "income_tax_yr": 19602,
+        "social_yr": 3619,
+        "total_tax_yr": 23221,
+        "eff_tax_pct": 28.9,
+        "gross_yr_inr": 9490046,
+        "net_mo_inr": 562500
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 4322,
+            "net_yr": 51864,
+            "gross_yr": 71219,
+            "gross_mo": 5935,
+            "income_tax_yr": 15920,
+            "social_yr": 3435,
+            "total_tax_yr": 19355,
+            "eff_tax_pct": 27.2,
+            "gross_yr_inr": 8403839,
+            "net_mo_inr": 510000
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 4767,
+            "net_yr": 57203,
+            "gross_yr": 80424,
+            "gross_mo": 6702,
+            "income_tax_yr": 19602,
+            "social_yr": 3619,
+            "total_tax_yr": 23221,
+            "eff_tax_pct": 28.9,
+            "gross_yr_inr": 9490046,
+            "net_mo_inr": 562500
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 5434,
+            "net_yr": 65212,
+            "gross_yr": 94232,
+            "gross_mo": 7853,
+            "income_tax_yr": 25125,
+            "social_yr": 3895,
+            "total_tax_yr": 29020,
+            "eff_tax_pct": 30.8,
+            "gross_yr_inr": 11119357,
+            "net_mo_inr": 641250
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 6992,
+            "net_yr": 83898,
+            "gross_yr": 136060,
+            "gross_mo": 11338,
+            "income_tax_yr": 47430,
+            "social_yr": 4732,
+            "total_tax_yr": 52162,
+            "eff_tax_pct": 38.3,
+            "gross_yr_inr": 16055103,
+            "net_mo_inr": 825000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 100000,
+      "market_high": 140000,
+      "target_low": 115000,
+      "target_high": 135000,
+      "target_note": "base (+ equity)",
+      "paste_text": "£115,000 – £135,000 base (+ equity)",
+      "tax_note": "Same UK HMRC 2026/27 tax bands as London (62% effective marginal taper £100K–£125,140). ~35% cheaper than London on housing/living costs — Monzo offers UK-wide remote pay."
+    },
+    {
+      "id": "amsterdam_nl",
+      "region": "EU",
+      "city": "Amsterdam",
+      "country": "Netherlands",
+      "flag": "🇳🇱",
+      "currency": "EUR",
+      "symbol": "€",
+      "fx_inr": 98.7,
+      "tax_code": "NL",
+      "numbeo_index": 72.5,
+      "col_mult": 3.88,
+      "hub_status": "active",
+      "active_roles": 1,
+      "total_roles": 1,
+      "companies": [
+        "GreenFlux"
+      ],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": "30% ruling (2026; 27% from Jan 2027)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 7416,
+        "net_yr": 88997,
+        "gross_yr": 156127,
+        "gross_mo": 13011,
+        "income_tax_yr": 67130,
+        "social_yr": 0,
+        "total_tax_yr": 67130,
+        "eff_tax_pct": 43.0,
+        "gross_yr_inr": 15409752,
+        "net_mo_inr": 732000
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 7416,
+        "net_yr": 88997,
+        "gross_yr": 115459,
+        "gross_mo": 9622,
+        "income_tax_yr": 26462,
+        "social_yr": 0,
+        "total_tax_yr": 26462,
+        "eff_tax_pct": 22.9,
+        "gross_yr_inr": 11395834,
+        "net_mo_inr": 732000
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 6541,
+            "net_yr": 78492,
+            "gross_yr": 135326,
+            "gross_mo": 11277,
+            "income_tax_yr": 56834,
+            "social_yr": 0,
+            "total_tax_yr": 56834,
+            "eff_tax_pct": 42.0,
+            "gross_yr_inr": 13356682,
+            "net_mo_inr": 645600
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 6541,
+            "net_yr": 78492,
+            "gross_yr": 99105,
+            "gross_mo": 8259,
+            "income_tax_yr": 20613,
+            "social_yr": 0,
+            "total_tax_yr": 20613,
+            "eff_tax_pct": 20.8,
+            "gross_yr_inr": 9781711,
+            "net_mo_inr": 645600
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 7416,
+            "net_yr": 88997,
+            "gross_yr": 156127,
+            "gross_mo": 13011,
+            "income_tax_yr": 67130,
+            "social_yr": 0,
+            "total_tax_yr": 67130,
+            "eff_tax_pct": 43.0,
+            "gross_yr_inr": 15409752,
+            "net_mo_inr": 732000
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 7416,
+            "net_yr": 88997,
+            "gross_yr": 115459,
+            "gross_mo": 9622,
+            "income_tax_yr": 26462,
+            "social_yr": 0,
+            "total_tax_yr": 26462,
+            "eff_tax_pct": 22.9,
+            "gross_yr_inr": 11395834,
+            "net_mo_inr": 732000
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 8729,
+            "net_yr": 104754,
+            "gross_yr": 187329,
+            "gross_mo": 15611,
+            "income_tax_yr": 82575,
+            "social_yr": 0,
+            "total_tax_yr": 82575,
+            "eff_tax_pct": 44.1,
+            "gross_yr_inr": 18489356,
+            "net_mo_inr": 861600
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 8729,
+            "net_yr": 104754,
+            "gross_yr": 141378,
+            "gross_mo": 11782,
+            "income_tax_yr": 36624,
+            "social_yr": 0,
+            "total_tax_yr": 36624,
+            "eff_tax_pct": 25.9,
+            "gross_yr_inr": 13954024,
+            "net_mo_inr": 861600
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 11793,
+            "net_yr": 141520,
+            "gross_yr": 260133,
+            "gross_mo": 21678,
+            "income_tax_yr": 118613,
+            "social_yr": 0,
+            "total_tax_yr": 118613,
+            "eff_tax_pct": 45.6,
+            "gross_yr_inr": 25675098,
+            "net_mo_inr": 1164000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 11793,
+            "net_yr": 141520,
+            "gross_yr": 201021,
+            "gross_mo": 16752,
+            "income_tax_yr": 59501,
+            "social_yr": 0,
+            "total_tax_yr": 59501,
+            "eff_tax_pct": 29.6,
+            "gross_yr_inr": 19840741,
+            "net_mo_inr": 1164000
+          }
+        }
+      },
+      "market_low": 95000,
+      "market_high": 135000,
+      "target_low": 115000,
+      "target_high": 135000,
+      "target_note": "base (+ 8% holiday/equity)",
+      "paste_text": "€115,000 – €135,000 base (+ 8% holiday/equity)",
+      "tax_note": "2026 Box 1 top rate 49.5% above €79,137. Eligible inbound hires get the 30% tax-free ruling (phasing to 27% on Jan 1, 2027 for new post-2024 rulings) for up to 5 years. Huge net boost."
+    },
+    {
+      "id": "copenhagen_dk",
+      "region": "EU",
+      "city": "Copenhagen",
+      "country": "Denmark",
+      "flag": "🇩🇰",
+      "currency": "DKK",
+      "symbol": "DKK ",
+      "fx_inr": 13.23,
+      "tax_code": "DK",
+      "numbeo_index": 68.0,
+      "col_mult": 3.64,
+      "hub_status": "active",
+      "active_roles": 7,
+      "total_roles": 7,
+      "companies": [
+        "Lunar Bank",
+        "SimCorp",
+        "Siteimprove",
+        "Veo Technologies",
+        "Visma e-conomic"
+      ],
+      "posted_samples": [
+        {
+          "company": "Siteimprove",
+          "title": "Senior Engineering Manager, Content Platform",
+          "salary": "DKK 638,976–798,720"
+        }
+      ],
+      "posted_low": 638976,
+      "posted_high": 798720,
+      "expat_scheme": "Forskerordningen (27% + 8% AM = 32.84%)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 52608,
+        "net_yr": 631293,
+        "gross_yr": 1145477,
+        "gross_mo": 95456,
+        "income_tax_yr": 422547,
+        "social_yr": 91638,
+        "total_tax_yr": 514185,
+        "eff_tax_pct": 44.9,
+        "gross_yr_inr": 15154664,
+        "net_mo_inr": 696000
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 52608,
+        "net_yr": 631293,
+        "gross_yr": 939983,
+        "gross_mo": 78332,
+        "income_tax_yr": 233492,
+        "social_yr": 75199,
+        "total_tax_yr": 308690,
+        "eff_tax_pct": 32.8,
+        "gross_yr_inr": 12435974,
+        "net_mo_inr": 696000
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 46621,
+            "net_yr": 559456,
+            "gross_yr": 982464,
+            "gross_mo": 81872,
+            "income_tax_yr": 344411,
+            "social_yr": 78597,
+            "total_tax_yr": 423008,
+            "eff_tax_pct": 43.1,
+            "gross_yr_inr": 12997997,
+            "net_mo_inr": 616800
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 46621,
+            "net_yr": 559456,
+            "gross_yr": 833019,
+            "gross_mo": 69418,
+            "income_tax_yr": 206922,
+            "social_yr": 66642,
+            "total_tax_yr": 273564,
+            "eff_tax_pct": 32.8,
+            "gross_yr_inr": 11020846,
+            "net_mo_inr": 616800
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 52608,
+            "net_yr": 631293,
+            "gross_yr": 1145477,
+            "gross_mo": 95456,
+            "income_tax_yr": 422547,
+            "social_yr": 91638,
+            "total_tax_yr": 514185,
+            "eff_tax_pct": 44.9,
+            "gross_yr_inr": 15154664,
+            "net_mo_inr": 696000
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 52608,
+            "net_yr": 631293,
+            "gross_yr": 939983,
+            "gross_mo": 78332,
+            "income_tax_yr": 233492,
+            "social_yr": 75199,
+            "total_tax_yr": 308690,
+            "eff_tax_pct": 32.8,
+            "gross_yr_inr": 12435974,
+            "net_mo_inr": 696000
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 61587,
+            "net_yr": 739048,
+            "gross_yr": 1389997,
+            "gross_mo": 115833,
+            "income_tax_yr": 539750,
+            "social_yr": 111200,
+            "total_tax_yr": 650950,
+            "eff_tax_pct": 46.8,
+            "gross_yr_inr": 18389665,
+            "net_mo_inr": 814800
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 61587,
+            "net_yr": 739048,
+            "gross_yr": 1100428,
+            "gross_mo": 91702,
+            "income_tax_yr": 273346,
+            "social_yr": 88034,
+            "total_tax_yr": 361381,
+            "eff_tax_pct": 32.8,
+            "gross_yr_inr": 14558666,
+            "net_mo_inr": 814800
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 82540,
+            "net_yr": 990476,
+            "gross_yr": 1960544,
+            "gross_mo": 163379,
+            "income_tax_yr": 813224,
+            "social_yr": 156844,
+            "total_tax_yr": 970068,
+            "eff_tax_pct": 49.5,
+            "gross_yr_inr": 25937999,
+            "net_mo_inr": 1092000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 82540,
+            "net_yr": 990476,
+            "gross_yr": 1474801,
+            "gross_mo": 122900,
+            "income_tax_yr": 366341,
+            "social_yr": 117984,
+            "total_tax_yr": 484325,
+            "eff_tax_pct": 32.8,
+            "gross_yr_inr": 19511614,
+            "net_mo_inr": 1092000
+          }
+        }
+      },
+      "market_low": 750000,
+      "market_high": 1050000,
+      "target_low": 880000,
+      "target_high": 1050000,
+      "target_note": "base (+ pension/bonus)",
+      "paste_text": "DKK 880,000 – DKK 1,050,000/year base (+ pension/bonus)",
+      "tax_note": "2026 reform introduces tiered top taxes (up to ~60.5% marginal). However, inbound hires earning ≥ DKK 65,400/mo (DKK 784.8K/yr) may qualify for the 7-year 32.84% flat expat scheme!"
+    },
+    {
+      "id": "aarhus_dk",
+      "region": "EU",
+      "city": "Aarhus",
+      "country": "Denmark",
+      "flag": "🇩🇰",
+      "currency": "DKK",
+      "symbol": "DKK ",
+      "fx_inr": 13.23,
+      "tax_code": "DK",
+      "numbeo_index": 58.5,
+      "col_mult": 3.13,
+      "hub_status": "active",
+      "active_roles": 1,
+      "total_roles": 1,
+      "companies": [
+        "Chainalysis"
+      ],
+      "posted_samples": [
+        {
+          "company": "Chainalysis",
+          "title": "Manager Engineering, Aggregation & Search",
+          "salary": "DKK 870,000 – DKK 1,175,000 • Offers Equity • Offers Bonus"
+        }
+      ],
+      "posted_low": 870000,
+      "posted_high": 1175000,
+      "expat_scheme": "Forskerordningen (27% + 8% AM = 32.84%)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 46825,
+        "net_yr": 561905,
+        "gross_yr": 988021,
+        "gross_mo": 82335,
+        "income_tax_yr": 347075,
+        "social_yr": 79042,
+        "total_tax_yr": 426116,
+        "eff_tax_pct": 43.1,
+        "gross_yr_inr": 13071520,
+        "net_mo_inr": 619500
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 46825,
+        "net_yr": 561905,
+        "gross_yr": 836666,
+        "gross_mo": 69722,
+        "income_tax_yr": 207828,
+        "social_yr": 66933,
+        "total_tax_yr": 274761,
+        "eff_tax_pct": 32.8,
+        "gross_yr_inr": 11069089,
+        "net_mo_inr": 619500
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 41995,
+            "net_yr": 503946,
+            "gross_yr": 856499,
+            "gross_mo": 71375,
+            "income_tax_yr": 284033,
+            "social_yr": 68520,
+            "total_tax_yr": 352553,
+            "eff_tax_pct": 41.2,
+            "gross_yr_inr": 11331482,
+            "net_mo_inr": 555600
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 41995,
+            "net_yr": 503946,
+            "gross_yr": 784800,
+            "gross_mo": 65400,
+            "income_tax_yr": 194944,
+            "social_yr": 62784,
+            "total_tax_yr": 257728,
+            "eff_tax_pct": 32.8,
+            "gross_yr_inr": 10382904,
+            "net_mo_inr": 555600
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 46825,
+            "net_yr": 561905,
+            "gross_yr": 988021,
+            "gross_mo": 82335,
+            "income_tax_yr": 347075,
+            "social_yr": 79042,
+            "total_tax_yr": 426116,
+            "eff_tax_pct": 43.1,
+            "gross_yr_inr": 13071520,
+            "net_mo_inr": 619500
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 46825,
+            "net_yr": 561905,
+            "gross_yr": 836666,
+            "gross_mo": 69722,
+            "income_tax_yr": 207828,
+            "social_yr": 66933,
+            "total_tax_yr": 274761,
+            "eff_tax_pct": 32.8,
+            "gross_yr_inr": 11069089,
+            "net_mo_inr": 619500
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 54070,
+            "net_yr": 648844,
+            "gross_yr": 1185304,
+            "gross_mo": 98775,
+            "income_tax_yr": 441636,
+            "social_yr": 94824,
+            "total_tax_yr": 536461,
+            "eff_tax_pct": 45.3,
+            "gross_yr_inr": 15681577,
+            "net_mo_inr": 715350
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 54070,
+            "net_yr": 648844,
+            "gross_yr": 966116,
+            "gross_mo": 80510,
+            "income_tax_yr": 239983,
+            "social_yr": 77289,
+            "total_tax_yr": 317273,
+            "eff_tax_pct": 32.8,
+            "gross_yr_inr": 12781715,
+            "net_mo_inr": 715350
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 70975,
+            "net_yr": 851701,
+            "gross_yr": 1645632,
+            "gross_mo": 137136,
+            "income_tax_yr": 662281,
+            "social_yr": 131651,
+            "total_tax_yr": 793931,
+            "eff_tax_pct": 48.2,
+            "gross_yr_inr": 21771710,
+            "net_mo_inr": 939000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 70975,
+            "net_yr": 851701,
+            "gross_yr": 1268167,
+            "gross_mo": 105681,
+            "income_tax_yr": 315013,
+            "social_yr": 101453,
+            "total_tax_yr": 416466,
+            "eff_tax_pct": 32.8,
+            "gross_yr_inr": 16777844,
+            "net_mo_inr": 939000
+          }
+        }
+      },
+      "market_low": 720000,
+      "market_high": 1000000,
+      "target_low": 850000,
+      "target_high": 1050000,
+      "target_note": "base (+ bonus/equity)",
+      "paste_text": "DKK 850,000 – DKK 1,050,000/year base (+ bonus/equity)",
+      "tax_note": "~14% lower living cost than Copenhagen. Chainalysis Aarhus EM role posts DKK 870K–1.175M — safely clears the DKK 784.8K/yr threshold for the 32.84% flat expat tax scheme."
+    },
+    {
+      "id": "stockholm_se",
+      "region": "EU",
+      "city": "Stockholm",
+      "country": "Sweden",
+      "flag": "🇸🇪",
+      "currency": "SEK",
+      "symbol": "SEK ",
+      "fx_inr": 8.81,
+      "tax_code": "SE_STHLM",
+      "numbeo_index": 59.7,
+      "col_mult": 3.2,
+      "hub_status": "reference",
+      "active_roles": 0,
+      "total_roles": 0,
+      "companies": [],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": "Expert Tax Relief (25% tax-free, ≥ SEK 88.8K/mo)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 71510,
+        "net_yr": 858116,
+        "gross_yr": 1388182,
+        "gross_mo": 115682,
+        "income_tax_yr": 530066,
+        "social_yr": 0,
+        "total_tax_yr": 530066,
+        "eff_tax_pct": 38.2,
+        "gross_yr_inr": 12229885,
+        "net_mo_inr": 630000
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 71510,
+        "net_yr": 858116,
+        "gross_yr": 1109076,
+        "gross_mo": 92423,
+        "income_tax_yr": 250960,
+        "social_yr": 0,
+        "total_tax_yr": 250960,
+        "eff_tax_pct": 22.6,
+        "gross_yr_inr": 9770960,
+        "net_mo_inr": 630000
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 64018,
+            "net_yr": 768218,
+            "gross_yr": 1206203,
+            "gross_mo": 100517,
+            "income_tax_yr": 437985,
+            "social_yr": 0,
+            "total_tax_yr": 437985,
+            "eff_tax_pct": 36.3,
+            "gross_yr_inr": 10626646,
+            "net_mo_inr": 564000
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 64018,
+            "net_yr": 768218,
+            "gross_yr": 1065612,
+            "gross_mo": 88801,
+            "income_tax_yr": 235770,
+            "social_yr": 0,
+            "total_tax_yr": 235770,
+            "eff_tax_pct": 22.1,
+            "gross_yr_inr": 9388042,
+            "net_mo_inr": 564000
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 71510,
+            "net_yr": 858116,
+            "gross_yr": 1388182,
+            "gross_mo": 115682,
+            "income_tax_yr": 530066,
+            "social_yr": 0,
+            "total_tax_yr": 530066,
+            "eff_tax_pct": 38.2,
+            "gross_yr_inr": 12229885,
+            "net_mo_inr": 630000
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 71510,
+            "net_yr": 858116,
+            "gross_yr": 1109076,
+            "gross_mo": 92423,
+            "income_tax_yr": 250960,
+            "social_yr": 0,
+            "total_tax_yr": 250960,
+            "eff_tax_pct": 22.6,
+            "gross_yr_inr": 9770960,
+            "net_mo_inr": 630000
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 82747,
+            "net_yr": 992963,
+            "gross_yr": 1661151,
+            "gross_mo": 138429,
+            "income_tax_yr": 668189,
+            "social_yr": 0,
+            "total_tax_yr": 668189,
+            "eff_tax_pct": 40.2,
+            "gross_yr_inr": 14634743,
+            "net_mo_inr": 729000
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 82747,
+            "net_yr": 992963,
+            "gross_yr": 1322496,
+            "gross_mo": 110208,
+            "income_tax_yr": 329533,
+            "social_yr": 0,
+            "total_tax_yr": 329533,
+            "eff_tax_pct": 24.9,
+            "gross_yr_inr": 11651189,
+            "net_mo_inr": 729000
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 108967,
+            "net_yr": 1307605,
+            "gross_yr": 2298079,
+            "gross_mo": 191507,
+            "income_tax_yr": 990474,
+            "social_yr": 0,
+            "total_tax_yr": 990474,
+            "eff_tax_pct": 43.1,
+            "gross_yr_inr": 20246079,
+            "net_mo_inr": 960000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 108967,
+            "net_yr": 1307605,
+            "gross_yr": 1829575,
+            "gross_mo": 152465,
+            "income_tax_yr": 521970,
+            "social_yr": 0,
+            "total_tax_yr": 521970,
+            "eff_tax_pct": 28.5,
+            "gross_yr_inr": 16118554,
+            "net_mo_inr": 960000
+          }
+        }
+      },
+      "market_low": 820000,
+      "market_high": 1150000,
+      "target_low": 1070000,
+      "target_high": 1200000,
+      "target_note": "base (aim ≥ SEK 1.07M for Expert Tax!)",
+      "paste_text": "SEK 1,070,000 – SEK 1,200,000/year base (aim ≥ SEK 1.07M for Expert Tax!)",
+      "tax_note": "Reference hub (H&M Pricing Foundation). 2026 municipal (~30.6%) + 20% state tax above SEK 643K taxable. Automatic Expert Tax Relief (25% tax-free, 7 yrs) triggers at SEK 88,801/mo (SEK 1,065,612/yr); apply within 3 months."
+    },
+    {
+      "id": "lund_se",
+      "region": "EU",
+      "city": "Lund",
+      "country": "Sweden",
+      "flag": "🇸🇪",
+      "currency": "SEK",
+      "symbol": "SEK ",
+      "fx_inr": 8.81,
+      "tax_code": "SE_LUND",
+      "numbeo_index": 47.0,
+      "col_mult": 2.52,
+      "hub_status": "active",
+      "active_roles": 2,
+      "total_roles": 2,
+      "companies": [
+        "Axis Communications",
+        "Axis Communications Aktiebolag"
+      ],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": "Expert Tax Relief (25% tax-free, ≥ SEK 88.8K/mo)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 59932,
+        "net_yr": 719183,
+        "gross_yr": 1148146,
+        "gross_mo": 95679,
+        "income_tax_yr": 428963,
+        "social_yr": 0,
+        "total_tax_yr": 428963,
+        "eff_tax_pct": 37.4,
+        "gross_yr_inr": 10115167,
+        "net_mo_inr": 528000
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 59932,
+        "net_yr": 719183,
+        "gross_yr": 1065612,
+        "gross_mo": 88801,
+        "income_tax_yr": 249844,
+        "social_yr": 0,
+        "total_tax_yr": 249844,
+        "eff_tax_pct": 23.4,
+        "gross_yr_inr": 9388042,
+        "net_mo_inr": 528000
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 54756,
+            "net_yr": 657072,
+            "gross_yr": 1017660,
+            "gross_mo": 84805,
+            "income_tax_yr": 360589,
+            "social_yr": 0,
+            "total_tax_yr": 360589,
+            "eff_tax_pct": 35.4,
+            "gross_yr_inr": 8965587,
+            "net_mo_inr": 482400
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 54756,
+            "net_yr": 657072,
+            "gross_yr": 1017660,
+            "gross_mo": 84805,
+            "income_tax_yr": 360589,
+            "social_yr": 0,
+            "total_tax_yr": 360589,
+            "eff_tax_pct": 35.4,
+            "gross_yr_inr": 8965587,
+            "net_mo_inr": 482400
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 59932,
+            "net_yr": 719183,
+            "gross_yr": 1148146,
+            "gross_mo": 95679,
+            "income_tax_yr": 428963,
+            "social_yr": 0,
+            "total_tax_yr": 428963,
+            "eff_tax_pct": 37.4,
+            "gross_yr_inr": 10115167,
+            "net_mo_inr": 528000
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 59932,
+            "net_yr": 719183,
+            "gross_yr": 1065612,
+            "gross_mo": 88801,
+            "income_tax_yr": 249844,
+            "social_yr": 0,
+            "total_tax_yr": 249844,
+            "eff_tax_pct": 23.4,
+            "gross_yr_inr": 9388042,
+            "net_mo_inr": 528000
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 67696,
+            "net_yr": 812350,
+            "gross_yr": 1343875,
+            "gross_mo": 111990,
+            "income_tax_yr": 531525,
+            "social_yr": 0,
+            "total_tax_yr": 531525,
+            "eff_tax_pct": 39.6,
+            "gross_yr_inr": 11839537,
+            "net_mo_inr": 596400
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 67696,
+            "net_yr": 812350,
+            "gross_yr": 1065612,
+            "gross_mo": 88801,
+            "income_tax_yr": 249844,
+            "social_yr": 0,
+            "total_tax_yr": 249844,
+            "eff_tax_pct": 23.4,
+            "gross_yr_inr": 9388042,
+            "net_mo_inr": 596400
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 85812,
+            "net_yr": 1029739,
+            "gross_yr": 1800575,
+            "gross_mo": 150048,
+            "income_tax_yr": 770836,
+            "social_yr": 0,
+            "total_tax_yr": 770836,
+            "eff_tax_pct": 42.8,
+            "gross_yr_inr": 15863066,
+            "net_mo_inr": 756000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 85812,
+            "net_yr": 1029739,
+            "gross_yr": 1411983,
+            "gross_mo": 117665,
+            "income_tax_yr": 382244,
+            "social_yr": 0,
+            "total_tax_yr": 382244,
+            "eff_tax_pct": 27.1,
+            "gross_yr_inr": 12439571,
+            "net_mo_inr": 756000
+          }
+        }
+      },
+      "market_low": 720000,
+      "market_high": 980000,
+      "target_low": 880000,
+      "target_high": 1070000,
+      "target_note": "base (+ bonus)",
+      "paste_text": "SEK 880,000 – SEK 1,070,000/year base (+ bonus)",
+      "tax_note": "~21% cheaper than Stockholm. Axis Communications Lund roles. Municipal tax ~32.4% + 20% state above SEK 643K. Stretch to SEK 1.07M/yr unlocks automatic 25% tax-free Expert Tax Relief."
+    },
+    {
+      "id": "berlin_de",
+      "region": "EU",
+      "city": "Berlin",
+      "country": "Germany",
+      "flag": "🇩🇪",
+      "currency": "EUR",
+      "symbol": "€",
+      "fx_inr": 98.7,
+      "tax_code": "DE",
+      "numbeo_index": 54.9,
+      "col_mult": 2.94,
+      "hub_status": "active",
+      "active_roles": 1,
+      "total_roles": 1,
+      "companies": [
+        "JOIN"
+      ],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 5988,
+        "net_yr": 71854,
+        "gross_yr": 125551,
+        "gross_mo": 10463,
+        "income_tax_yr": 35868,
+        "social_yr": 17828,
+        "total_tax_yr": 53696,
+        "eff_tax_pct": 42.8,
+        "gross_yr_inr": 12391838,
+        "net_mo_inr": 591000
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 5398,
+            "net_yr": 64778,
+            "gross_yr": 112200,
+            "gross_mo": 9350,
+            "income_tax_yr": 29594,
+            "social_yr": 17828,
+            "total_tax_yr": 47422,
+            "eff_tax_pct": 42.3,
+            "gross_yr_inr": 11074152,
+            "net_mo_inr": 532800
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 5988,
+            "net_yr": 71854,
+            "gross_yr": 125551,
+            "gross_mo": 10463,
+            "income_tax_yr": 35868,
+            "social_yr": 17828,
+            "total_tax_yr": 53696,
+            "eff_tax_pct": 42.8,
+            "gross_yr_inr": 12391838,
+            "net_mo_inr": 591000
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 6872,
+            "net_yr": 82468,
+            "gross_yr": 145026,
+            "gross_mo": 12085,
+            "income_tax_yr": 44730,
+            "social_yr": 17828,
+            "total_tax_yr": 62558,
+            "eff_tax_pct": 43.1,
+            "gross_yr_inr": 14314029,
+            "net_mo_inr": 678300
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 8936,
+            "net_yr": 107234,
+            "gross_yr": 189497,
+            "gross_mo": 15791,
+            "income_tax_yr": 64435,
+            "social_yr": 17828,
+            "total_tax_yr": 82263,
+            "eff_tax_pct": 43.4,
+            "gross_yr_inr": 18703327,
+            "net_mo_inr": 882000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 88000,
+      "market_high": 125000,
+      "target_low": 110000,
+      "target_high": 125000,
+      "target_note": "base (+ equity)",
+      "paste_text": "€110,000 – €125,000 base (+ equity)",
+      "tax_note": "2026 Tax Class I (single; married Class III/V lowers tax meaningfully). Social security caps at €101.4K (pension/unemp) and €69.75K (health/care). JOIN Berlin EM pays €110K–€120K — well above EU Blue Card threshold."
+    },
+    {
+      "id": "hamburg_de",
+      "region": "EU",
+      "city": "Hamburg",
+      "country": "Germany",
+      "flag": "🇩🇪",
+      "currency": "EUR",
+      "symbol": "€",
+      "fx_inr": 98.7,
+      "tax_code": "DE",
+      "numbeo_index": 54.2,
+      "col_mult": 2.9,
+      "hub_status": "active",
+      "active_roles": 1,
+      "total_roles": 2,
+      "companies": [
+        "Sunday GmbH"
+      ],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 5927,
+        "net_yr": 71125,
+        "gross_yr": 124174,
+        "gross_mo": 10348,
+        "income_tax_yr": 35222,
+        "social_yr": 17828,
+        "total_tax_yr": 53050,
+        "eff_tax_pct": 42.7,
+        "gross_yr_inr": 12255995,
+        "net_mo_inr": 585000
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 5350,
+            "net_yr": 64195,
+            "gross_yr": 111099,
+            "gross_mo": 9258,
+            "income_tax_yr": 29077,
+            "social_yr": 17828,
+            "total_tax_yr": 46905,
+            "eff_tax_pct": 42.2,
+            "gross_yr_inr": 10965477,
+            "net_mo_inr": 528000
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 5927,
+            "net_yr": 71125,
+            "gross_yr": 124174,
+            "gross_mo": 10348,
+            "income_tax_yr": 35222,
+            "social_yr": 17828,
+            "total_tax_yr": 53050,
+            "eff_tax_pct": 42.7,
+            "gross_yr_inr": 12255995,
+            "net_mo_inr": 585000
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 6793,
+            "net_yr": 81520,
+            "gross_yr": 143323,
+            "gross_mo": 11944,
+            "income_tax_yr": 43975,
+            "social_yr": 17828,
+            "total_tax_yr": 61803,
+            "eff_tax_pct": 43.1,
+            "gross_yr_inr": 14145956,
+            "net_mo_inr": 670500
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 8815,
+            "net_yr": 105775,
+            "gross_yr": 186877,
+            "gross_mo": 15573,
+            "income_tax_yr": 63274,
+            "social_yr": 17828,
+            "total_tax_yr": 81102,
+            "eff_tax_pct": 43.4,
+            "gross_yr_inr": 18444753,
+            "net_mo_inr": 870000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 88000,
+      "market_high": 125000,
+      "target_low": 108000,
+      "target_high": 125000,
+      "target_note": "base (+ equity)",
+      "paste_text": "€108,000 – €125,000 base (+ equity)",
+      "tax_note": "Identical 2026 federal tax & social security ceilings as Berlin; living costs virtually identical (~1% lower). No expat tax scheme in Germany; statutory health insurance capped at €69,750."
+    },
+    {
+      "id": "barcelona_es",
+      "region": "EU",
+      "city": "Barcelona",
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "currency": "EUR",
+      "symbol": "€",
+      "fx_inr": 98.7,
+      "tax_code": "ES",
+      "numbeo_index": 48.9,
+      "col_mult": 2.62,
+      "hub_status": "active",
+      "active_roles": 9,
+      "total_roles": 9,
+      "companies": [
+        "Affirm",
+        "JOIN",
+        "Monzo",
+        "Preply"
+      ],
+      "posted_samples": [
+        {
+          "company": "Affirm",
+          "title": "Senior Manager, Software Engineering (Card)",
+          "salary": "€119,000 - €155,000"
+        }
+      ],
+      "posted_low": 119000,
+      "posted_high": 155000,
+      "expat_scheme": "Beckham Law (flat 24% up to €600K, 6 yrs)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 5502,
+        "net_yr": 66018,
+        "gross_yr": 103979,
+        "gross_mo": 8665,
+        "income_tax_yr": 33919,
+        "social_yr": 4042,
+        "total_tax_yr": 37960,
+        "eff_tax_pct": 36.5,
+        "gross_yr_inr": 10262689,
+        "net_mo_inr": 543000
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 5502,
+        "net_yr": 66018,
+        "gross_yr": 92153,
+        "gross_mo": 7679,
+        "income_tax_yr": 22117,
+        "social_yr": 4018,
+        "total_tax_yr": 26135,
+        "eff_tax_pct": 28.4,
+        "gross_yr_inr": 9095517,
+        "net_mo_inr": 543000
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 5009,
+            "net_yr": 60109,
+            "gross_yr": 93214,
+            "gross_mo": 7768,
+            "income_tax_yr": 29084,
+            "social_yr": 4020,
+            "total_tax_yr": 33104,
+            "eff_tax_pct": 35.5,
+            "gross_yr_inr": 9200200,
+            "net_mo_inr": 494400
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 5009,
+            "net_yr": 60109,
+            "gross_yr": 84361,
+            "gross_mo": 7030,
+            "income_tax_yr": 20247,
+            "social_yr": 4005,
+            "total_tax_yr": 24251,
+            "eff_tax_pct": 28.7,
+            "gross_yr_inr": 8326415,
+            "net_mo_inr": 494400
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 5502,
+            "net_yr": 66018,
+            "gross_yr": 103979,
+            "gross_mo": 8665,
+            "income_tax_yr": 33919,
+            "social_yr": 4042,
+            "total_tax_yr": 37960,
+            "eff_tax_pct": 36.5,
+            "gross_yr_inr": 10262689,
+            "net_mo_inr": 543000
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 5502,
+            "net_yr": 66018,
+            "gross_yr": 92153,
+            "gross_mo": 7679,
+            "income_tax_yr": 22117,
+            "social_yr": 4018,
+            "total_tax_yr": 26135,
+            "eff_tax_pct": 28.4,
+            "gross_yr_inr": 9095517,
+            "net_mo_inr": 543000
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 6240,
+            "net_yr": 74881,
+            "gross_yr": 120126,
+            "gross_mo": 10010,
+            "income_tax_yr": 41170,
+            "social_yr": 4074,
+            "total_tax_yr": 45244,
+            "eff_tax_pct": 37.7,
+            "gross_yr_inr": 11856422,
+            "net_mo_inr": 615900
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 6240,
+            "net_yr": 74881,
+            "gross_yr": 103846,
+            "gross_mo": 8654,
+            "income_tax_yr": 24923,
+            "social_yr": 4042,
+            "total_tax_yr": 28965,
+            "eff_tax_pct": 27.9,
+            "gross_yr_inr": 10249607,
+            "net_mo_inr": 615900
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 7964,
+            "net_yr": 95562,
+            "gross_yr": 157803,
+            "gross_mo": 13150,
+            "income_tax_yr": 58091,
+            "social_yr": 4149,
+            "total_tax_yr": 62240,
+            "eff_tax_pct": 39.4,
+            "gross_yr_inr": 15575132,
+            "net_mo_inr": 786000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 7964,
+            "net_yr": 95562,
+            "gross_yr": 131130,
+            "gross_mo": 10927,
+            "income_tax_yr": 31471,
+            "social_yr": 4096,
+            "total_tax_yr": 35567,
+            "eff_tax_pct": 27.1,
+            "gross_yr_inr": 12942483,
+            "net_mo_inr": 786000
+          }
+        }
+      },
+      "market_low": 75000,
+      "market_high": 115000,
+      "target_low": 95000,
+      "target_high": 115000,
+      "target_note": "base (+ equity; Affirm Remote ES pays €119–155K)",
+      "paste_text": "€95,000 – €115,000 base (+ equity; Affirm Remote ES pays €119–155K)",
+      "tax_note": "Standard IRPF hits 45% over €60K, so the Beckham Law (flat 24% + SS capped at €5,101.20/mo) is massive! Must apply strictly within 6 months of Spanish Social Security registration."
+    },
+    {
+      "id": "madrid_es",
+      "region": "EU",
+      "city": "Madrid",
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "currency": "EUR",
+      "symbol": "€",
+      "fx_inr": 98.7,
+      "tax_code": "ES",
+      "numbeo_index": 49.4,
+      "col_mult": 2.65,
+      "hub_status": "active",
+      "active_roles": 1,
+      "total_roles": 1,
+      "companies": [
+        "Ebury"
+      ],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": "Beckham Law (flat 24% up to €600K, 6 yrs)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 5547,
+        "net_yr": 66565,
+        "gross_yr": 104975,
+        "gross_mo": 8748,
+        "income_tax_yr": 34366,
+        "social_yr": 4044,
+        "total_tax_yr": 38410,
+        "eff_tax_pct": 36.6,
+        "gross_yr_inr": 10361067,
+        "net_mo_inr": 547500
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 5547,
+        "net_yr": 66565,
+        "gross_yr": 92875,
+        "gross_mo": 7740,
+        "income_tax_yr": 22290,
+        "social_yr": 4020,
+        "total_tax_yr": 26310,
+        "eff_tax_pct": 28.3,
+        "gross_yr_inr": 9166757,
+        "net_mo_inr": 547500
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 5046,
+            "net_yr": 60547,
+            "gross_yr": 94011,
+            "gross_mo": 7834,
+            "income_tax_yr": 29442,
+            "social_yr": 4022,
+            "total_tax_yr": 33464,
+            "eff_tax_pct": 35.6,
+            "gross_yr_inr": 9278903,
+            "net_mo_inr": 498000
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 5046,
+            "net_yr": 60547,
+            "gross_yr": 84938,
+            "gross_mo": 7078,
+            "income_tax_yr": 20385,
+            "social_yr": 4006,
+            "total_tax_yr": 24391,
+            "eff_tax_pct": 28.7,
+            "gross_yr_inr": 8383385,
+            "net_mo_inr": 498000
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 5547,
+            "net_yr": 66565,
+            "gross_yr": 104975,
+            "gross_mo": 8748,
+            "income_tax_yr": 34366,
+            "social_yr": 4044,
+            "total_tax_yr": 38410,
+            "eff_tax_pct": 36.6,
+            "gross_yr_inr": 10361067,
+            "net_mo_inr": 547500
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 5547,
+            "net_yr": 66565,
+            "gross_yr": 92875,
+            "gross_mo": 7740,
+            "income_tax_yr": 22290,
+            "social_yr": 4020,
+            "total_tax_yr": 26310,
+            "eff_tax_pct": 28.3,
+            "gross_yr_inr": 9166757,
+            "net_mo_inr": 547500
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 6299,
+            "net_yr": 75593,
+            "gross_yr": 121422,
+            "gross_mo": 10118,
+            "income_tax_yr": 41752,
+            "social_yr": 4077,
+            "total_tax_yr": 45829,
+            "eff_tax_pct": 37.7,
+            "gross_yr_inr": 11984314,
+            "net_mo_inr": 621750
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 6299,
+            "net_yr": 75593,
+            "gross_yr": 104784,
+            "gross_mo": 8732,
+            "income_tax_yr": 25148,
+            "social_yr": 4043,
+            "total_tax_yr": 29192,
+            "eff_tax_pct": 27.9,
+            "gross_yr_inr": 10342219,
+            "net_mo_inr": 621750
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 8055,
+            "net_yr": 96657,
+            "gross_yr": 159796,
+            "gross_mo": 13316,
+            "income_tax_yr": 58986,
+            "social_yr": 4153,
+            "total_tax_yr": 63140,
+            "eff_tax_pct": 39.5,
+            "gross_yr_inr": 15771889,
+            "net_mo_inr": 795000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 8055,
+            "net_yr": 96657,
+            "gross_yr": 132573,
+            "gross_mo": 11048,
+            "income_tax_yr": 31818,
+            "social_yr": 4099,
+            "total_tax_yr": 35917,
+            "eff_tax_pct": 27.1,
+            "gross_yr_inr": 13084963,
+            "net_mo_inr": 795000
+          }
+        }
+      },
+      "market_low": 75000,
+      "market_high": 115000,
+      "target_low": 95000,
+      "target_high": 115000,
+      "target_note": "base (+ bonus/equity)",
+      "paste_text": "€95,000 – €115,000 base (+ bonus/equity)",
+      "tax_note": "Virtually identical CoL to Barcelona. Standard Madrid IRPF is slightly lower than Catalonia, and Beckham Law (flat 24% for 6 tax years) delivers huge savings above €60K gross."
+    },
+    {
+      "id": "leon_es",
+      "region": "EU",
+      "city": "León",
+      "country": "Spain",
+      "flag": "🇪🇸",
+      "currency": "EUR",
+      "symbol": "€",
+      "fx_inr": 98.7,
+      "tax_code": "ES",
+      "numbeo_index": 36.0,
+      "col_mult": 1.93,
+      "hub_status": "active",
+      "active_roles": 1,
+      "total_roles": 1,
+      "companies": [
+        "Ebury"
+      ],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": "Beckham Law (flat 24% up to €600K, 6 yrs)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 4453,
+        "net_yr": 53435,
+        "gross_yr": 81057,
+        "gross_mo": 6755,
+        "income_tax_yr": 23623,
+        "social_yr": 3999,
+        "total_tax_yr": 27622,
+        "eff_tax_pct": 34.1,
+        "gross_yr_inr": 8000301,
+        "net_mo_inr": 439500
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 4453,
+        "net_yr": 53435,
+        "gross_yr": 75559,
+        "gross_mo": 6297,
+        "income_tax_yr": 18134,
+        "social_yr": 3990,
+        "total_tax_yr": 22124,
+        "eff_tax_pct": 29.3,
+        "gross_yr_inr": 7457630,
+        "net_mo_inr": 439500
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 4170,
+            "net_yr": 50043,
+            "gross_yr": 74879,
+            "gross_mo": 6240,
+            "income_tax_yr": 20848,
+            "social_yr": 3989,
+            "total_tax_yr": 24836,
+            "eff_tax_pct": 33.2,
+            "gross_yr_inr": 7390537,
+            "net_mo_inr": 411600
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 4170,
+            "net_yr": 50043,
+            "gross_yr": 71085,
+            "gross_mo": 5924,
+            "income_tax_yr": 17060,
+            "social_yr": 3982,
+            "total_tax_yr": 21043,
+            "eff_tax_pct": 29.6,
+            "gross_yr_inr": 7016116,
+            "net_mo_inr": 411600
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 4453,
+            "net_yr": 53435,
+            "gross_yr": 81057,
+            "gross_mo": 6755,
+            "income_tax_yr": 23623,
+            "social_yr": 3999,
+            "total_tax_yr": 27622,
+            "eff_tax_pct": 34.1,
+            "gross_yr_inr": 8000301,
+            "net_mo_inr": 439500
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 4453,
+            "net_yr": 53435,
+            "gross_yr": 75559,
+            "gross_mo": 6297,
+            "income_tax_yr": 18134,
+            "social_yr": 3990,
+            "total_tax_yr": 22124,
+            "eff_tax_pct": 29.3,
+            "gross_yr_inr": 7457630,
+            "net_mo_inr": 439500
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 4877,
+            "net_yr": 58523,
+            "gross_yr": 90324,
+            "gross_mo": 7527,
+            "income_tax_yr": 27786,
+            "social_yr": 4015,
+            "total_tax_yr": 31801,
+            "eff_tax_pct": 35.2,
+            "gross_yr_inr": 8914947,
+            "net_mo_inr": 481350
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 4877,
+            "net_yr": 58523,
+            "gross_yr": 82268,
+            "gross_mo": 6856,
+            "income_tax_yr": 19744,
+            "social_yr": 4001,
+            "total_tax_yr": 23746,
+            "eff_tax_pct": 28.9,
+            "gross_yr_inr": 8119901,
+            "net_mo_inr": 481350
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 5866,
+            "net_yr": 70395,
+            "gross_yr": 111953,
+            "gross_mo": 9329,
+            "income_tax_yr": 37500,
+            "social_yr": 4058,
+            "total_tax_yr": 41557,
+            "eff_tax_pct": 37.1,
+            "gross_yr_inr": 11049717,
+            "net_mo_inr": 579000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 5866,
+            "net_yr": 70395,
+            "gross_yr": 97927,
+            "gross_mo": 8161,
+            "income_tax_yr": 23503,
+            "social_yr": 4030,
+            "total_tax_yr": 27532,
+            "eff_tax_pct": 28.1,
+            "gross_yr_inr": 9665438,
+            "net_mo_inr": 579000
+          }
+        }
+      },
+      "market_low": 60000,
+      "market_high": 90000,
+      "target_low": 75000,
+      "target_high": 95000,
+      "target_note": "base (regional Spain band)",
+      "paste_text": "€75,000 – €95,000 base (regional Spain band)",
+      "tax_note": "Ebury lists Madrid; León. Regional Spain CoL ~27% cheaper than Madrid/Barcelona (Numbeo regional estimate ~36). Eligible for Beckham Law flat 24% tax if recruited from abroad."
+    },
+    {
+      "id": "milan_it",
+      "region": "EU",
+      "city": "Milan",
+      "country": "Italy",
+      "flag": "🇮🇹",
+      "currency": "EUR",
+      "symbol": "€",
+      "fx_inr": 98.7,
+      "tax_code": "IT",
+      "numbeo_index": 58.9,
+      "col_mult": 3.16,
+      "hub_status": "active",
+      "active_roles": 1,
+      "total_roles": 1,
+      "companies": [
+        "Satispay"
+      ],
+      "posted_samples": [
+        {
+          "company": "Satispay",
+          "title": "Senior Engineering Manager - Consumer Domain",
+          "salary": "€97,200"
+        }
+      ],
+      "posted_low": 97200,
+      "posted_high": 97200,
+      "expat_scheme": "Impatriati Regime (50% exempt; 60% w/ child, 5 yrs)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 6322,
+        "net_yr": 75866,
+        "gross_yr": 138420,
+        "gross_mo": 11535,
+        "income_tax_yr": 49833,
+        "social_yr": 12721,
+        "total_tax_yr": 62554,
+        "eff_tax_pct": 45.2,
+        "gross_yr_inr": 13662093,
+        "net_mo_inr": 624000
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 6322,
+        "net_yr": 75866,
+        "gross_yr": 96027,
+        "gross_mo": 8002,
+        "income_tax_yr": 11336,
+        "social_yr": 8825,
+        "total_tax_yr": 20161,
+        "eff_tax_pct": 21.0,
+        "gross_yr_inr": 9477849,
+        "net_mo_inr": 624000
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 5666,
+            "net_yr": 67988,
+            "gross_yr": 122502,
+            "gross_mo": 10208,
+            "income_tax_yr": 43256,
+            "social_yr": 11258,
+            "total_tax_yr": 54514,
+            "eff_tax_pct": 44.5,
+            "gross_yr_inr": 12090913,
+            "net_mo_inr": 559200
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 5666,
+            "net_yr": 67988,
+            "gross_yr": 85593,
+            "gross_mo": 7133,
+            "income_tax_yr": 9739,
+            "social_yr": 7866,
+            "total_tax_yr": 17605,
+            "eff_tax_pct": 20.6,
+            "gross_yr_inr": 8448000,
+            "net_mo_inr": 559200
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 6322,
+            "net_yr": 75866,
+            "gross_yr": 138420,
+            "gross_mo": 11535,
+            "income_tax_yr": 49833,
+            "social_yr": 12721,
+            "total_tax_yr": 62554,
+            "eff_tax_pct": 45.2,
+            "gross_yr_inr": 13662093,
+            "net_mo_inr": 624000
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 6322,
+            "net_yr": 75866,
+            "gross_yr": 96027,
+            "gross_mo": 8002,
+            "income_tax_yr": 11336,
+            "social_yr": 8825,
+            "total_tax_yr": 20161,
+            "eff_tax_pct": 21.0,
+            "gross_yr_inr": 9477849,
+            "net_mo_inr": 624000
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 7307,
+            "net_yr": 87684,
+            "gross_yr": 162299,
+            "gross_mo": 13525,
+            "income_tax_yr": 59699,
+            "social_yr": 14915,
+            "total_tax_yr": 74615,
+            "eff_tax_pct": 46.0,
+            "gross_yr_inr": 16018864,
+            "net_mo_inr": 721200
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 7307,
+            "net_yr": 87684,
+            "gross_yr": 111678,
+            "gross_mo": 9307,
+            "income_tax_yr": 13731,
+            "social_yr": 10263,
+            "total_tax_yr": 23994,
+            "eff_tax_pct": 21.5,
+            "gross_yr_inr": 11022621,
+            "net_mo_inr": 721200
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 9605,
+            "net_yr": 115258,
+            "gross_yr": 218014,
+            "gross_mo": 18168,
+            "income_tax_yr": 82720,
+            "social_yr": 20035,
+            "total_tax_yr": 102756,
+            "eff_tax_pct": 47.1,
+            "gross_yr_inr": 21517996,
+            "net_mo_inr": 948000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 9605,
+            "net_yr": 115258,
+            "gross_yr": 149358,
+            "gross_mo": 12446,
+            "income_tax_yr": 20374,
+            "social_yr": 13726,
+            "total_tax_yr": 34100,
+            "eff_tax_pct": 22.8,
+            "gross_yr_inr": 14741631,
+            "net_mo_inr": 948000
+          }
+        }
+      },
+      "market_low": 75000,
+      "market_high": 105000,
+      "target_low": 95000,
+      "target_high": 115000,
+      "target_note": "base (Satispay lists €97.2K)",
+      "paste_text": "€95,000 – €115,000 base (Satispay lists €97.2K)",
+      "tax_note": "Standard IRPEF hits 43% over €50K + 9.19% INPS. Under Italy's 2026 Impatriati Regime, 50% of income (60% with a minor child) is tax-exempt up to €600K for 5 years (must stay 4+ years)."
+    },
+    {
+      "id": "paris_fr",
+      "region": "EU",
+      "city": "Paris",
+      "country": "France",
+      "flag": "🇫🇷",
+      "currency": "EUR",
+      "symbol": "€",
+      "fx_inr": 98.7,
+      "tax_code": "FR",
+      "numbeo_index": 62.9,
+      "col_mult": 3.37,
+      "hub_status": "closed",
+      "active_roles": 0,
+      "total_roles": 1,
+      "companies": [
+        "Brevo"
+      ],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": "Impatriate Regime (30% IR exemption, 8 yrs)",
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 6641,
+        "net_yr": 79696,
+        "gross_yr": 128054,
+        "gross_mo": 10671,
+        "income_tax_yr": 25448,
+        "social_yr": 22910,
+        "total_tax_yr": 48358,
+        "eff_tax_pct": 37.8,
+        "gross_yr_inr": 12638978,
+        "net_mo_inr": 655500
+      },
+      "exp_50": {
+        "spend_frac": 0.5,
+        "net_mo": 6641,
+        "net_yr": 79696,
+        "gross_yr": 111743,
+        "gross_mo": 9312,
+        "income_tax_yr": 11665,
+        "social_yr": 20382,
+        "total_tax_yr": 32047,
+        "eff_tax_pct": 28.7,
+        "gross_yr_inr": 11029059,
+        "net_mo_inr": 655500
+      },
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 5921,
+            "net_yr": 71052,
+            "gross_yr": 111266,
+            "gross_mo": 9272,
+            "income_tax_yr": 19906,
+            "social_yr": 20308,
+            "total_tax_yr": 40214,
+            "eff_tax_pct": 36.1,
+            "gross_yr_inr": 10981933,
+            "net_mo_inr": 584400
+          },
+          "exp": {
+            "spend_frac": 0.4,
+            "net_mo": 5921,
+            "net_yr": 71052,
+            "gross_yr": 98954,
+            "gross_mo": 8246,
+            "income_tax_yr": 9503,
+            "social_yr": 18399,
+            "total_tax_yr": 27903,
+            "eff_tax_pct": 28.2,
+            "gross_yr_inr": 9766780,
+            "net_mo_inr": 584400
+          }
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 6641,
+            "net_yr": 79696,
+            "gross_yr": 128054,
+            "gross_mo": 10671,
+            "income_tax_yr": 25448,
+            "social_yr": 22910,
+            "total_tax_yr": 48358,
+            "eff_tax_pct": 37.8,
+            "gross_yr_inr": 12638978,
+            "net_mo_inr": 655500
+          },
+          "exp": {
+            "spend_frac": 0.5,
+            "net_mo": 6641,
+            "net_yr": 79696,
+            "gross_yr": 111743,
+            "gross_mo": 9312,
+            "income_tax_yr": 11665,
+            "social_yr": 20382,
+            "total_tax_yr": 32047,
+            "eff_tax_pct": 28.7,
+            "gross_yr_inr": 11029059,
+            "net_mo_inr": 655500
+          }
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 7722,
+            "net_yr": 92663,
+            "gross_yr": 153238,
+            "gross_mo": 12770,
+            "income_tax_yr": 33762,
+            "social_yr": 26813,
+            "total_tax_yr": 60575,
+            "eff_tax_pct": 39.5,
+            "gross_yr_inr": 15124545,
+            "net_mo_inr": 762150
+          },
+          "exp": {
+            "spend_frac": 0.65,
+            "net_mo": 7722,
+            "net_yr": 92663,
+            "gross_yr": 130927,
+            "gross_mo": 10911,
+            "income_tax_yr": 14909,
+            "social_yr": 23355,
+            "total_tax_yr": 38264,
+            "eff_tax_pct": 29.2,
+            "gross_yr_inr": 12922476,
+            "net_mo_inr": 762150
+          }
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 10243,
+            "net_yr": 122918,
+            "gross_yr": 215711,
+            "gross_mo": 17976,
+            "income_tax_yr": 56297,
+            "social_yr": 36497,
+            "total_tax_yr": 92793,
+            "eff_tax_pct": 43.0,
+            "gross_yr_inr": 21290708,
+            "net_mo_inr": 1011000
+          },
+          "exp": {
+            "spend_frac": 1.0,
+            "net_mo": 10243,
+            "net_yr": 122918,
+            "gross_yr": 178176,
+            "gross_mo": 14848,
+            "income_tax_yr": 24579,
+            "social_yr": 30679,
+            "total_tax_yr": 55258,
+            "eff_tax_pct": 31.0,
+            "gross_yr_inr": 17585968,
+            "net_mo_inr": 1011000
+          }
+        }
+      },
+      "market_low": 85000,
+      "market_high": 125000,
+      "target_low": 110000,
+      "target_high": 130000,
+      "target_note": "base (+ equity/bonus)",
+      "paste_text": "€110,000 – €130,000 base (+ equity/bonus)",
+      "tax_note": "Tracked via Brevo (currently closed). France's Impatriate Regime offers a flat 30% income tax exemption (not social contributions) for up to 8 years for inbound hires."
+    },
+    {
+      "id": "sf_bay_us",
+      "region": "US",
+      "city": "San Francisco / Bay Area",
+      "country": "USA (CA)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_CA",
+      "numbeo_index": 90.0,
+      "col_mult": 4.82,
+      "hub_status": "active",
+      "active_roles": 49,
+      "total_roles": 49,
+      "companies": [
+        "Adobe",
+        "Airbnb",
+        "Anthropic",
+        "Brex",
+        "DoorDash",
+        "Figma",
+        "Mercury",
+        "Okta",
+        "Robinhood",
+        "Scale AI",
+        "Zoox"
+      ],
+      "posted_samples": [
+        {
+          "company": "Robinhood",
+          "title": "Director of Engineering, Infrastructure",
+          "salary": "$294,000—$345,000 USD"
+        },
+        {
+          "company": "Robinhood",
+          "title": "Engineering Manager, AI SDLC",
+          "salary": "$255,000—$300,000 USD"
+        },
+        {
+          "company": "Airbnb",
+          "title": "Engineering Manager, Machine Learning",
+          "salary": "$220,000—$265,000 USD"
+        },
+        {
+          "company": "Airbnb",
+          "title": "Engineering Manager, Profile & Community",
+          "salary": "$212,000—$265,000 USD"
+        },
+        {
+          "company": "Airbnb",
+          "title": "Manager, Engineering - Tech Foundations",
+          "salary": "$212,000—$265,000 USD"
+        },
+        {
+          "company": "Brex",
+          "title": "Engineering Manager, Salesforce",
+          "salary": "$240,000 - $300,000"
+        }
+      ],
+      "posted_low": 147900,
+      "posted_high": 850000,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 9469,
+        "net_yr": 113623,
+        "gross_yr": 170006,
+        "gross_mo": 14167,
+        "income_tax_yr": 43378,
+        "social_yr": 13005,
+        "total_tax_yr": 56384,
+        "eff_tax_pct": 33.2,
+        "gross_yr_inr": 15674564,
+        "net_mo_inr": 873000
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 8226,
+            "net_yr": 98707,
+            "gross_yr": 144223,
+            "gross_mo": 12019,
+            "income_tax_yr": 34483,
+            "social_yr": 11033,
+            "total_tax_yr": 45516,
+            "eff_tax_pct": 31.6,
+            "gross_yr_inr": 13297382,
+            "net_mo_inr": 758400
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 9469,
+            "net_yr": 113623,
+            "gross_yr": 170006,
+            "gross_mo": 14167,
+            "income_tax_yr": 43378,
+            "social_yr": 13005,
+            "total_tax_yr": 56384,
+            "eff_tax_pct": 33.2,
+            "gross_yr_inr": 15674564,
+            "net_mo_inr": 873000
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 11333,
+            "net_yr": 135996,
+            "gross_yr": 206430,
+            "gross_mo": 17203,
+            "income_tax_yr": 55944,
+            "social_yr": 14490,
+            "total_tax_yr": 70434,
+            "eff_tax_pct": 34.1,
+            "gross_yr_inr": 19032860,
+            "net_mo_inr": 1044900
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 15683,
+            "net_yr": 188200,
+            "gross_yr": 301075,
+            "gross_mo": 25090,
+            "income_tax_yr": 96161,
+            "social_yr": 16714,
+            "total_tax_yr": 112875,
+            "eff_tax_pct": 37.5,
+            "gross_yr_inr": 27759103,
+            "net_mo_inr": 1446000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 215000,
+      "market_high": 295000,
+      "target_low": 235000,
+      "target_high": 275000,
+      "target_note": "base (+ RSU/equity)",
+      "paste_text": "$235,000 – $275,000 base (+ RSU/equity)",
+      "tax_note": "2026 IRS Single + CA progressive tax + uncapped 1.2% CA SDI + FICA (SS capped $184.5K). Note: US healthcare premiums & 401(k) sit outside this tax table; L-1A may beat H-1B lottery from PayPal."
+    },
+    {
+      "id": "sv_sj_us",
+      "region": "US",
+      "city": "Santa Clara / Sunnyvale / San Jose",
+      "country": "USA (CA)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_CA",
+      "numbeo_index": 80.5,
+      "col_mult": 4.31,
+      "hub_status": "active",
+      "active_roles": 16,
+      "total_roles": 16,
+      "companies": [
+        "Adobe",
+        "DoorDash",
+        "NVIDIA",
+        "Netskope"
+      ],
+      "posted_samples": [
+        {
+          "company": "DoorDash",
+          "title": "Engineering Manager, Data",
+          "salary": "$193,800—$285,000 USD"
+        },
+        {
+          "company": "DoorDash",
+          "title": "Engineering Manager, Discovery Intelligence",
+          "salary": "$193,800—$285,000 USD"
+        },
+        {
+          "company": "Netskope",
+          "title": "Sr. Manager, Engineering, Foundation Services",
+          "salary": "$133,500—$272,000 USD"
+        },
+        {
+          "company": "Adobe",
+          "title": "Mobile Engineering Manager - Adobe Scan",
+          "salary": "$153,600 - $304,900 annually"
+        }
+      ],
+      "posted_low": 133500,
+      "posted_high": 304900,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 8639,
+        "net_yr": 103666,
+        "gross_yr": 152795,
+        "gross_mo": 12733,
+        "income_tax_yr": 37440,
+        "social_yr": 11689,
+        "total_tax_yr": 49129,
+        "eff_tax_pct": 32.2,
+        "gross_yr_inr": 14087702,
+        "net_mo_inr": 796500
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 7562,
+            "net_yr": 90742,
+            "gross_yr": 130454,
+            "gross_mo": 10871,
+            "income_tax_yr": 29733,
+            "social_yr": 9980,
+            "total_tax_yr": 39712,
+            "eff_tax_pct": 30.4,
+            "gross_yr_inr": 12027892,
+            "net_mo_inr": 697200
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 8639,
+            "net_yr": 103666,
+            "gross_yr": 152795,
+            "gross_mo": 12733,
+            "income_tax_yr": 37440,
+            "social_yr": 11689,
+            "total_tax_yr": 49129,
+            "eff_tax_pct": 32.2,
+            "gross_yr_inr": 14087702,
+            "net_mo_inr": 796500
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 10254,
+            "net_yr": 123052,
+            "gross_yr": 186131,
+            "gross_mo": 15511,
+            "income_tax_yr": 48941,
+            "social_yr": 14138,
+            "total_tax_yr": 63079,
+            "eff_tax_pct": 33.9,
+            "gross_yr_inr": 17161298,
+            "net_mo_inr": 945450
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 14024,
+            "net_yr": 168286,
+            "gross_yr": 263375,
+            "gross_mo": 21948,
+            "income_tax_yr": 79260,
+            "social_yr": 15828,
+            "total_tax_yr": 95089,
+            "eff_tax_pct": 36.1,
+            "gross_yr_inr": 24283175,
+            "net_mo_inr": 1293000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 210000,
+      "market_high": 285000,
+      "target_low": 225000,
+      "target_high": 265000,
+      "target_note": "base (+ RSU/equity)",
+      "paste_text": "$225,000 – $265,000 base (+ RSU/equity)",
+      "tax_note": "Silicon Valley South Bay (~11% cheaper than SF proper on rent/CoL). Same 2026 CA income tax + uncapped 1.2% SDI + Federal/FICA as San Francisco."
+    },
+    {
+      "id": "nyc_us",
+      "region": "US",
+      "city": "New York City",
+      "country": "USA (NY)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_NY_NYC",
+      "numbeo_index": 100.0,
+      "col_mult": 5.36,
+      "hub_status": "active",
+      "active_roles": 33,
+      "total_roles": 33,
+      "companies": [
+        "Anthropic",
+        "BitGo",
+        "Brex",
+        "Duolingo",
+        "Figma",
+        "Mercury",
+        "Scale AI"
+      ],
+      "posted_samples": [
+        {
+          "company": "Duolingo",
+          "title": "Senior Director of Engineering, New Subjects",
+          "salary": "$296,000—$444,000 USD"
+        },
+        {
+          "company": "Duolingo",
+          "title": "Senior Engineering Manager, Experiments",
+          "salary": "$204,000—$306,000 USD"
+        },
+        {
+          "company": "Brex",
+          "title": "Engineering Manager, Salesforce",
+          "salary": "$240,000 - $300,000"
+        },
+        {
+          "company": "Brex",
+          "title": "Engineering Manager, Travel",
+          "salary": "$240,000+"
+        },
+        {
+          "company": "Figma",
+          "title": "Manager, Software Engineering - AI Design Systems",
+          "salary": "$258,000—$376,000 USD"
+        },
+        {
+          "company": "Figma",
+          "title": "Manager, Software Engineering - AI Observability",
+          "salary": "$258,000—$376,000 USD"
+        }
+      ],
+      "posted_low": 200700,
+      "posted_high": 850000,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 10347,
+        "net_yr": 124165,
+        "gross_yr": 190090,
+        "gross_mo": 15841,
+        "income_tax_yr": 51730,
+        "social_yr": 14195,
+        "total_tax_yr": 65925,
+        "eff_tax_pct": 34.7,
+        "gross_yr_inr": 17526283,
+        "net_mo_inr": 954000
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 8928,
+            "net_yr": 107141,
+            "gross_yr": 161569,
+            "gross_mo": 13464,
+            "income_tax_yr": 42068,
+            "social_yr": 12360,
+            "total_tax_yr": 54428,
+            "eff_tax_pct": 33.7,
+            "gross_yr_inr": 14896659,
+            "net_mo_inr": 823200
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 10347,
+            "net_yr": 124165,
+            "gross_yr": 190090,
+            "gross_mo": 15841,
+            "income_tax_yr": 51730,
+            "social_yr": 14195,
+            "total_tax_yr": 65925,
+            "eff_tax_pct": 34.7,
+            "gross_yr_inr": 17526283,
+            "net_mo_inr": 954000
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 12475,
+            "net_yr": 149701,
+            "gross_yr": 231912,
+            "gross_mo": 19326,
+            "income_tax_yr": 67123,
+            "social_yr": 15089,
+            "total_tax_yr": 82212,
+            "eff_tax_pct": 35.4,
+            "gross_yr_inr": 21382327,
+            "net_mo_inr": 1150200
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 17440,
+            "net_yr": 209284,
+            "gross_yr": 344359,
+            "gross_mo": 28697,
+            "income_tax_yr": 117344,
+            "social_yr": 17731,
+            "total_tax_yr": 135075,
+            "eff_tax_pct": 39.2,
+            "gross_yr_inr": 31749924,
+            "net_mo_inr": 1608000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 215000,
+      "market_high": 295000,
+      "target_low": 240000,
+      "target_high": 280000,
+      "target_note": "base (+ RSU/equity)",
+      "paste_text": "$240,000 – $280,000 base (+ RSU/equity)",
+      "tax_note": "Highest US Numbeo baseline (100.0). Combines 2026 Federal + NY State (~6.85%) + NYC local income tax (~3.88%) + FICA. Strong total comp packages offset taxes via RSUs."
+    },
+    {
+      "id": "boston_us",
+      "region": "US",
+      "city": "Boston",
+      "country": "USA (MA)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_MA",
+      "numbeo_index": 82.4,
+      "col_mult": 4.41,
+      "hub_status": "active",
+      "active_roles": 4,
+      "total_roles": 4,
+      "companies": [
+        "Klaviyo",
+        "NVIDIA"
+      ],
+      "posted_samples": [
+        {
+          "company": "Klaviyo",
+          "title": "Director of Engineering, Mobile Channels",
+          "salary": "$244,000—$366,000 USD"
+        },
+        {
+          "company": "Klaviyo",
+          "title": "Engineering Manager, Amplify Engineering & AI Agents",
+          "salary": "$176,000—$264,000 USD"
+        },
+        {
+          "company": "Klaviyo",
+          "title": "Engineering Manager - Applied AI",
+          "salary": "$176,000—$264,000 USD"
+        }
+      ],
+      "posted_low": 176000,
+      "posted_high": 366000,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 8802,
+        "net_yr": 105618,
+        "gross_yr": 148723,
+        "gross_mo": 12394,
+        "income_tax_yr": 31728,
+        "social_yr": 11377,
+        "total_tax_yr": 43105,
+        "eff_tax_pct": 29.0,
+        "gross_yr_inr": 13712290,
+        "net_mo_inr": 811500
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 7692,
+            "net_yr": 92304,
+            "gross_yr": 127706,
+            "gross_mo": 10642,
+            "income_tax_yr": 25633,
+            "social_yr": 9770,
+            "total_tax_yr": 35402,
+            "eff_tax_pct": 27.7,
+            "gross_yr_inr": 11774484,
+            "net_mo_inr": 709200
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 8802,
+            "net_yr": 105618,
+            "gross_yr": 148723,
+            "gross_mo": 12394,
+            "income_tax_yr": 31728,
+            "social_yr": 11377,
+            "total_tax_yr": 43105,
+            "eff_tax_pct": 29.0,
+            "gross_yr_inr": 13712290,
+            "net_mo_inr": 811500
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 10466,
+            "net_yr": 125590,
+            "gross_yr": 180249,
+            "gross_mo": 15021,
+            "income_tax_yr": 40870,
+            "social_yr": 13789,
+            "total_tax_yr": 54659,
+            "eff_tax_pct": 30.3,
+            "gross_yr_inr": 16618999,
+            "net_mo_inr": 964950
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 14349,
+            "net_yr": 172191,
+            "gross_yr": 252313,
+            "gross_mo": 21026,
+            "income_tax_yr": 64554,
+            "social_yr": 15568,
+            "total_tax_yr": 80122,
+            "eff_tax_pct": 31.8,
+            "gross_yr_inr": 23263267,
+            "net_mo_inr": 1323000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 195000,
+      "market_high": 265000,
+      "target_low": 215000,
+      "target_high": 255000,
+      "target_note": "base (+ RSU/equity)",
+      "paste_text": "$215,000 – $255,000 base (+ RSU/equity)",
+      "tax_note": "2026 Massachusetts flat 5.0% state tax (+4% surtax only above $1.08M). Lower tax drag than CA/NYC while housing remains high (Numbeo 82.4)."
+    },
+    {
+      "id": "dc_us",
+      "region": "US",
+      "city": "Washington, DC",
+      "country": "USA (DC)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_DC",
+      "numbeo_index": 79.1,
+      "col_mult": 4.24,
+      "hub_status": "active",
+      "active_roles": 3,
+      "total_roles": 3,
+      "companies": [
+        "NVIDIA",
+        "Scale AI"
+      ],
+      "posted_samples": [
+        {
+          "company": "Scale AI",
+          "title": "Engineering Manager, Frontier AI Infrastructure - Public Sector",
+          "salary": "$213,600—$267,000 USD"
+        }
+      ],
+      "posted_low": 213600,
+      "posted_high": 267000,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 8525,
+        "net_yr": 102299,
+        "gross_yr": 147333,
+        "gross_mo": 12278,
+        "income_tax_yr": 33762,
+        "social_yr": 11271,
+        "total_tax_yr": 45033,
+        "eff_tax_pct": 30.6,
+        "gross_yr_inr": 13584072,
+        "net_mo_inr": 786000
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 7471,
+            "net_yr": 89649,
+            "gross_yr": 126195,
+            "gross_mo": 10516,
+            "income_tax_yr": 26893,
+            "social_yr": 9654,
+            "total_tax_yr": 36547,
+            "eff_tax_pct": 29.0,
+            "gross_yr_inr": 11635199,
+            "net_mo_inr": 688800
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 8525,
+            "net_yr": 102299,
+            "gross_yr": 147333,
+            "gross_mo": 12278,
+            "income_tax_yr": 33762,
+            "social_yr": 11271,
+            "total_tax_yr": 45033,
+            "eff_tax_pct": 30.6,
+            "gross_yr_inr": 13584072,
+            "net_mo_inr": 786000
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 10106,
+            "net_yr": 121275,
+            "gross_yr": 179039,
+            "gross_mo": 14920,
+            "income_tax_yr": 44067,
+            "social_yr": 13696,
+            "total_tax_yr": 57763,
+            "eff_tax_pct": 32.3,
+            "gross_yr_inr": 16507380,
+            "net_mo_inr": 931800
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 13796,
+            "net_yr": 165553,
+            "gross_yr": 251394,
+            "gross_mo": 20949,
+            "income_tax_yr": 70294,
+            "social_yr": 15547,
+            "total_tax_yr": 85840,
+            "eff_tax_pct": 34.1,
+            "gross_yr_inr": 23178482,
+            "net_mo_inr": 1272000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 190000,
+      "market_high": 255000,
+      "target_low": 205000,
+      "target_high": 245000,
+      "target_note": "base (+ equity/bonus)",
+      "paste_text": "$205,000 – $245,000 base (+ equity/bonus)",
+      "tax_note": "2026 DC progressive tax (~8.5%–9.25% marginal at EM salaries). Living costs comparable to London (79.1 vs 79.7)."
+    },
+    {
+      "id": "seattle_us",
+      "region": "US",
+      "city": "Seattle / Bellevue",
+      "country": "USA (WA)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_WA",
+      "numbeo_index": 76.9,
+      "col_mult": 4.12,
+      "hub_status": "active",
+      "active_roles": 13,
+      "total_roles": 13,
+      "companies": [
+        "Anthropic",
+        "Brex",
+        "DoorDash",
+        "NVIDIA",
+        "Smartsheet"
+      ],
+      "posted_samples": [
+        {
+          "company": "Brex",
+          "title": "Engineering Manager, Salesforce",
+          "salary": "$240,000 - $300,000"
+        },
+        {
+          "company": "Brex",
+          "title": "Engineering Manager, Travel",
+          "salary": "$240,000+"
+        },
+        {
+          "company": "DoorDash",
+          "title": "Engineering Manager, Data",
+          "salary": "$193,800—$285,000 USD"
+        },
+        {
+          "company": "Smartsheet",
+          "title": "Engineering Manager, Dashboards",
+          "salary": "$175,000—$245,000 USD"
+        },
+        {
+          "company": "Anthropic",
+          "title": "Engineering Manager, Access Programs",
+          "salary": "$405,000—$485,000 USD"
+        },
+        {
+          "company": "Anthropic",
+          "title": "Engineering Manager, Billing Platform",
+          "salary": "$405,000—$485,000 USD"
+        }
+      ],
+      "posted_low": 175000,
+      "posted_high": 625000,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 8330,
+        "net_yr": 99957,
+        "gross_yr": 130994,
+        "gross_mo": 10916,
+        "income_tax_yr": 21016,
+        "social_yr": 10021,
+        "total_tax_yr": 31037,
+        "eff_tax_pct": 23.7,
+        "gross_yr_inr": 12077644,
+        "net_mo_inr": 768000
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 7315,
+            "net_yr": 87774,
+            "gross_yr": 113260,
+            "gross_mo": 9438,
+            "income_tax_yr": 16821,
+            "social_yr": 8664,
+            "total_tax_yr": 25485,
+            "eff_tax_pct": 22.5,
+            "gross_yr_inr": 10442559,
+            "net_mo_inr": 674400
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 8330,
+            "net_yr": 99957,
+            "gross_yr": 130994,
+            "gross_mo": 10916,
+            "income_tax_yr": 21016,
+            "social_yr": 10021,
+            "total_tax_yr": 31037,
+            "eff_tax_pct": 23.7,
+            "gross_yr_inr": 12077644,
+            "net_mo_inr": 768000
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 9852,
+            "net_yr": 118230,
+            "gross_yr": 157958,
+            "gross_mo": 13163,
+            "income_tax_yr": 27644,
+            "social_yr": 12084,
+            "total_tax_yr": 39728,
+            "eff_tax_pct": 25.2,
+            "gross_yr_inr": 14563700,
+            "net_mo_inr": 908400
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 13406,
+            "net_yr": 160868,
+            "gross_yr": 218111,
+            "gross_mo": 18176,
+            "income_tax_yr": 42478,
+            "social_yr": 14765,
+            "total_tax_yr": 57243,
+            "eff_tax_pct": 26.2,
+            "gross_yr_inr": 20109813,
+            "net_mo_inr": 1236000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 205000,
+      "market_high": 280000,
+      "target_low": 215000,
+      "target_high": 255000,
+      "target_note": "base (+ RSU/equity)",
+      "paste_text": "$215,000 – $255,000 base (+ RSU/equity)",
+      "tax_note": "0% Washington wage income tax (only 0.58% WA Cares payroll deduction)! Highest after-tax take-home among Tier-1 US tech hubs alongside Austin."
+    },
+    {
+      "id": "colorado_us",
+      "region": "US",
+      "city": "Denver / Colorado (Remote)",
+      "country": "USA (CO)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_CO",
+      "numbeo_index": 64.0,
+      "col_mult": 3.43,
+      "hub_status": "active",
+      "active_roles": 2,
+      "total_roles": 2,
+      "companies": [
+        "NVIDIA"
+      ],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 7207,
+        "net_yr": 86486,
+        "gross_yr": 116816,
+        "gross_mo": 9735,
+        "income_tax_yr": 21393,
+        "social_yr": 8936,
+        "total_tax_yr": 30330,
+        "eff_tax_pct": 26.0,
+        "gross_yr_inr": 10770400,
+        "net_mo_inr": 664500
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 6416,
+            "net_yr": 76998,
+            "gross_yr": 102429,
+            "gross_mo": 8536,
+            "income_tax_yr": 17595,
+            "social_yr": 7836,
+            "total_tax_yr": 25431,
+            "eff_tax_pct": 24.8,
+            "gross_yr_inr": 9443941,
+            "net_mo_inr": 591600
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 7207,
+            "net_yr": 86486,
+            "gross_yr": 116816,
+            "gross_mo": 9735,
+            "income_tax_yr": 21393,
+            "social_yr": 8936,
+            "total_tax_yr": 30330,
+            "eff_tax_pct": 26.0,
+            "gross_yr_inr": 10770400,
+            "net_mo_inr": 664500
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 8393,
+            "net_yr": 100718,
+            "gross_yr": 138926,
+            "gross_mo": 11577,
+            "income_tax_yr": 27580,
+            "social_yr": 10628,
+            "total_tax_yr": 38208,
+            "eff_tax_pct": 27.5,
+            "gross_yr_inr": 12808952,
+            "net_mo_inr": 773850
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 11161,
+            "net_yr": 133926,
+            "gross_yr": 190293,
+            "gross_mo": 15858,
+            "income_tax_yr": 42168,
+            "social_yr": 14198,
+            "total_tax_yr": 56366,
+            "eff_tax_pct": 29.6,
+            "gross_yr_inr": 17544976,
+            "net_mo_inr": 1029000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 180000,
+      "market_high": 240000,
+      "target_low": 190000,
+      "target_high": 225000,
+      "target_note": "base (+ equity)",
+      "paste_text": "$190,000 – $225,000 base (+ equity)",
+      "tax_note": "2026 Colorado flat 4.4% state income tax. Uses Denver metro Numbeo CoL (~64.0)."
+    },
+    {
+      "id": "portland_us",
+      "region": "US",
+      "city": "Portland",
+      "country": "USA (OR)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_OR",
+      "numbeo_index": 63.3,
+      "col_mult": 3.39,
+      "hub_status": "active",
+      "active_roles": 4,
+      "total_roles": 4,
+      "companies": [
+        "Mercury"
+      ],
+      "posted_samples": [
+        {
+          "company": "Mercury",
+          "title": "Engineering Manager - Bank Accounts",
+          "salary": "$200,700—$250,900 USD"
+        },
+        {
+          "company": "Mercury",
+          "title": "Engineering Manager - Payroll",
+          "salary": "$200,700—$250,900 USD"
+        },
+        {
+          "company": "Mercury",
+          "title": "Senior Engineering Manager - Fraud",
+          "salary": "$239,000—$298,800 USD"
+        },
+        {
+          "company": "Mercury",
+          "title": "Senior Engineering Manager - Mobile",
+          "salary": "$239,000 - 298,800"
+        }
+      ],
+      "posted_low": 200700,
+      "posted_high": 298800,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 7142,
+        "net_yr": 85705,
+        "gross_yr": 124109,
+        "gross_mo": 10342,
+        "income_tax_yr": 28910,
+        "social_yr": 9494,
+        "total_tax_yr": 38404,
+        "eff_tax_pct": 30.9,
+        "gross_yr_inr": 11442854,
+        "net_mo_inr": 658500
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 6364,
+            "net_yr": 76373,
+            "gross_yr": 108874,
+            "gross_mo": 9073,
+            "income_tax_yr": 24172,
+            "social_yr": 8329,
+            "total_tax_yr": 32500,
+            "eff_tax_pct": 29.9,
+            "gross_yr_inr": 10038141,
+            "net_mo_inr": 586800
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 7142,
+            "net_yr": 85705,
+            "gross_yr": 124109,
+            "gross_mo": 10342,
+            "income_tax_yr": 28910,
+            "social_yr": 9494,
+            "total_tax_yr": 38404,
+            "eff_tax_pct": 30.9,
+            "gross_yr_inr": 11442854,
+            "net_mo_inr": 658500
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 8309,
+            "net_yr": 99703,
+            "gross_yr": 147985,
+            "gross_mo": 12332,
+            "income_tax_yr": 36961,
+            "social_yr": 11321,
+            "total_tax_yr": 48282,
+            "eff_tax_pct": 32.6,
+            "gross_yr_inr": 13644199,
+            "net_mo_inr": 766050
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 11030,
+            "net_yr": 132364,
+            "gross_yr": 202036,
+            "gross_mo": 16836,
+            "income_tax_yr": 55284,
+            "social_yr": 14387,
+            "total_tax_yr": 69671,
+            "eff_tax_pct": 34.5,
+            "gross_yr_inr": 18627687,
+            "net_mo_inr": 1017000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 180000,
+      "market_high": 240000,
+      "target_low": 195000,
+      "target_high": 230000,
+      "target_note": "base (+ equity)",
+      "paste_text": "$195,000 – $230,000 base (+ equity)",
+      "tax_note": "2026 Oregon progressive tax up to 9.9% above $125K (no state sales tax offsets some everyday spending)."
+    },
+    {
+      "id": "austin_us",
+      "region": "US",
+      "city": "Austin",
+      "country": "USA (TX)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_TX",
+      "numbeo_index": 59.2,
+      "col_mult": 3.17,
+      "hub_status": "active",
+      "active_roles": 6,
+      "total_roles": 6,
+      "companies": [
+        "Adobe",
+        "NVIDIA"
+      ],
+      "posted_samples": [
+        {
+          "company": "Adobe",
+          "title": "Senior Engineering Manager, Platform Engineering & Security",
+          "salary": "$147,900 - $293,250 annually"
+        }
+      ],
+      "posted_low": 147900,
+      "posted_high": 293250,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 6784,
+        "net_yr": 81410,
+        "gross_yr": 103279,
+        "gross_mo": 8607,
+        "income_tax_yr": 13968,
+        "social_yr": 7901,
+        "total_tax_yr": 21869,
+        "eff_tax_pct": 21.2,
+        "gross_yr_inr": 9522350,
+        "net_mo_inr": 625500
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 6078,
+            "net_yr": 72937,
+            "gross_yr": 91235,
+            "gross_mo": 7603,
+            "income_tax_yr": 11319,
+            "social_yr": 6980,
+            "total_tax_yr": 18298,
+            "eff_tax_pct": 20.1,
+            "gross_yr_inr": 8411902,
+            "net_mo_inr": 560400
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 6784,
+            "net_yr": 81410,
+            "gross_yr": 103279,
+            "gross_mo": 8607,
+            "income_tax_yr": 13968,
+            "social_yr": 7901,
+            "total_tax_yr": 21869,
+            "eff_tax_pct": 21.2,
+            "gross_yr_inr": 9522350,
+            "net_mo_inr": 625500
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 7843,
+            "net_yr": 94119,
+            "gross_yr": 121345,
+            "gross_mo": 10112,
+            "income_tax_yr": 17943,
+            "social_yr": 9283,
+            "total_tax_yr": 27226,
+            "eff_tax_pct": 22.4,
+            "gross_yr_inr": 11188022,
+            "net_mo_inr": 723150
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 10315,
+            "net_yr": 123774,
+            "gross_yr": 164729,
+            "gross_mo": 13727,
+            "income_tax_yr": 28353,
+            "social_yr": 12602,
+            "total_tax_yr": 40955,
+            "eff_tax_pct": 24.9,
+            "gross_yr_inr": 15188032,
+            "net_mo_inr": 951000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 180000,
+      "market_high": 245000,
+      "target_low": 190000,
+      "target_high": 230000,
+      "target_note": "base (+ equity)",
+      "paste_text": "$190,000 – $230,000 base (+ equity)",
+      "tax_note": "0% Texas state income tax! Best purchasing-power-to-pay ratio among all US tech hubs in this dashboard (~41% cheaper than NYC)."
+    },
+    {
+      "id": "durham_us",
+      "region": "US",
+      "city": "Durham / Raleigh",
+      "country": "USA (NC)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_NC",
+      "numbeo_index": 56.1,
+      "col_mult": 3.01,
+      "hub_status": "active",
+      "active_roles": 3,
+      "total_roles": 3,
+      "companies": [
+        "NVIDIA"
+      ],
+      "posted_samples": [],
+      "posted_low": null,
+      "posted_high": null,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 6524,
+        "net_yr": 78286,
+        "gross_yr": 104015,
+        "gross_mo": 8668,
+        "income_tax_yr": 17772,
+        "social_yr": 7957,
+        "total_tax_yr": 25729,
+        "eff_tax_pct": 24.7,
+        "gross_yr_inr": 9590218,
+        "net_mo_inr": 601500
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 5870,
+            "net_yr": 70438,
+            "gross_yr": 92189,
+            "gross_mo": 7682,
+            "income_tax_yr": 14698,
+            "social_yr": 7052,
+            "total_tax_yr": 21751,
+            "eff_tax_pct": 23.6,
+            "gross_yr_inr": 8499803,
+            "net_mo_inr": 541200
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 6524,
+            "net_yr": 78286,
+            "gross_yr": 104015,
+            "gross_mo": 8668,
+            "income_tax_yr": 17772,
+            "social_yr": 7957,
+            "total_tax_yr": 25729,
+            "eff_tax_pct": 24.7,
+            "gross_yr_inr": 9590218,
+            "net_mo_inr": 601500
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 7505,
+            "net_yr": 90059,
+            "gross_yr": 121765,
+            "gross_mo": 10147,
+            "income_tax_yr": 22391,
+            "social_yr": 9315,
+            "total_tax_yr": 31706,
+            "eff_tax_pct": 26.0,
+            "gross_yr_inr": 11226717,
+            "net_mo_inr": 691950
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 9794,
+            "net_yr": 117527,
+            "gross_yr": 164444,
+            "gross_mo": 13704,
+            "income_tax_yr": 34337,
+            "social_yr": 12580,
+            "total_tax_yr": 46917,
+            "eff_tax_pct": 28.5,
+            "gross_yr_inr": 15161770,
+            "net_mo_inr": 903000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 175000,
+      "market_high": 230000,
+      "target_low": 185000,
+      "target_high": 220000,
+      "target_note": "base (+ equity)",
+      "paste_text": "$185,000 – $220,000 base (+ equity)",
+      "tax_note": "2026 North Carolina flat 3.99% tax (phased lower vs prior years). Research Triangle uses Raleigh Numbeo CoL (56.1)."
+    },
+    {
+      "id": "pittsburgh_us",
+      "region": "US",
+      "city": "Pittsburgh",
+      "country": "USA (PA)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_PA",
+      "numbeo_index": 54.5,
+      "col_mult": 2.92,
+      "hub_status": "active",
+      "active_roles": 3,
+      "total_roles": 3,
+      "companies": [
+        "Duolingo",
+        "NVIDIA"
+      ],
+      "posted_samples": [
+        {
+          "company": "Duolingo",
+          "title": "Senior Engineering Manager, Experiments",
+          "salary": "$204,000—$306,000 USD"
+        },
+        {
+          "company": "Duolingo",
+          "title": "Senior Engineering Manager, Growth",
+          "salary": "$204,000—$306,000 USD"
+        }
+      ],
+      "posted_low": 204000,
+      "posted_high": 306000,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 6377,
+        "net_yr": 76529,
+        "gross_yr": 102258,
+        "gross_mo": 8521,
+        "income_tax_yr": 17906,
+        "social_yr": 7823,
+        "total_tax_yr": 25728,
+        "eff_tax_pct": 25.2,
+        "gross_yr_inr": 9428143,
+        "net_mo_inr": 588000
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 5753,
+            "net_yr": 69033,
+            "gross_yr": 90947,
+            "gross_mo": 7579,
+            "income_tax_yr": 14957,
+            "social_yr": 6957,
+            "total_tax_yr": 21914,
+            "eff_tax_pct": 24.1,
+            "gross_yr_inr": 8385295,
+            "net_mo_inr": 530400
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 6377,
+            "net_yr": 76529,
+            "gross_yr": 102258,
+            "gross_mo": 8521,
+            "income_tax_yr": 17906,
+            "social_yr": 7823,
+            "total_tax_yr": 25728,
+            "eff_tax_pct": 25.2,
+            "gross_yr_inr": 9428143,
+            "net_mo_inr": 588000
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 7315,
+            "net_yr": 87774,
+            "gross_yr": 119224,
+            "gross_mo": 9935,
+            "income_tax_yr": 22329,
+            "social_yr": 9121,
+            "total_tax_yr": 31449,
+            "eff_tax_pct": 26.4,
+            "gross_yr_inr": 10992416,
+            "net_mo_inr": 674400
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 9501,
+            "net_yr": 114013,
+            "gross_yr": 159974,
+            "gross_mo": 13331,
+            "income_tax_yr": 33723,
+            "social_yr": 12238,
+            "total_tax_yr": 45961,
+            "eff_tax_pct": 28.7,
+            "gross_yr_inr": 14749564,
+            "net_mo_inr": 876000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 175000,
+      "market_high": 225000,
+      "target_low": 185000,
+      "target_high": 215000,
+      "target_note": "base (+ equity)",
+      "paste_text": "$185,000 – $215,000 base (+ equity)",
+      "tax_note": "2026 Pennsylvania flat 3.07% state tax + ~1% local Earned Income Tax. Very affordable US housing relative to EM pay."
+    },
+    {
+      "id": "us_remote",
+      "region": "US",
+      "city": "US Remote (National Avg)",
+      "country": "USA (Remote)",
+      "flag": "🇺🇸",
+      "currency": "USD",
+      "symbol": "$",
+      "fx_inr": 92.2,
+      "tax_code": "US_AVG",
+      "numbeo_index": 64.0,
+      "col_mult": 3.43,
+      "hub_status": "active",
+      "active_roles": 18,
+      "total_roles": 18,
+      "companies": [
+        "Airbnb",
+        "AlphaSense",
+        "Coinbase",
+        "Instacart",
+        "MongoDB",
+        "Reddit",
+        "SeatGeek",
+        "Upstart"
+      ],
+      "posted_samples": [
+        {
+          "company": "Coinbase",
+          "title": "Engineering Manager, TRUST & Travel Rule",
+          "salary": "$218,025—$256,500 USD"
+        },
+        {
+          "company": "Coinbase",
+          "title": "Senior Engineering Manager, Coinbase Business",
+          "salary": "$253,895—$298,700 USD"
+        },
+        {
+          "company": "Reddit",
+          "title": "Engineering Manager, Ad Formats Foundation",
+          "salary": "$217,000—$303,900 USD"
+        },
+        {
+          "company": "Reddit",
+          "title": "Engineering Manager, Brand Safety & Verification",
+          "salary": "$217,000—$303,900 USD"
+        },
+        {
+          "company": "Reddit",
+          "title": "Engineering Manager, Ranking Platform",
+          "salary": "$230,000—$322,000 USD"
+        },
+        {
+          "company": "Reddit",
+          "title": "Engineering Manager, Reddit Perspectives",
+          "salary": "$217,000—$303,000 USD"
+        }
+      ],
+      "posted_low": 164700,
+      "posted_high": 400000,
+      "expat_scheme": null,
+      "std_50": {
+        "spend_frac": 0.5,
+        "net_mo": 7207,
+        "net_yr": 86486,
+        "gross_yr": 116969,
+        "gross_mo": 9747,
+        "income_tax_yr": 21535,
+        "social_yr": 8948,
+        "total_tax_yr": 30483,
+        "eff_tax_pct": 26.1,
+        "gross_yr_inr": 10784551,
+        "net_mo_inr": 664500
+      },
+      "exp_50": null,
+      "scenarios": {
+        "s40": {
+          "std": {
+            "spend_frac": 0.4,
+            "net_mo": 6416,
+            "net_yr": 76998,
+            "gross_yr": 102560,
+            "gross_mo": 8547,
+            "income_tax_yr": 17717,
+            "social_yr": 7846,
+            "total_tax_yr": 25563,
+            "eff_tax_pct": 24.9,
+            "gross_yr_inr": 9456077,
+            "net_mo_inr": 591600
+          },
+          "exp": null
+        },
+        "s50": {
+          "std": {
+            "spend_frac": 0.5,
+            "net_mo": 7207,
+            "net_yr": 86486,
+            "gross_yr": 116969,
+            "gross_mo": 9747,
+            "income_tax_yr": 21535,
+            "social_yr": 8948,
+            "total_tax_yr": 30483,
+            "eff_tax_pct": 26.1,
+            "gross_yr_inr": 10784551,
+            "net_mo_inr": 664500
+          },
+          "exp": null
+        },
+        "s65": {
+          "std": {
+            "spend_frac": 0.65,
+            "net_mo": 8393,
+            "net_yr": 100718,
+            "gross_yr": 139119,
+            "gross_mo": 11593,
+            "income_tax_yr": 27758,
+            "social_yr": 10643,
+            "total_tax_yr": 38401,
+            "eff_tax_pct": 27.6,
+            "gross_yr_inr": 12826739,
+            "net_mo_inr": 773850
+          },
+          "exp": null
+        },
+        "s100": {
+          "std": {
+            "spend_frac": 1.0,
+            "net_mo": 11161,
+            "net_yr": 133926,
+            "gross_yr": 190542,
+            "gross_mo": 15878,
+            "income_tax_yr": 42414,
+            "social_yr": 14202,
+            "total_tax_yr": 56616,
+            "eff_tax_pct": 29.7,
+            "gross_yr_inr": 17567950,
+            "net_mo_inr": 1029000
+          },
+          "exp": null
+        }
+      },
+      "market_low": 195000,
+      "market_high": 265000,
+      "target_low": 210000,
+      "target_high": 250000,
+      "target_note": "base (+ RSU/equity)",
+      "paste_text": "$210,000 – $250,000 base (+ RSU/equity)",
+      "tax_note": "Blended 4.5% state tax estimate + mid-tier US metro CoL (~64.0). Actual take-home varies widely by state chosen (0% WA/TX vs 9–13% CA/NY)."
+    }
+  ]
+}

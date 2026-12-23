@@ -1,0 +1,986 @@
+{
+  "summary": {
+    "total_fasttrack_companies": 982,
+    "unique_slugs_probed": 1737,
+    "verified_dk_boards": 39,
+    "verified_dk_with_it": 25,
+    "verified_dk_with_em": 3,
+    "verified_dk_with_eu_em": 5,
+    "non_dk_slug_collisions_ignored": 15,
+    "it_name_hint_count": 235
+  },
+  "verified_dk_boards": [
+    {
+      "ats": "lever",
+      "slug": "veo",
+      "display_name": "veo",
+      "matched_companies": [
+        "Veo Technologies ApS"
+      ],
+      "total_jobs": 26,
+      "dk_jobs": 23,
+      "it_jobs": 13,
+      "dk_it_jobs": 13,
+      "em_jobs": [
+        {
+          "title": "Engineering Manager - Elite Clubs",
+          "level": "EM",
+          "location": "Copenhagen Office; Copenhagen Office",
+          "in_dk": true,
+          "countries": [
+            "Denmark"
+          ],
+          "url": "https://jobs.lever.co/veo/7d82230a-2fe9-4b3d-be81-1ccc155aeae9",
+          "tier": "rejected",
+          "evidence": []
+        }
+      ],
+      "sample_dk_locs": [
+        "Copenhagen Office; Copenhagen Office"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "lunar",
+      "display_name": "Lunar",
+      "matched_companies": [
+        "Lunar Bank A/S"
+      ],
+      "total_jobs": 24,
+      "dk_jobs": 19,
+      "it_jobs": 9,
+      "dk_it_jobs": 7,
+      "em_jobs": [
+        {
+          "title": "Engineering Manager",
+          "level": "EM",
+          "location": "København, Denmark",
+          "in_dk": true,
+          "countries": [
+            "Denmark"
+          ],
+          "url": "https://jobs.lunar.app/jobs/8768313-engineering-manager",
+          "tier": "verify",
+          "evidence": [
+            "Visa sponsorship. We sponsor work visas. Relocation costs are not covered."
+          ]
+        }
+      ],
+      "sample_dk_locs": [
+        "København, Denmark",
+        "København, Denmark, Aarhus, Stockholm, Sweden",
+        "København, Denmark, Aarhus",
+        "Aarhus, Denmark",
+        "Aarhus, Denmark, København, Stockholm, Sweden"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "vismaeconomic",
+      "display_name": "Visma e-conomic A/S",
+      "matched_companies": [
+        "Visma e-conomic A/S"
+      ],
+      "total_jobs": 10,
+      "dk_jobs": 10,
+      "it_jobs": 4,
+      "dk_it_jobs": 4,
+      "em_jobs": [
+        {
+          "title": "Product Engineering Manager",
+          "level": "EM",
+          "location": "København, Denmark",
+          "in_dk": true,
+          "countries": [
+            "Denmark"
+          ],
+          "url": "https://career.e-conomic.com/jobs/8812463-product-engineering-manager",
+          "tier": "rejected",
+          "evidence": []
+        }
+      ],
+      "sample_dk_locs": [
+        "København, Denmark",
+        "Højbjerg, Denmark, København",
+        "København, Denmark, Højbjerg"
+      ]
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "databricks",
+      "display_name": "databricks",
+      "matched_companies": [
+        "Databricks Denmark ApS"
+      ],
+      "total_jobs": 733,
+      "dk_jobs": 10,
+      "it_jobs": 189,
+      "dk_it_jobs": 7,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Aarhus, Denmark; Berlin, Germany",
+        "Aarhus, Denmark; Aarhus, Denmark",
+        "Remote - Denmark; Denmark",
+        "Belgium; Croatia; Finland; Ireland; Israel; Norway; Portugal; Remote - Denmark; Remote - France; Remote - Germany; Remote - Italy; Remote - Netherlands; Remote - Spain; Remote - Sweden; Remote - United Kingdom; Saudi Arabia; Serbia; Sweden; Switzerland; Remote - Netherlands"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "flatpay",
+      "display_name": "Flatpay ApS",
+      "matched_companies": [
+        "FLATPAY ApS"
+      ],
+      "total_jobs": 100,
+      "dk_jobs": 11,
+      "it_jobs": 5,
+      "dk_it_jobs": 5,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Herlev, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "maersk",
+      "display_name": "Maersk",
+      "matched_companies": [
+        "A.P. MØLLER HOLDING A/S",
+        "Fonden Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping",
+        "Maersk Air Crew & Training Company A/S",
+        "Maersk Logistics & Services Denmark A/S",
+        "Maersk Offshore Wind A/S"
+      ],
+      "total_jobs": 10,
+      "dk_jobs": 6,
+      "it_jobs": 5,
+      "dk_it_jobs": 3,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Oslo, Norway, Copenhagen, Denmark",
+        "Copenhagen, Denmark, Oslo, Norway, Stockholm, Sweden",
+        "Copenhagen, Denmark, Oslo, Norway",
+        "Berlin, Germany, Copenhagen, Denmark, Oslo, Norway"
+      ]
+    },
+    {
+      "ats": "ashby",
+      "slug": "corti",
+      "display_name": "corti",
+      "matched_companies": [
+        "Corti ApS"
+      ],
+      "total_jobs": 6,
+      "dk_jobs": 6,
+      "it_jobs": 2,
+      "dk_it_jobs": 2,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen; London; Brooklyn, NY",
+        "Copenhagen"
+      ]
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "hellofresh",
+      "display_name": "hellofresh",
+      "matched_companies": [
+        "HelloFresh Nordics ApS"
+      ],
+      "total_jobs": 333,
+      "dk_jobs": 6,
+      "it_jobs": 15,
+      "dk_it_jobs": 2,
+      "em_jobs": [
+        {
+          "title": " Director of Engineering, Communications",
+          "level": "Director",
+          "location": "Berlin, Berlin, Germany; Berlin, Germany",
+          "in_dk": false,
+          "countries": [
+            "Germany"
+          ],
+          "url": "https://careers.hellofresh.com/global/en/job/8346162?gh_jid=8346162",
+          "tier": "rejected",
+          "evidence": []
+        },
+        {
+          "title": "Senior Project Manager Engineering & Implementation (alle genders)",
+          "level": "Senior EM",
+          "location": "Magdeburg, Saxony-Anhalt, Germany; Barleben, Germany",
+          "in_dk": false,
+          "countries": [
+            "Germany"
+          ],
+          "url": "https://careers.hellofresh.com/global/en/job/8324284?gh_jid=8324284",
+          "tier": "rejected",
+          "evidence": []
+        }
+      ],
+      "sample_dk_locs": [
+        "København, Capital RegionDenmark, Denmark; Copenhagen, Denmark, Nordics"
+      ]
+    },
+    {
+      "ats": "ashby",
+      "slug": "pleo",
+      "display_name": "pleo",
+      "matched_companies": [
+        "Pleo Technologies ApS"
+      ],
+      "total_jobs": 22,
+      "dk_jobs": 6,
+      "it_jobs": 2,
+      "dk_it_jobs": 2,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Madrid; Berlin; Lisbon; Copenhagen",
+        "London; Lisbon; Copenhagen; Madrid",
+        "United Kingdom; Denmark; Portugal; Spain",
+        "Copenhagen; Lisbon; Madrid",
+        "Copenhagen"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "secomea",
+      "display_name": "Secomea",
+      "matched_companies": [
+        "SECOMEA A/S"
+      ],
+      "total_jobs": 7,
+      "dk_jobs": 5,
+      "it_jobs": 2,
+      "dk_it_jobs": 2,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "København, Denmark"
+      ]
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "trustpilot",
+      "display_name": "trustpilot",
+      "matched_companies": [
+        "Trustpilot A/S"
+      ],
+      "total_jobs": 40,
+      "dk_jobs": 18,
+      "it_jobs": 1,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen; Copenhagen",
+        "Copenhagen; London; Copenhagen; London",
+        "London; Copenhagen; London",
+        "Copenhagen; Copenhagen; London",
+        "London; Copenhagen; Edinburgh; London"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "alipes",
+      "display_name": "Alipes",
+      "matched_companies": [
+        "ALIPES ApS"
+      ],
+      "total_jobs": 7,
+      "dk_jobs": 7,
+      "it_jobs": 1,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "København, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "niras",
+      "display_name": "Niras",
+      "matched_companies": [
+        "NIRAS A/S"
+      ],
+      "total_jobs": 11,
+      "dk_jobs": 5,
+      "it_jobs": 3,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen, Denmark",
+        "Berlin, Germany, Copenhagen, Denmark, Oslo, Norway",
+        "Copenhagen, Denmark, Oslo, Norway",
+        "Copenhagen, Denmark, Oslo, Norway, Stockholm, Sweden"
+      ]
+    },
+    {
+      "ats": "ashby",
+      "slug": "pandektes",
+      "display_name": "pandektes",
+      "matched_companies": [
+        "Pandektes ApS"
+      ],
+      "total_jobs": 5,
+      "dk_jobs": 4,
+      "it_jobs": 1,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen",
+        "Copenhagen; Berlin; Hamburg; London",
+        "Copenhagen; London"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "queueit",
+      "display_name": "Queue-it ApS",
+      "matched_companies": [
+        "Queue-IT ApS"
+      ],
+      "total_jobs": 4,
+      "dk_jobs": 4,
+      "it_jobs": 1,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "København, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "abacusmedicine",
+      "display_name": "Abacus Medicine Group",
+      "matched_companies": [
+        "Abacus Medicine A/S"
+      ],
+      "total_jobs": 15,
+      "dk_jobs": 3,
+      "it_jobs": 2,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "København, Denmark"
+      ]
+    },
+    {
+      "ats": "ashby",
+      "slug": "toogoodtogo",
+      "display_name": "toogoodtogo",
+      "matched_companies": [
+        "Too Good To Go ApS"
+      ],
+      "total_jobs": 53,
+      "dk_jobs": 3,
+      "it_jobs": 1,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "mftenergyas",
+      "display_name": "MFT Energy",
+      "matched_companies": [
+        "MFT Energy A/S"
+      ],
+      "total_jobs": 2,
+      "dk_jobs": 2,
+      "it_jobs": 1,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Aarhus, Denmark"
+      ]
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "linkfire",
+      "display_name": "Linkfire",
+      "matched_companies": [
+        "Linkfire ApS"
+      ],
+      "total_jobs": 1,
+      "dk_jobs": 1,
+      "it_jobs": 1,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "København, , Denmark"
+      ]
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "persequor",
+      "display_name": "Persequor",
+      "matched_companies": [
+        "Persequor ApS"
+      ],
+      "total_jobs": 1,
+      "dk_jobs": 1,
+      "it_jobs": 1,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "København, , Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "templafy",
+      "display_name": "Templafy",
+      "matched_companies": [
+        "Templafy ApS"
+      ],
+      "total_jobs": 2,
+      "dk_jobs": 1,
+      "it_jobs": 1,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "København, Denmark, Berlin, Germany, Eindhoven, Netherlands"
+      ]
+    },
+    {
+      "ats": "greenhouse",
+      "slug": "valtech",
+      "display_name": "valtech",
+      "matched_companies": [
+        "Valtech A/S"
+      ],
+      "total_jobs": 136,
+      "dk_jobs": 1,
+      "it_jobs": 52,
+      "dk_it_jobs": 1,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen; Copenhagen"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "alk",
+      "display_name": "ALK",
+      "matched_companies": [
+        "ALK-ABELLÓ A/S"
+      ],
+      "total_jobs": 35,
+      "dk_jobs": 8,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Hørsholm, Denmark",
+        "Cracow, Poland, Hørsholm, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "onskeskyen",
+      "display_name": "GoWish, Ønskeskyen",
+      "matched_companies": [
+        "Ønskeskyen ApS"
+      ],
+      "total_jobs": 5,
+      "dk_jobs": 5,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "København, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "danskecommoditiesas",
+      "display_name": "Danske Commodities",
+      "matched_companies": [
+        "Danske Commodities A/S"
+      ],
+      "total_jobs": 5,
+      "dk_jobs": 4,
+      "it_jobs": 1,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Aarhus, Denmark"
+      ]
+    },
+    {
+      "ats": "recruitee",
+      "slug": "famly",
+      "display_name": "famly",
+      "matched_companies": [
+        "Famly ApS"
+      ],
+      "total_jobs": 5,
+      "dk_jobs": 4,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen, Denmark"
+      ]
+    },
+    {
+      "ats": "recruitee",
+      "slug": "soundboks",
+      "display_name": "soundboks",
+      "matched_companies": [
+        "Soundboks ApS"
+      ],
+      "total_jobs": 4,
+      "dk_jobs": 4,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen N, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "sybo",
+      "display_name": "SYBO",
+      "matched_companies": [
+        "SYBO ApS"
+      ],
+      "total_jobs": 5,
+      "dk_jobs": 4,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "3shape",
+      "display_name": "3Shape",
+      "matched_companies": [
+        "3Shape A/S"
+      ],
+      "total_jobs": 6,
+      "dk_jobs": 2,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "København, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "devoteconsulting",
+      "display_name": "Devote Consulting",
+      "matched_companies": [
+        "Devote Consulting ApS"
+      ],
+      "total_jobs": 3,
+      "dk_jobs": 2,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "kirkbias",
+      "display_name": "KIRKBI A/S",
+      "matched_companies": [
+        "Kirkbi A/S"
+      ],
+      "total_jobs": 2,
+      "dk_jobs": 2,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Grenaa, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "neurons",
+      "display_name": "Neurons",
+      "matched_companies": [
+        "NEURONS INC. ApS"
+      ],
+      "total_jobs": 2,
+      "dk_jobs": 2,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Taastrup, Denmark"
+      ]
+    },
+    {
+      "ats": "recruitee",
+      "slug": "bettercollective",
+      "display_name": "bettercollective",
+      "matched_companies": [
+        "Better Collective A/S"
+      ],
+      "total_jobs": 7,
+      "dk_jobs": 1,
+      "it_jobs": 1,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen, Denmark"
+      ]
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "developdiverse",
+      "display_name": "Develop Diverse",
+      "matched_companies": [
+        "Develop Diverse ApS"
+      ],
+      "total_jobs": 4,
+      "dk_jobs": 1,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Frederiksberg, , Denmark"
+      ]
+    },
+    {
+      "ats": "lever",
+      "slug": "dnb",
+      "display_name": "dnb",
+      "matched_companies": [
+        "DNB CARNEGIE INVESTMENT BANK, FILIAL AF DNB CARNEGIE INVESTMENT BANK AB (PUBL.), SVERIGE"
+      ],
+      "total_jobs": 79,
+      "dk_jobs": 1,
+      "it_jobs": 14,
+      "dk_it_jobs": 0,
+      "em_jobs": [
+        {
+          "title": "Manager, Software Engineering (R-20209)",
+          "level": "EM",
+          "location": "Dublin - Ireland; Dublin - Ireland",
+          "in_dk": false,
+          "countries": [
+            "Ireland"
+          ],
+          "url": "https://jobs.lever.co/dnb/3efe2312-64a1-4b74-8370-d3cfc0e13f34",
+          "tier": "rejected",
+          "evidence": []
+        }
+      ],
+      "sample_dk_locs": [
+        "Soborg - Denmark; Soborg - Denmark"
+      ]
+    },
+    {
+      "ats": "recruitee",
+      "slug": "lms365",
+      "display_name": "lms365",
+      "matched_companies": [
+        "Zensai International ApS"
+      ],
+      "total_jobs": 1,
+      "dk_jobs": 1,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen, Denmark"
+      ]
+    },
+    {
+      "ats": "smartrecruiters",
+      "slug": "turnertownsend",
+      "display_name": "Turner & Townsend",
+      "matched_companies": [
+        "Turner & Townsend ApS"
+      ],
+      "total_jobs": 100,
+      "dk_jobs": 1,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Fredericia, Europe, Denmark"
+      ]
+    },
+    {
+      "ats": "teamtailor",
+      "slug": "yavica",
+      "display_name": "YAVICA",
+      "matched_companies": [
+        "Yavica ApS"
+      ],
+      "total_jobs": 3,
+      "dk_jobs": 1,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Hellerup, Denmark"
+      ]
+    },
+    {
+      "ats": "recruitee",
+      "slug": "zensai",
+      "display_name": "zensai",
+      "matched_companies": [
+        "Zensai International ApS"
+      ],
+      "total_jobs": 1,
+      "dk_jobs": 1,
+      "it_jobs": 0,
+      "dk_it_jobs": 0,
+      "em_jobs": [],
+      "sample_dk_locs": [
+        "Copenhagen, Denmark"
+      ]
+    }
+  ],
+  "other_hits_sample": [],
+  "it_name_candidates": [
+    "3Shape A/S",
+    "Accenture A/S",
+    "ADDING ENGINEERING A/S",
+    "AG Analytics A/S",
+    "Agilent Technologies Denmark ApS",
+    "AGRAMKOW FLUID SYSTEMS A/S",
+    "AL ENGINEERING A/S",
+    "Alm. Brand Forsikring A/S",
+    "APPLE AB, FILIAL AF APPLE AKTIEBOLAG, SVERIGE",
+    "Archon Games ApS",
+    "Ascendis Pharma A/S",
+    "ATOS IT SOLUTIONS AND SERVICES A/S",
+    "Automated Engineering Services Denmark ApS",
+    "AXON Networks ApS",
+    "BAADER Food Systems Denmark A/S",
+    "Banking Circle Denmark, Filial af Banking Circle S.A., Luxembourg",
+    "BEC Financial Technologies a.m.b.a.",
+    "Bestseller A/S",
+    "Bestseller Wholesale A/S",
+    "BITZER Electronics A/S",
+    "Blue Ocean Robotics ApS",
+    "Blue Power Partners A/S",
+    "Blue Water Shipping A/S",
+    "BPP Offshore Wind A/S",
+    "Capgemini Danmark A/S",
+    "Carlsberg A/S",
+    "Carlsberg Breweries A/S",
+    "Cassin Networks ApS",
+    "Centrica Energy Trading A/S",
+    "Chainalysis ApS",
+    "CIP Fund Solutions ApS",
+    "CIP Molecule Technologies ApS",
+    "CIP Platform Holding ApS",
+    "Cognizant Technology Solutions Denmark ApS",
+    "Coloplast A/S",
+    "Copenhagen Energy Islands ApS",
+    "Corti ApS",
+    "COWI A/S",
+    "CPower Energy ApS",
+    "Crossbridge Energy A/S",
+    "CS WIND Offshore A/S",
+    "CSIS Security Group A/S",
+    "DANELEC ELECTRONICS A/S",
+    "DANFOSS A/S",
+    "Danfoss Power Electronics A/S",
+    "Danfoss Power Solutions ApS",
+    "Danske Bank A/S",
+    "Danske Commodities A/S",
+    "Demant A/S",
+    "Den Danske Scenekunstskole",
+    "Den Jyske Opera",
+    "Det Kongelige Danske Kunstakademis Skoler for Arkitektur, Design og Konservering",
+    "Deloitte Statsautoriseret Revisionspartnerselskab",
+    "Dept Design & Technology ApS",
+    "Dept Digital Marketing ApS",
+    "Devote Consulting ApS",
+    "DFDS",
+    "Dixa ApS",
+    "DNB CARNEGIE INVESTMENT BANK, FILIAL AF DNB CARNEGIE INVESTMENT BANK AB (PUBL.), SVERIGE",
+    "Dornan Engineering, filial af Dornan Engineering Limited, Irland",
+    "DSV A/S",
+    "DXC Technology Danmark A/S",
+    "emagine Consulting A/S",
+    "emendo Engineering ApS",
+    "Envision Energy (Denmark) ApS",
+    "EUROPEAN ENERGY A/S",
+    "EUROWIND ENERGY A/S",
+    "Falck Digital Technology Denmark A/S",
+    "FERTIN PHARMA A/S",
+    "FLATPAY ApS",
+    "FLSmidth A/S",
+    "FOM TECHNOLOGIES A/S",
+    "Fonden Mærsk Mc-Kinney Møller Center for Zero Carbon Shipping",
+    "Force Technology",
+    "Fuller Technologies Denmark A/S",
+    "GEA Process Engineering A/S",
+    "Genmab A/S",
+    "GETINGE IT SOLUTIONS ApS",
+    "Global Wind Service A/S",
+    "GN Hearing A/S",
+    "GN Store Nord A/S",
+    "Google Denmark ApS",
+    "Green Energy Group ApS",
+    "Grid Solutions DENMARK, FILIAL AF Grid Solutions SAS, FRANKRIG",
+    "GROH Engineering A/S",
+    "Grundfos A/S",
+    "GRUNDFOS DK A/S",
+    "Grundfos Holding A/S",
+    "Grundfos Operations A/S",
+    "Grundfos Water Treatment Denmark A/S",
+    "H. Lundbeck A/S",
+    "HAVI LOGISTICS ApS",
+    "HCL Technologies Denmark ApS",
+    "Hitachi Energy Denmark A/S",
+    "Hybrid Greentech Energy Intelligence ApS",
+    "Hyme Energy ApS",
+    "Hyperbaric Consult A/S",
+    "IBM Client Innovation Center Danmark ApS",
+    "IBM Danmark ApS",
+    "Implement Consulting Group P/S",
+    "IO Interactive A/S",
+    "IT-Universitetet i København",
+    "Jones Engineering Group Denmark ApS",
+    "KMD A/S",
+    "Knorr-Bremse Rail Systems Denmark ApS",
+    "KPMG Acor Tax Partnerselskab",
+    "KPMG Statsautoriseret Revisionspartnerselskab",
+    "Leapwork A/S",
+    "LEGO House A/S",
+    "Lego System A/S",
+    "LEICA GEOSYSTEMS TECHNOLOGY A/S",
+    "LEO Pharma A/S",
+    "Little Green Pharma Denmark ApS",
+    "LM WIND POWER A/S",
+    "LS Cable & System Denmark ApS",
+    "L&T TECHNOLOGY SERVICES DANMARK, FILIAL AF L&T TECHNOLOGY",
+    "Lunar Bank A/S",
+    "Maersk Air Crew & Training Company A/S",
+    "Maersk Logistics & Services Denmark A/S",
+    "Maersk Offshore Wind A/S",
+    "MAERSK TANKERS A/S",
+    "Maritime Anti-Corruption Network",
+    "Mastercard Payment Services Denmark A/S",
+    "Mercury Engineering ApS",
+    "MFT Energy A/S",
+    "Microsoft Danmark ApS",
+    "Microsoft Development Center Copenhagen ApS",
+    "Microsoft 3366 Denmark ApS",
+    "Milestone Systems A/S",
+    "Monta ApS",
+    "MSL Engineering Denmark ApS",
+    "Muehlhan Wind Service A/S",
+    "NETS DANID A/S",
+    "NETS Denmark A/S",
+    "New Power Partners ApS",
+    "NIL Technology ApS",
+    "NIRAS A/S",
+    "NKT CABLES GROUP A/S",
+    "NKT (Denmark) A/S",
+    "NKT PHOTONICS A/S",
+    "NMP - NETWORK OF MUSIC PARTNERS A/S",
+    "NNIT A/S",
+    "NORDBO ROBOTICS A/S",
+    "Nordea Danmark, Filial af Nordea Bank Abp, Finland",
+    "NORDEA INVESTMENT MANAGEMENT AB",
+    "Norlys Energy Trading A/S",
+    "Novo Holdings A/S",
+    "Novo Holdings Business & People Support P/S",
+    "Novo Holdings DK Investment Advisor P/S",
+    "Novo Nordisk A/S",
+    "Novo Nordisk Clinical Innovation Centre A/S",
+    "Novo Nordisk Denmark A/S",
+    "Novo Nordisk Fonden",
+    "Novo Nordisk Pharmatech A/S",
+    "NTT DATA Business Solutions A/S",
+    "PA CONSULTING GROUP A/S",
+    "Pandora A/S",
+    "PANDORA INT. ApS",
+    "PEAK Wind ApS",
+    "Penneo ApS",
+    "Pleo Technologies ApS",
+    "Presto Engineering Denmark",
+    "ProCon Wind Energy A/S",
+    "QNTM Labs ApS",
+    "Queue-IT ApS",
+    "Rambøll Danmark A/S",
+    "Rambøll Gruppen A/S",
+    "Rambøll Management Consulting A/S",
+    "Raw Power Games ApS",
+    "Raw Power Labs ApS",
+    "Raw Power Mobile ApS",
+    "RedFin Contracting Solutions ApS",
+    "Rockwell Automation A/S",
+    "Rockwool A/S",
+    "ROCKWOOL Danmark A/S",
+    "ROCKWOOL Fonden",
+    "Saltfoss Energy ApS",
+    "Samsung Electronics, Filial af Samsung Electronics Nordic AB, Sverige",
+    "SAP Danmark A/S",
+    "Saxo Bank A/S",
+    "Scalepoint Technologies Denmark A/S",
+    "SCAN GLOBAL LOGISTICS A/S",
+    "Schneider Electric It Denmark ApS",
+    "SERVICENOW DENMARK ApS",
+    "Siemens Energy A/S",
+    "Siemens Gamesa Renewable Energy A/S",
+    "Siemens Industry Software A/S",
+    "SIMCORP A/S",
+    "Siteimprove A/S",
+    "Solvexis Consult ApS",
+    "SPIE Energy Danmark ApS",
+    "SPX Flow Technology Danmark A/S",
+    "Standard System Engineering Denmark, Filial af Standard System Engineering S.r.l., Italien",
+    "STIBO SYSTEMS A/S",
+    "Suir Engineering ApS",
+    "Swire Energy Services A/S",
+    "Systematic A/S",
+    "TDC Brands A/S",
+    "TDC NET A/S",
+    "Tech Collective Cyber Tech Services A/S",
+    "Tech Collective Data & Analytics A/S",
+    "Tech Collective System Impact A/S",
+    "Tech Collective Test & DevOps A/S",
+    "Tech Mahindra Filial af Tech Mahindra Limited, Indien",
+    "Templafy ApS",
+    "Teradyne Robotics A/S",
+    "Tetra Pharm Technologies ApS",
+    "The Boston Consulting Group Nordic",
+    "Too Good To Go ApS",
+    "Topsoe A/S",
+    "Topsoe Battery Materials A/S",
+    "Trustpilot A/S",
+    "Tryg Forsikring A/S",
+    "Uber Denmark Software and Development ApS",
+    "Unity Technologies ApS",
+    "UXV Technologies ApS",
+    "Velux A/S",
+    "Veo Technologies ApS",
+    "Verdo Energy Systems A/S",
+    "Vestas Manufacturing A/S",
+    "Vestas Northern Europe A/S",
+    "Vestas Wind Systems A/S",
+    "Visma e-conomic A/S",
+    "Vivino ApS",
+    "Whitecell Systems ApS",
+    "WILLIAM DEMANT INVEST A/S",
+    "Wipro Technologies",
+    "XO SHIPPING A/S",
+    "Zealand Pharma A/S",
+    "Zendesk ApS",
+    "ZeroNorth A/S",
+    "Ønskeskyen ApS",
+    "Ørsted Bioenergy & Thermal Power A/S",
+    "Ørsted Services A/S",
+    "Ørsted Wind Power A/S"
+  ]
+}

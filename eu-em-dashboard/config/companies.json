@@ -1,123 +1,2412 @@
 {
   "description": "Verified European tech, fintech, and scale-up ATS endpoints for EU EM/Senior EM relocation scanning. Every entry below was verified returning live JSON/HTML.",
   "companies": [
-    { "name": "Monzo", "ats": "greenhouse", "slug": "monzo", "hubs": ["UK"], "tags": ["fintech", "banking"] },
-    { "name": "Stripe", "ats": "greenhouse", "slug": "stripe", "hubs": ["IE", "UK", "DE", "ES", "FR"], "tags": ["fintech", "payments"] },
-    { "name": "Adyen", "ats": "greenhouse", "slug": "adyen", "hubs": ["NL", "ES", "FR", "UK"], "tags": ["fintech", "payments"] },
-    { "name": "SumUp", "ats": "greenhouse", "slug": "sumup", "hubs": ["DE", "UK", "BG"], "tags": ["fintech", "payments"] },
-    { "name": "N26", "ats": "greenhouse", "slug": "n26", "hubs": ["DE", "ES", "AT"], "tags": ["fintech", "banking"] },
-    { "name": "Wise", "ats": "smartrecruiters", "slug": "Wise", "hubs": ["UK", "EE", "HU"], "tags": ["fintech", "payments"] },
-    { "name": "GoCardless", "ats": "greenhouse", "slug": "gocardless", "hubs": ["UK", "FR"], "tags": ["fintech", "payments"] },
-    { "name": "Tide", "ats": "greenhouse", "slug": "tide", "hubs": ["UK", "BG"], "tags": ["fintech", "banking"] },
-    { "name": "TransferGo", "ats": "greenhouse", "slug": "transfergo", "hubs": ["LT", "UK", "DE"], "tags": ["fintech", "payments"] },
-    { "name": "Raisin", "ats": "greenhouse", "slug": "raisin", "hubs": ["DE", "ES"], "tags": ["fintech"] },
-    { "name": "Solaris", "ats": "greenhouse", "slug": "solarisbank", "hubs": ["DE"], "tags": ["fintech", "banking"] },
-    { "name": "Form3", "ats": "greenhouse", "slug": "form3", "hubs": ["UK", "EU"], "tags": ["fintech", "payments"] },
-    { "name": "Cleo", "ats": "greenhouse", "slug": "cleo", "hubs": ["UK"], "tags": ["fintech", "ai"] },
-    { "name": "Robinhood", "ats": "greenhouse", "slug": "robinhood", "hubs": ["UK"], "tags": ["fintech"] },
-    { "name": "Coinbase", "ats": "greenhouse", "slug": "coinbase", "hubs": ["UK", "IE", "DE"], "tags": ["fintech", "crypto"] },
-    { "name": "Bitpanda", "ats": "greenhouse", "slug": "bitpanda", "hubs": ["AT", "ES", "RO"], "tags": ["fintech", "crypto"] },
-    { "name": "Brex", "ats": "greenhouse", "slug": "brex", "hubs": ["EU"], "tags": ["fintech"] },
-    { "name": "Toast", "ats": "greenhouse", "slug": "toast", "hubs": ["IE"], "tags": ["fintech", "payments"] },
-    { "name": "Cloudflare", "ats": "greenhouse", "slug": "cloudflare", "hubs": ["UK", "PT", "DE"], "tags": ["infra", "security"] },
-    { "name": "Databricks", "ats": "greenhouse", "slug": "databricks", "hubs": ["NL", "DE", "UK", "RS"], "tags": ["data", "ai"] },
-    { "name": "Datadog", "ats": "greenhouse", "slug": "datadog", "hubs": ["FR", "IE", "ES", "NL"], "tags": ["observability", "infra"] },
-    { "name": "Anthropic", "ats": "greenhouse", "slug": "anthropic", "hubs": ["UK", "IE"], "tags": ["ai"] },
-    { "name": "Elastic", "ats": "greenhouse", "slug": "elastic", "hubs": ["EU Remote"], "tags": ["search", "observability"] },
-    { "name": "GitLab", "ats": "greenhouse", "slug": "gitlab", "hubs": ["EU Remote"], "tags": ["devtools"] },
-    { "name": "Grafana Labs", "ats": "greenhouse", "slug": "grafanalabs", "hubs": ["EU Remote"], "tags": ["observability"] },
-    { "name": "MongoDB", "ats": "greenhouse", "slug": "mongodb", "hubs": ["IE", "DE", "UK"], "tags": ["database", "infra"] },
-    { "name": "Okta", "ats": "greenhouse", "slug": "okta", "hubs": ["UK", "IE", "DE"], "tags": ["security", "identity"] },
-    { "name": "Twilio", "ats": "greenhouse", "slug": "twilio", "hubs": ["EE", "ES", "UK", "IE"], "tags": ["api", "comms"] },
-    { "name": "Cockroach Labs", "ats": "greenhouse", "slug": "cockroachlabs", "hubs": ["UK", "EU"], "tags": ["database"] },
-    { "name": "PlanetScale", "ats": "greenhouse", "slug": "planetscale", "hubs": ["EU"], "tags": ["database"] },
-    { "name": "LaunchDarkly", "ats": "greenhouse", "slug": "launchdarkly", "hubs": ["UK", "EU"], "tags": ["devtools"] },
-    { "name": "New Relic", "ats": "greenhouse", "slug": "newrelic", "hubs": ["ES", "IE", "UK"], "tags": ["observability"] },
-    { "name": "PagerDuty", "ats": "greenhouse", "slug": "pagerduty", "hubs": ["PT", "UK"], "tags": ["observability", "reliability"] },
-    { "name": "Sumo Logic", "ats": "greenhouse", "slug": "sumologic", "hubs": ["PL", "UK"], "tags": ["observability", "security"] },
-    { "name": "Netskope", "ats": "greenhouse", "slug": "netskope", "hubs": ["UK", "DE", "ES"], "tags": ["security"] },
-    { "name": "Collibra", "ats": "greenhouse", "slug": "collibra", "hubs": ["BE", "PL", "UK"], "tags": ["data"] },
-    { "name": "JetBrains", "ats": "greenhouse", "slug": "jetbrains", "hubs": ["DE", "NL", "CZ"], "tags": ["devtools"] },
-    { "name": "Contentful", "ats": "greenhouse", "slug": "contentful", "hubs": ["DE", "UK"], "tags": ["saas", "api"] },
-    { "name": "Celonis", "ats": "greenhouse", "slug": "celonis", "hubs": ["DE", "ES", "UK"], "tags": ["enterprise", "ai"] },
-    { "name": "Intercom", "ats": "greenhouse", "slug": "intercom", "hubs": ["IE", "UK"], "tags": ["saas", "ai"] },
-    { "name": "Braze", "ats": "greenhouse", "slug": "braze", "hubs": ["UK", "DE", "RO"], "tags": ["saas", "messaging"] },
-    { "name": "Algolia", "ats": "greenhouse", "slug": "algolia", "hubs": ["FR", "UK"], "tags": ["search", "api"] },
-    { "name": "Miro", "ats": "greenhouse", "slug": "realtimeboardglobal", "hubs": ["NL", "DE", "UK"], "tags": ["saas", "collab"] },
-    { "name": "Figma", "ats": "greenhouse", "slug": "figma", "hubs": ["UK", "FR"], "tags": ["saas", "design"] },
-    { "name": "Squarespace", "ats": "greenhouse", "slug": "squarespace", "hubs": ["IE"], "tags": ["saas"] },
-    { "name": "Samsara", "ats": "greenhouse", "slug": "samsara", "hubs": ["UK", "PL", "NL"], "tags": ["iot", "saas"] },
-    { "name": "Staffbase", "ats": "greenhouse", "slug": "staffbase", "hubs": ["DE"], "tags": ["saas"] },
-    { "name": "Mirakl", "ats": "greenhouse", "slug": "mirakl", "hubs": ["FR", "ES"], "tags": ["marketplace", "saas"] },
-    { "name": "Typeform", "ats": "greenhouse", "slug": "typeform", "hubs": ["ES"], "tags": ["saas"] },
-    { "name": "Airbnb", "ats": "greenhouse", "slug": "airbnb", "hubs": ["IE", "UK", "DE", "FR"], "tags": ["marketplace", "consumer"] },
-    { "name": "Pinterest", "ats": "greenhouse", "slug": "pinterest", "hubs": ["IE", "UK", "DE"], "tags": ["consumer", "scale"] },
-    { "name": "Reddit", "ats": "greenhouse", "slug": "reddit", "hubs": ["NL", "UK", "DE"], "tags": ["consumer", "scale"] },
-    { "name": "Discord", "ats": "greenhouse", "slug": "discord", "hubs": ["NL", "UK"], "tags": ["consumer", "realtime"] },
-    { "name": "Deliveroo", "ats": "greenhouse", "slug": "deliveroo", "hubs": ["UK"], "tags": ["marketplace", "consumer"] },
-    { "name": "Wolt", "ats": "greenhouse", "slug": "wolt", "hubs": ["FI", "DE", "SE"], "tags": ["marketplace", "consumer"] },
-    { "name": "DoorDash", "ats": "greenhouse", "slug": "doordashusa", "hubs": ["FI", "DE"], "tags": ["marketplace", "consumer"] },
-    { "name": "HelloFresh", "ats": "greenhouse", "slug": "hellofresh", "hubs": ["DE", "NL"], "tags": ["consumer", "ecommerce"] },
-    { "name": "Auto1", "ats": "greenhouse", "slug": "auto1group", "hubs": ["DE"], "tags": ["marketplace"] },
-    { "name": "Catawiki", "ats": "greenhouse", "slug": "catawiki", "hubs": ["NL"], "tags": ["marketplace"] },
-    { "name": "Lyft", "ats": "greenhouse", "slug": "lyft", "hubs": ["DE", "PL", "UK"], "tags": ["mobility", "scale"] },
-    { "name": "Cabify", "ats": "greenhouse", "slug": "cabify", "hubs": ["ES"], "tags": ["mobility"] },
-    { "name": "FreeNow", "ats": "greenhouse", "slug": "freenow", "hubs": ["DE", "ES"], "tags": ["mobility"] },
-    { "name": "Tripadvisor", "ats": "greenhouse", "slug": "tripadvisor", "hubs": ["UK", "PT"], "tags": ["travel", "consumer"] },
-    { "name": "Trustpilot", "ats": "greenhouse", "slug": "trustpilot", "hubs": ["DK", "UK"], "tags": ["consumer", "saas"] },
-    { "name": "Truecaller", "ats": "greenhouse", "slug": "truecaller", "hubs": ["SE"], "tags": ["consumer", "scale"] },
-    { "name": "Scout24", "ats": "greenhouse", "slug": "scout24", "hubs": ["DE"], "tags": ["marketplace"] },
-    { "name": "Gymshark", "ats": "greenhouse", "slug": "gymshark", "hubs": ["UK"], "tags": ["ecommerce"] },
-    { "name": "Graphcore", "ats": "greenhouse", "slug": "graphcore", "hubs": ["UK"], "tags": ["ai", "infra"] },
-    { "name": "Stability AI", "ats": "greenhouse", "slug": "stabilityai", "hubs": ["UK"], "tags": ["ai"] },
-    { "name": "Apaleo", "ats": "greenhouse", "slug": "apaleo", "hubs": ["DE"], "tags": ["saas", "api"] },
-    { "name": "Xometry", "ats": "greenhouse", "slug": "xometry", "hubs": ["DE"], "tags": ["marketplace"] },
-    { "name": "MessageBird", "ats": "greenhouse", "slug": "bird", "hubs": ["NL"], "tags": ["comms", "api"] },
-
-    { "name": "OpenAI", "ats": "ashby", "slug": "openai", "hubs": ["UK", "IE", "DE"], "tags": ["ai"] },
-    { "name": "Cohere", "ats": "ashby", "slug": "cohere", "hubs": ["UK", "FR"], "tags": ["ai"] },
-    { "name": "Perplexity", "ats": "ashby", "slug": "perplexity", "hubs": ["UK", "EU"], "tags": ["ai", "search"] },
-    { "name": "ElevenLabs", "ats": "ashby", "slug": "elevenlabs", "hubs": ["UK", "PL", "EU"], "tags": ["ai"] },
-    { "name": "Synthesia", "ats": "ashby", "slug": "synthesia", "hubs": ["UK", "DE"], "tags": ["ai"] },
-    { "name": "DeepL", "ats": "ashby", "slug": "deepl", "hubs": ["DE", "UK"], "tags": ["ai"] },
-    { "name": "Lovable", "ats": "ashby", "slug": "lovable", "hubs": ["SE"], "tags": ["ai", "devtools"] },
-    { "name": "Legora", "ats": "ashby", "slug": "legora", "hubs": ["SE"], "tags": ["ai", "legaltech"] },
-    { "name": "n8n", "ats": "ashby", "slug": "n8n", "hubs": ["DE", "EU"], "tags": ["ai", "automation"] },
-    { "name": "Linear", "ats": "ashby", "slug": "linear", "hubs": ["EU Remote"], "tags": ["devtools", "saas"] },
-    { "name": "PostHog", "ats": "ashby", "slug": "posthog", "hubs": ["EU Remote"], "tags": ["devtools", "analytics"] },
-    { "name": "Supabase", "ats": "ashby", "slug": "supabase", "hubs": ["EU Remote"], "tags": ["database", "devtools"] },
-    { "name": "Notion", "ats": "ashby", "slug": "notion", "hubs": ["IE", "UK"], "tags": ["saas", "ai"] },
-    { "name": "Sentry", "ats": "ashby", "slug": "sentry", "hubs": ["AT", "DE", "UK"], "tags": ["observability", "devtools"] },
-    { "name": "Vanta", "ats": "ashby", "slug": "vanta", "hubs": ["IE", "UK"], "tags": ["security", "compliance"] },
-    { "name": "Plane", "ats": "ashby", "slug": "plane", "hubs": ["EU"], "tags": ["devtools"] },
-    { "name": "Resend", "ats": "ashby", "slug": "resend", "hubs": ["EU"], "tags": ["devtools", "api"] },
-    { "name": "Neon", "ats": "ashby", "slug": "neon", "hubs": ["EU"], "tags": ["database"] },
-    { "name": "Ramp", "ats": "ashby", "slug": "ramp", "hubs": ["UK"], "tags": ["fintech"] },
-    { "name": "Mollie", "ats": "ashby", "slug": "mollie", "hubs": ["NL", "DE", "PT"], "tags": ["fintech", "payments"] },
-    { "name": "Pleo", "ats": "ashby", "slug": "pleo", "hubs": ["DK", "UK", "PT"], "tags": ["fintech"] },
-    { "name": "Pennylane", "ats": "ashby", "slug": "pennylane", "hubs": ["FR"], "tags": ["fintech", "saas"] },
-    { "name": "Alan", "ats": "ashby", "slug": "alan", "hubs": ["FR"], "tags": ["insurtech"] },
-    { "name": "TrueLayer", "ats": "ashby", "slug": "truelayer", "hubs": ["UK", "IT"], "tags": ["fintech", "payments"] },
-    { "name": "Wayflyer", "ats": "ashby", "slug": "wayflyer", "hubs": ["IE", "UK"], "tags": ["fintech"] },
-    { "name": "Primer", "ats": "ashby", "slug": "primer", "hubs": ["UK", "EU"], "tags": ["fintech", "payments"] },
-    { "name": "Marshmallow", "ats": "ashby", "slug": "marshmallow", "hubs": ["UK"], "tags": ["insurtech"] },
-    { "name": "Zego", "ats": "ashby", "slug": "zego", "hubs": ["UK"], "tags": ["insurtech"] },
-    { "name": "Attio", "ats": "ashby", "slug": "attio", "hubs": ["UK"], "tags": ["saas"] },
-    { "name": "Lottie", "ats": "ashby", "slug": "lottie", "hubs": ["UK"], "tags": ["marketplace"] },
-
-    { "name": "Palantir", "ats": "lever", "slug": "palantir", "hubs": ["UK", "FR", "DE"], "tags": ["data", "ai"] },
-    { "name": "Jobandtalent", "ats": "lever", "slug": "jobandtalent", "hubs": ["ES", "UK", "DE"], "tags": ["marketplace"] },
-    { "name": "BlaBlaCar", "ats": "lever", "slug": "blablacar", "hubs": ["FR"], "tags": ["mobility", "marketplace"] },
-
-    { "name": "Delivery Hero", "ats": "smartrecruiters", "slug": "DeliveryHero", "hubs": ["DE"], "tags": ["marketplace", "scale"] },
-    { "name": "H&M Group", "ats": "smartrecruiters", "slug": "HMGroup", "hubs": ["SE"], "tags": ["retail", "ecommerce"] },
-    { "name": "Western Digital", "ats": "smartrecruiters", "slug": "WesternDigital", "hubs": ["EU"], "tags": ["infra"] },
-
-    { "name": "bunq", "ats": "recruitee", "slug": "bunq", "hubs": ["NL"], "tags": ["fintech", "banking"] },
-    { "name": "Channable", "ats": "recruitee", "slug": "channable", "hubs": ["NL"], "tags": ["ecommerce", "saas"] },
-    { "name": "Personio", "ats": "recruitee", "slug": "personio", "hubs": ["DE"], "tags": ["saas", "hrtech"] },
-
-    { "name": "Skroutz", "ats": "workable", "slug": "skroutz", "hubs": ["GR"], "tags": ["marketplace", "ecommerce"] }
+    {
+      "name": "Monzo",
+      "ats": "greenhouse",
+      "slug": "monzo",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "fintech",
+        "banking"
+      ]
+    },
+    {
+      "name": "Stripe",
+      "ats": "greenhouse",
+      "slug": "stripe",
+      "hubs": [
+        "IE",
+        "UK",
+        "DE",
+        "ES",
+        "FR"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "Adyen",
+      "ats": "greenhouse",
+      "slug": "adyen",
+      "hubs": [
+        "NL",
+        "ES",
+        "FR",
+        "UK"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "SumUp",
+      "ats": "greenhouse",
+      "slug": "sumup",
+      "hubs": [
+        "DE",
+        "UK",
+        "BG"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "N26",
+      "ats": "greenhouse",
+      "slug": "n26",
+      "hubs": [
+        "DE",
+        "ES",
+        "AT"
+      ],
+      "tags": [
+        "fintech",
+        "banking"
+      ]
+    },
+    {
+      "name": "Wise",
+      "ats": "smartrecruiters",
+      "slug": "Wise",
+      "hubs": [
+        "UK",
+        "EE",
+        "HU"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "GoCardless",
+      "ats": "greenhouse",
+      "slug": "gocardless",
+      "hubs": [
+        "UK",
+        "FR"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "Tide",
+      "ats": "greenhouse",
+      "slug": "tide",
+      "hubs": [
+        "UK",
+        "BG"
+      ],
+      "tags": [
+        "fintech",
+        "banking"
+      ]
+    },
+    {
+      "name": "TransferGo",
+      "ats": "greenhouse",
+      "slug": "transfergo",
+      "hubs": [
+        "LT",
+        "UK",
+        "DE"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "Raisin",
+      "ats": "greenhouse",
+      "slug": "raisin",
+      "hubs": [
+        "DE",
+        "ES"
+      ],
+      "tags": [
+        "fintech"
+      ]
+    },
+    {
+      "name": "Solaris",
+      "ats": "greenhouse",
+      "slug": "solarisbank",
+      "hubs": [
+        "DE"
+      ],
+      "tags": [
+        "fintech",
+        "banking"
+      ]
+    },
+    {
+      "name": "Form3",
+      "ats": "greenhouse",
+      "slug": "form3",
+      "hubs": [
+        "UK",
+        "EU"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "Cleo",
+      "ats": "greenhouse",
+      "slug": "cleo",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "fintech",
+        "ai"
+      ]
+    },
+    {
+      "name": "Robinhood",
+      "ats": "greenhouse",
+      "slug": "robinhood",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "fintech"
+      ]
+    },
+    {
+      "name": "Coinbase",
+      "ats": "greenhouse",
+      "slug": "coinbase",
+      "hubs": [
+        "UK",
+        "IE",
+        "DE"
+      ],
+      "tags": [
+        "fintech",
+        "crypto"
+      ]
+    },
+    {
+      "name": "Bitpanda",
+      "ats": "greenhouse",
+      "slug": "bitpanda",
+      "hubs": [
+        "AT",
+        "ES",
+        "RO"
+      ],
+      "tags": [
+        "fintech",
+        "crypto"
+      ]
+    },
+    {
+      "name": "Brex",
+      "ats": "greenhouse",
+      "slug": "brex",
+      "hubs": [
+        "EU"
+      ],
+      "tags": [
+        "fintech"
+      ]
+    },
+    {
+      "name": "Toast",
+      "ats": "greenhouse",
+      "slug": "toast",
+      "hubs": [
+        "IE"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "Cloudflare",
+      "ats": "greenhouse",
+      "slug": "cloudflare",
+      "hubs": [
+        "UK",
+        "PT",
+        "DE"
+      ],
+      "tags": [
+        "infra",
+        "security"
+      ]
+    },
+    {
+      "name": "Databricks",
+      "ats": "greenhouse",
+      "slug": "databricks",
+      "hubs": [
+        "NL",
+        "DE",
+        "UK",
+        "RS"
+      ],
+      "tags": [
+        "data",
+        "ai"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Datadog",
+      "ats": "greenhouse",
+      "slug": "datadog",
+      "hubs": [
+        "FR",
+        "IE",
+        "ES",
+        "NL"
+      ],
+      "tags": [
+        "observability",
+        "infra"
+      ]
+    },
+    {
+      "name": "Anthropic",
+      "ats": "greenhouse",
+      "slug": "anthropic",
+      "hubs": [
+        "UK",
+        "IE"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Elastic",
+      "ats": "greenhouse",
+      "slug": "elastic",
+      "hubs": [
+        "EU Remote"
+      ],
+      "tags": [
+        "search",
+        "observability"
+      ]
+    },
+    {
+      "name": "GitLab",
+      "ats": "greenhouse",
+      "slug": "gitlab",
+      "hubs": [
+        "EU Remote"
+      ],
+      "tags": [
+        "devtools"
+      ]
+    },
+    {
+      "name": "Grafana Labs",
+      "ats": "greenhouse",
+      "slug": "grafanalabs",
+      "hubs": [
+        "EU Remote"
+      ],
+      "tags": [
+        "observability"
+      ]
+    },
+    {
+      "name": "MongoDB",
+      "ats": "greenhouse",
+      "slug": "mongodb",
+      "hubs": [
+        "IE",
+        "DE",
+        "UK"
+      ],
+      "tags": [
+        "database",
+        "infra"
+      ]
+    },
+    {
+      "name": "Okta",
+      "ats": "greenhouse",
+      "slug": "okta",
+      "hubs": [
+        "UK",
+        "IE",
+        "DE"
+      ],
+      "tags": [
+        "security",
+        "identity"
+      ]
+    },
+    {
+      "name": "Twilio",
+      "ats": "greenhouse",
+      "slug": "twilio",
+      "hubs": [
+        "EE",
+        "ES",
+        "UK",
+        "IE"
+      ],
+      "tags": [
+        "api",
+        "comms"
+      ]
+    },
+    {
+      "name": "Cockroach Labs",
+      "ats": "greenhouse",
+      "slug": "cockroachlabs",
+      "hubs": [
+        "UK",
+        "EU"
+      ],
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "name": "PlanetScale",
+      "ats": "greenhouse",
+      "slug": "planetscale",
+      "hubs": [
+        "EU"
+      ],
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "name": "LaunchDarkly",
+      "ats": "greenhouse",
+      "slug": "launchdarkly",
+      "hubs": [
+        "UK",
+        "EU"
+      ],
+      "tags": [
+        "devtools"
+      ]
+    },
+    {
+      "name": "New Relic",
+      "ats": "greenhouse",
+      "slug": "newrelic",
+      "hubs": [
+        "ES",
+        "IE",
+        "UK"
+      ],
+      "tags": [
+        "observability"
+      ]
+    },
+    {
+      "name": "PagerDuty",
+      "ats": "greenhouse",
+      "slug": "pagerduty",
+      "hubs": [
+        "PT",
+        "UK"
+      ],
+      "tags": [
+        "observability",
+        "reliability"
+      ]
+    },
+    {
+      "name": "Sumo Logic",
+      "ats": "greenhouse",
+      "slug": "sumologic",
+      "hubs": [
+        "PL",
+        "UK"
+      ],
+      "tags": [
+        "observability",
+        "security"
+      ]
+    },
+    {
+      "name": "Netskope",
+      "ats": "greenhouse",
+      "slug": "netskope",
+      "hubs": [
+        "UK",
+        "DE",
+        "ES"
+      ],
+      "tags": [
+        "security"
+      ]
+    },
+    {
+      "name": "Collibra",
+      "ats": "greenhouse",
+      "slug": "collibra",
+      "hubs": [
+        "BE",
+        "PL",
+        "UK"
+      ],
+      "tags": [
+        "data"
+      ]
+    },
+    {
+      "name": "JetBrains",
+      "ats": "greenhouse",
+      "slug": "jetbrains",
+      "hubs": [
+        "DE",
+        "NL",
+        "CZ"
+      ],
+      "tags": [
+        "devtools"
+      ]
+    },
+    {
+      "name": "Contentful",
+      "ats": "greenhouse",
+      "slug": "contentful",
+      "hubs": [
+        "DE",
+        "UK"
+      ],
+      "tags": [
+        "saas",
+        "api"
+      ]
+    },
+    {
+      "name": "Celonis",
+      "ats": "greenhouse",
+      "slug": "celonis",
+      "hubs": [
+        "DE",
+        "ES",
+        "UK"
+      ],
+      "tags": [
+        "enterprise",
+        "ai"
+      ]
+    },
+    {
+      "name": "Intercom",
+      "ats": "greenhouse",
+      "slug": "intercom",
+      "hubs": [
+        "IE",
+        "UK"
+      ],
+      "tags": [
+        "saas",
+        "ai"
+      ]
+    },
+    {
+      "name": "Braze",
+      "ats": "greenhouse",
+      "slug": "braze",
+      "hubs": [
+        "UK",
+        "DE",
+        "RO"
+      ],
+      "tags": [
+        "saas",
+        "messaging"
+      ]
+    },
+    {
+      "name": "Algolia",
+      "ats": "greenhouse",
+      "slug": "algolia",
+      "hubs": [
+        "FR",
+        "UK"
+      ],
+      "tags": [
+        "search",
+        "api"
+      ]
+    },
+    {
+      "name": "Miro",
+      "ats": "greenhouse",
+      "slug": "realtimeboardglobal",
+      "hubs": [
+        "NL",
+        "DE",
+        "UK"
+      ],
+      "tags": [
+        "saas",
+        "collab"
+      ]
+    },
+    {
+      "name": "Figma",
+      "ats": "greenhouse",
+      "slug": "figma",
+      "hubs": [
+        "UK",
+        "FR"
+      ],
+      "tags": [
+        "saas",
+        "design"
+      ]
+    },
+    {
+      "name": "Squarespace",
+      "ats": "greenhouse",
+      "slug": "squarespace",
+      "hubs": [
+        "IE"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "name": "Samsara",
+      "ats": "greenhouse",
+      "slug": "samsara",
+      "hubs": [
+        "UK",
+        "PL",
+        "NL"
+      ],
+      "tags": [
+        "iot",
+        "saas"
+      ]
+    },
+    {
+      "name": "Staffbase",
+      "ats": "greenhouse",
+      "slug": "staffbase",
+      "hubs": [
+        "DE"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "name": "Mirakl",
+      "ats": "greenhouse",
+      "slug": "mirakl",
+      "hubs": [
+        "FR",
+        "ES"
+      ],
+      "tags": [
+        "marketplace",
+        "saas"
+      ]
+    },
+    {
+      "name": "Typeform",
+      "ats": "greenhouse",
+      "slug": "typeform",
+      "hubs": [
+        "ES"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "name": "Airbnb",
+      "ats": "greenhouse",
+      "slug": "airbnb",
+      "hubs": [
+        "IE",
+        "UK",
+        "DE",
+        "FR"
+      ],
+      "tags": [
+        "marketplace",
+        "consumer"
+      ]
+    },
+    {
+      "name": "Pinterest",
+      "ats": "greenhouse",
+      "slug": "pinterest",
+      "hubs": [
+        "IE",
+        "UK",
+        "DE"
+      ],
+      "tags": [
+        "consumer",
+        "scale"
+      ]
+    },
+    {
+      "name": "Reddit",
+      "ats": "greenhouse",
+      "slug": "reddit",
+      "hubs": [
+        "NL",
+        "UK",
+        "DE"
+      ],
+      "tags": [
+        "consumer",
+        "scale"
+      ]
+    },
+    {
+      "name": "Discord",
+      "ats": "greenhouse",
+      "slug": "discord",
+      "hubs": [
+        "NL",
+        "UK"
+      ],
+      "tags": [
+        "consumer",
+        "realtime"
+      ]
+    },
+    {
+      "name": "Deliveroo",
+      "ats": "greenhouse",
+      "slug": "deliveroo",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "marketplace",
+        "consumer"
+      ]
+    },
+    {
+      "name": "Wolt",
+      "ats": "greenhouse",
+      "slug": "wolt",
+      "hubs": [
+        "FI",
+        "DE",
+        "SE"
+      ],
+      "tags": [
+        "marketplace",
+        "consumer"
+      ]
+    },
+    {
+      "name": "DoorDash",
+      "ats": "greenhouse",
+      "slug": "doordashusa",
+      "hubs": [
+        "FI",
+        "DE"
+      ],
+      "tags": [
+        "marketplace",
+        "consumer"
+      ]
+    },
+    {
+      "name": "HelloFresh",
+      "ats": "greenhouse",
+      "slug": "hellofresh",
+      "hubs": [
+        "DE",
+        "NL"
+      ],
+      "tags": [
+        "consumer",
+        "ecommerce"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Auto1",
+      "ats": "greenhouse",
+      "slug": "auto1group",
+      "hubs": [
+        "DE"
+      ],
+      "tags": [
+        "marketplace"
+      ]
+    },
+    {
+      "name": "Catawiki",
+      "ats": "greenhouse",
+      "slug": "catawiki",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "marketplace"
+      ]
+    },
+    {
+      "name": "Lyft",
+      "ats": "greenhouse",
+      "slug": "lyft",
+      "hubs": [
+        "DE",
+        "PL",
+        "UK"
+      ],
+      "tags": [
+        "mobility",
+        "scale"
+      ]
+    },
+    {
+      "name": "Cabify",
+      "ats": "greenhouse",
+      "slug": "cabify",
+      "hubs": [
+        "ES"
+      ],
+      "tags": [
+        "mobility"
+      ]
+    },
+    {
+      "name": "FreeNow",
+      "ats": "greenhouse",
+      "slug": "freenow",
+      "hubs": [
+        "DE",
+        "ES"
+      ],
+      "tags": [
+        "mobility"
+      ]
+    },
+    {
+      "name": "Tripadvisor",
+      "ats": "greenhouse",
+      "slug": "tripadvisor",
+      "hubs": [
+        "UK",
+        "PT"
+      ],
+      "tags": [
+        "travel",
+        "consumer"
+      ]
+    },
+    {
+      "name": "Trustpilot",
+      "ats": "greenhouse",
+      "slug": "trustpilot",
+      "hubs": [
+        "DK",
+        "UK"
+      ],
+      "tags": [
+        "consumer",
+        "saas"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Truecaller",
+      "ats": "greenhouse",
+      "slug": "truecaller",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "consumer",
+        "scale"
+      ]
+    },
+    {
+      "name": "Scout24",
+      "ats": "greenhouse",
+      "slug": "scout24",
+      "hubs": [
+        "DE"
+      ],
+      "tags": [
+        "marketplace"
+      ]
+    },
+    {
+      "name": "Gymshark",
+      "ats": "greenhouse",
+      "slug": "gymshark",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "ecommerce"
+      ]
+    },
+    {
+      "name": "Graphcore",
+      "ats": "greenhouse",
+      "slug": "graphcore",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "ai",
+        "infra"
+      ]
+    },
+    {
+      "name": "Stability AI",
+      "ats": "greenhouse",
+      "slug": "stabilityai",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Apaleo",
+      "ats": "greenhouse",
+      "slug": "apaleo",
+      "hubs": [
+        "DE"
+      ],
+      "tags": [
+        "saas",
+        "api"
+      ]
+    },
+    {
+      "name": "Xometry",
+      "ats": "greenhouse",
+      "slug": "xometry",
+      "hubs": [
+        "DE"
+      ],
+      "tags": [
+        "marketplace"
+      ]
+    },
+    {
+      "name": "MessageBird",
+      "ats": "greenhouse",
+      "slug": "bird",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "comms",
+        "api"
+      ]
+    },
+    {
+      "name": "OpenAI",
+      "ats": "ashby",
+      "slug": "openai",
+      "hubs": [
+        "UK",
+        "IE",
+        "DE"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Cohere",
+      "ats": "ashby",
+      "slug": "cohere",
+      "hubs": [
+        "UK",
+        "FR"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Perplexity",
+      "ats": "ashby",
+      "slug": "perplexity",
+      "hubs": [
+        "UK",
+        "EU"
+      ],
+      "tags": [
+        "ai",
+        "search"
+      ]
+    },
+    {
+      "name": "ElevenLabs",
+      "ats": "ashby",
+      "slug": "elevenlabs",
+      "hubs": [
+        "UK",
+        "PL",
+        "EU"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Synthesia",
+      "ats": "ashby",
+      "slug": "synthesia",
+      "hubs": [
+        "UK",
+        "DE"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "DeepL",
+      "ats": "ashby",
+      "slug": "deepl",
+      "hubs": [
+        "DE",
+        "UK"
+      ],
+      "tags": [
+        "ai"
+      ]
+    },
+    {
+      "name": "Lovable",
+      "ats": "ashby",
+      "slug": "lovable",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "ai",
+        "devtools"
+      ]
+    },
+    {
+      "name": "Legora",
+      "ats": "ashby",
+      "slug": "legora",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "ai",
+        "legaltech"
+      ]
+    },
+    {
+      "name": "n8n",
+      "ats": "ashby",
+      "slug": "n8n",
+      "hubs": [
+        "DE",
+        "EU"
+      ],
+      "tags": [
+        "ai",
+        "automation"
+      ]
+    },
+    {
+      "name": "Linear",
+      "ats": "ashby",
+      "slug": "linear",
+      "hubs": [
+        "EU Remote"
+      ],
+      "tags": [
+        "devtools",
+        "saas"
+      ]
+    },
+    {
+      "name": "PostHog",
+      "ats": "ashby",
+      "slug": "posthog",
+      "hubs": [
+        "EU Remote"
+      ],
+      "tags": [
+        "devtools",
+        "analytics"
+      ]
+    },
+    {
+      "name": "Supabase",
+      "ats": "ashby",
+      "slug": "supabase",
+      "hubs": [
+        "EU Remote"
+      ],
+      "tags": [
+        "database",
+        "devtools"
+      ]
+    },
+    {
+      "name": "Notion",
+      "ats": "ashby",
+      "slug": "notion",
+      "hubs": [
+        "IE",
+        "UK"
+      ],
+      "tags": [
+        "saas",
+        "ai"
+      ]
+    },
+    {
+      "name": "Sentry",
+      "ats": "ashby",
+      "slug": "sentry",
+      "hubs": [
+        "AT",
+        "DE",
+        "UK"
+      ],
+      "tags": [
+        "observability",
+        "devtools"
+      ]
+    },
+    {
+      "name": "Vanta",
+      "ats": "ashby",
+      "slug": "vanta",
+      "hubs": [
+        "IE",
+        "UK"
+      ],
+      "tags": [
+        "security",
+        "compliance"
+      ]
+    },
+    {
+      "name": "Plane",
+      "ats": "ashby",
+      "slug": "plane",
+      "hubs": [
+        "EU"
+      ],
+      "tags": [
+        "devtools"
+      ]
+    },
+    {
+      "name": "Resend",
+      "ats": "ashby",
+      "slug": "resend",
+      "hubs": [
+        "EU"
+      ],
+      "tags": [
+        "devtools",
+        "api"
+      ]
+    },
+    {
+      "name": "Neon",
+      "ats": "ashby",
+      "slug": "neon",
+      "hubs": [
+        "EU"
+      ],
+      "tags": [
+        "database"
+      ]
+    },
+    {
+      "name": "Ramp",
+      "ats": "ashby",
+      "slug": "ramp",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "fintech"
+      ]
+    },
+    {
+      "name": "Mollie",
+      "ats": "ashby",
+      "slug": "mollie",
+      "hubs": [
+        "NL",
+        "DE",
+        "PT"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "Pleo",
+      "ats": "ashby",
+      "slug": "pleo",
+      "hubs": [
+        "DK",
+        "UK",
+        "PT"
+      ],
+      "tags": [
+        "fintech"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Pennylane",
+      "ats": "ashby",
+      "slug": "pennylane",
+      "hubs": [
+        "FR"
+      ],
+      "tags": [
+        "fintech",
+        "saas"
+      ]
+    },
+    {
+      "name": "Alan",
+      "ats": "ashby",
+      "slug": "alan",
+      "hubs": [
+        "FR"
+      ],
+      "tags": [
+        "insurtech"
+      ]
+    },
+    {
+      "name": "TrueLayer",
+      "ats": "ashby",
+      "slug": "truelayer",
+      "hubs": [
+        "UK",
+        "IT"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "Wayflyer",
+      "ats": "ashby",
+      "slug": "wayflyer",
+      "hubs": [
+        "IE",
+        "UK"
+      ],
+      "tags": [
+        "fintech"
+      ]
+    },
+    {
+      "name": "Primer",
+      "ats": "ashby",
+      "slug": "primer",
+      "hubs": [
+        "UK",
+        "EU"
+      ],
+      "tags": [
+        "fintech",
+        "payments"
+      ]
+    },
+    {
+      "name": "Marshmallow",
+      "ats": "ashby",
+      "slug": "marshmallow",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "insurtech"
+      ]
+    },
+    {
+      "name": "Zego",
+      "ats": "ashby",
+      "slug": "zego",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "insurtech"
+      ]
+    },
+    {
+      "name": "Attio",
+      "ats": "ashby",
+      "slug": "attio",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "saas"
+      ]
+    },
+    {
+      "name": "Lottie",
+      "ats": "ashby",
+      "slug": "lottie",
+      "hubs": [
+        "UK"
+      ],
+      "tags": [
+        "marketplace"
+      ]
+    },
+    {
+      "name": "Palantir",
+      "ats": "lever",
+      "slug": "palantir",
+      "hubs": [
+        "UK",
+        "FR",
+        "DE"
+      ],
+      "tags": [
+        "data",
+        "ai"
+      ]
+    },
+    {
+      "name": "Jobandtalent",
+      "ats": "lever",
+      "slug": "jobandtalent",
+      "hubs": [
+        "ES",
+        "UK",
+        "DE"
+      ],
+      "tags": [
+        "marketplace"
+      ]
+    },
+    {
+      "name": "BlaBlaCar",
+      "ats": "lever",
+      "slug": "blablacar",
+      "hubs": [
+        "FR"
+      ],
+      "tags": [
+        "mobility",
+        "marketplace"
+      ]
+    },
+    {
+      "name": "Delivery Hero",
+      "ats": "smartrecruiters",
+      "slug": "DeliveryHero",
+      "hubs": [
+        "DE"
+      ],
+      "tags": [
+        "marketplace",
+        "scale"
+      ]
+    },
+    {
+      "name": "H&M Group",
+      "ats": "smartrecruiters",
+      "slug": "HMGroup",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "retail",
+        "ecommerce"
+      ]
+    },
+    {
+      "name": "Western Digital",
+      "ats": "smartrecruiters",
+      "slug": "WesternDigital",
+      "hubs": [
+        "EU"
+      ],
+      "tags": [
+        "infra"
+      ]
+    },
+    {
+      "name": "bunq",
+      "ats": "recruitee",
+      "slug": "bunq",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "fintech",
+        "banking"
+      ]
+    },
+    {
+      "name": "Channable",
+      "ats": "recruitee",
+      "slug": "channable",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "ecommerce",
+        "saas"
+      ]
+    },
+    {
+      "name": "Personio",
+      "ats": "recruitee",
+      "slug": "personio",
+      "hubs": [
+        "DE"
+      ],
+      "tags": [
+        "saas",
+        "hrtech"
+      ]
+    },
+    {
+      "name": "Skroutz",
+      "ats": "workable",
+      "slug": "skroutz",
+      "hubs": [
+        "GR"
+      ],
+      "tags": [
+        "marketplace",
+        "ecommerce"
+      ]
+    },
+    {
+      "name": "Lunar Bank",
+      "ats": "teamtailor",
+      "slug": "lunar",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "fintech",
+        "banking",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Siteimprove",
+      "ats": "lever_eu",
+      "slug": "siteimprove",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "saas",
+        "analytics",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Chainalysis",
+      "ats": "ashby",
+      "slug": "chainalysis-careers",
+      "hubs": [
+        "DK",
+        "EU"
+      ],
+      "tags": [
+        "fintech",
+        "crypto",
+        "data",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Veo Technologies",
+      "ats": "lever",
+      "slug": "veo",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "sports-tech",
+        "video",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Visma e-conomic",
+      "ats": "teamtailor",
+      "slug": "vismaeconomic",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "fintech",
+        "saas",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "FLATPAY",
+      "ats": "teamtailor",
+      "slug": "flatpay",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "fintech",
+        "payments",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Corti",
+      "ats": "ashby",
+      "slug": "corti",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "ai",
+        "healthtech",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "SECOMEA",
+      "ats": "teamtailor",
+      "slug": "secomea",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "security",
+        "iot",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "ALIPES",
+      "ats": "teamtailor",
+      "slug": "alipes",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "fintech",
+        "trading",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Pandektes",
+      "ats": "ashby",
+      "slug": "pandektes",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "ai",
+        "legaltech",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Queue-IT",
+      "ats": "teamtailor",
+      "slug": "queueit",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "saas",
+        "scale",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Abacus Medicine",
+      "ats": "teamtailor",
+      "slug": "abacusmedicine",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "healthtech",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Too Good To Go",
+      "ats": "ashby",
+      "slug": "toogoodtogo",
+      "hubs": [
+        "DK",
+        "EU"
+      ],
+      "tags": [
+        "marketplace",
+        "consumer",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "MFT Energy",
+      "ats": "teamtailor",
+      "slug": "mftenergyas",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "energy",
+        "trading",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Linkfire",
+      "ats": "smartrecruiters",
+      "slug": "linkfire",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "saas",
+        "music",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Persequor",
+      "ats": "smartrecruiters",
+      "slug": "persequor",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "saas",
+        "supply-chain",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Templafy",
+      "ats": "teamtailor",
+      "slug": "templafy",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "saas",
+        "ai",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Valtech",
+      "ats": "greenhouse",
+      "slug": "valtech",
+      "hubs": [
+        "DK",
+        "EU"
+      ],
+      "tags": [
+        "consulting",
+        "digital",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Better Collective",
+      "ats": "recruitee",
+      "slug": "bettercollective",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "media",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Danske Commodities",
+      "ats": "teamtailor",
+      "slug": "danskecommoditiesas",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "energy",
+        "trading",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "3Shape",
+      "ats": "teamtailor",
+      "slug": "3shape",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "medtech",
+        "software",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "DNB Carnegie",
+      "ats": "lever",
+      "slug": "dnb",
+      "hubs": [
+        "DK",
+        "IE"
+      ],
+      "tags": [
+        "fintech",
+        "banking",
+        "dk-fast-track"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Preply",
+      "ats": "ashby",
+      "slug": "preply",
+      "hubs": [
+        "ES",
+        "UK"
+      ],
+      "tags": [
+        "edtech",
+        "marketplace",
+        "ai"
+      ]
+    },
+    {
+      "name": "Proton",
+      "ats": "greenhouse",
+      "slug": "proton",
+      "hubs": [
+        "CH",
+        "ES",
+        "FR"
+      ],
+      "tags": [
+        "security",
+        "privacy"
+      ]
+    },
+    {
+      "name": "Alfa Laval",
+      "ats": "workday",
+      "slug": "alfalaval.wd3.myworkdayjobs.com|alfalaval|Alfa_Laval_jobs",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "industrial",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "ALTEN",
+      "ats": "smartrecruiters",
+      "slug": "ALTEN",
+      "hubs": [
+        "SE",
+        "FR",
+        "DE"
+      ],
+      "tags": [
+        "sweden",
+        "consulting",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Antaros Medical",
+      "ats": "teamtailor",
+      "slug": "antarosmedical",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "medtech",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "AstraZeneca",
+      "ats": "workday",
+      "slug": "astrazeneca.wd3.myworkdayjobs.com|astrazeneca|Careers",
+      "hubs": [
+        "SE",
+        "UK"
+      ],
+      "tags": [
+        "sweden",
+        "pharma",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Axis Communications",
+      "ats": "workday",
+      "slug": "axis.wd3.myworkdayjobs.com|axis|External_Career_Site",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "security",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "BioArctic",
+      "ats": "teamtailor",
+      "slug": "bioarctic",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "biotech",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Boliden",
+      "ats": "workday",
+      "slug": "boliden.wd3.myworkdayjobs.com|boliden|BolidenJobs",
+      "hubs": [
+        "SE",
+        "FI",
+        "NO",
+        "IE"
+      ],
+      "tags": [
+        "sweden",
+        "industrial",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Coretura",
+      "ats": "teamtailor",
+      "slug": "coretura",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "automotive-sw",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "CorPower Ocean",
+      "ats": "teamtailor",
+      "slug": "corpowerocean",
+      "hubs": [
+        "SE",
+        "PT"
+      ],
+      "tags": [
+        "sweden",
+        "cleantech",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Einride",
+      "ats": "jobylon",
+      "slug": "3143",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "autonomous",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Embark Studios",
+      "ats": "teamtailor",
+      "slug": "embarkstudios",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "gaming",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Ericsson",
+      "ats": "eightfold",
+      "slug": "jobs.ericsson.com|ericsson.com",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "telecom",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Hitachi Energy",
+      "ats": "workday",
+      "slug": "hitachi.wd1.myworkdayjobs.com|hitachi|hitachi",
+      "search_texts": [
+        "Engineering Manager Sweden",
+        "Head of Engineering Sweden",
+        "Director of Engineering Sweden"
+      ],
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "energy",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Klarna",
+      "ats": "deel",
+      "slug": "klarna",
+      "hubs": [
+        "SE",
+        "DE",
+        "UK"
+      ],
+      "tags": [
+        "sweden",
+        "fintech",
+        "payments",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Koenigsegg",
+      "ats": "jobylon",
+      "slug": "2137",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "automotive",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Lyten",
+      "ats": "workday",
+      "slug": "lyten.wd503.myworkdayjobs.com|lyten|Lyten_EU_Career_Site",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "cleantech",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Neko Health",
+      "ats": "ashby",
+      "slug": "neko-health",
+      "hubs": [
+        "SE",
+        "UK"
+      ],
+      "tags": [
+        "sweden",
+        "healthtech",
+        "ai",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "OHB Sweden",
+      "ats": "teamtailor",
+      "slug": "ohbsweden",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "space",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "RaySearch Laboratories",
+      "ats": "teamtailor",
+      "slug": "raysearchlaboratories",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "medtech",
+        "software",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Sandvik Coromant",
+      "ats": "workday",
+      "slug": "sandvik.wd3.myworkdayjobs.com|sandvik|coromant-jobs",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "industrial",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Satcube",
+      "ats": "teamtailor",
+      "slug": "satcube",
+      "rss_url": "https://careers.satcube.com/jobs.rss",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "satcom",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Scania Group",
+      "ats": "sf_sitemap",
+      "slug": "jobs.scania.com",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "transport",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Sharkmob",
+      "ats": "teamtailor",
+      "slug": "sharkmob",
+      "hubs": [
+        "SE",
+        "UK"
+      ],
+      "tags": [
+        "sweden",
+        "gaming",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Stegra",
+      "ats": "teamtailor",
+      "slug": "stegra",
+      "hubs": [
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "cleantech",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Tetra Pak",
+      "ats": "sf_rss",
+      "slug": "jobs.tetrapak.com",
+      "hubs": [
+        "SE",
+        "IT"
+      ],
+      "tags": [
+        "sweden",
+        "industrial",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "Voodoo",
+      "ats": "ashby",
+      "slug": "voodoo",
+      "hubs": [
+        "FR",
+        "SE"
+      ],
+      "tags": [
+        "sweden",
+        "gaming",
+        "mobile",
+        "work-in-sweden"
+      ]
+    },
+    {
+      "name": "SimCorp",
+      "ats": "workday",
+      "slug": "simcorp.wd3.myworkdayjobs.com|simcorp|simcorp_jobs",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "denmark",
+        "fintech",
+        "saas"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Saxo Bank",
+      "ats": "workday",
+      "slug": "saxobank.wd3.myworkdayjobs.com|saxobank|CareeratSaxoBank",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "denmark",
+        "fintech",
+        "banking"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Maersk",
+      "ats": "workday",
+      "slug": "maersk.wd3.myworkdayjobs.com|maersk|Maersk_Careers",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "denmark",
+        "logistics",
+        "enterprise"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Zendesk",
+      "ats": "workday",
+      "slug": "zendesk.wd1.myworkdayjobs.com|zendesk|zendesk",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "denmark",
+        "saas",
+        "customer-support"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Roku",
+      "ats": "greenhouse",
+      "slug": "roku",
+      "hubs": [
+        "DK",
+        "UK"
+      ],
+      "tags": [
+        "denmark",
+        "streaming",
+        "platform"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "SYBO",
+      "ats": "teamtailor",
+      "slug": "sybo",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "denmark",
+        "gaming"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Trackman",
+      "ats": "recruitee",
+      "slug": "trackman",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "denmark",
+        "software",
+        "hardware"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Famly",
+      "ats": "recruitee",
+      "slug": "famly",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "denmark",
+        "saas"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Lenus eHealth",
+      "ats": "teamtailor",
+      "slug": "lenus",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "denmark",
+        "healthtech",
+        "saas"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "Podimo",
+      "ats": "teamtailor",
+      "slug": "podimo",
+      "hubs": [
+        "DK"
+      ],
+      "tags": [
+        "denmark",
+        "consumer",
+        "media"
+      ],
+      "dk_fast_track": true
+    },
+    {
+      "name": "GreenFlux",
+      "ats": "recruitee",
+      "slug": "greenflux",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "ev",
+        "mobility",
+        "platform"
+      ]
+    },
+    {
+      "name": "Finom",
+      "ats": "greenhouse",
+      "slug": "finom",
+      "hubs": [
+        "NL",
+        "DE"
+      ],
+      "tags": [
+        "netherlands",
+        "fintech",
+        "banking"
+      ]
+    },
+    {
+      "name": "DataSnipper",
+      "ats": "ashby",
+      "slug": "datasnipper",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "ai",
+        "saas"
+      ]
+    },
+    {
+      "name": "Sendcloud",
+      "ats": "teamtailor",
+      "slug": "sendcloud",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "logistics",
+        "saas"
+      ]
+    },
+    {
+      "name": "Stream",
+      "ats": "ashby",
+      "slug": "stream",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "infra",
+        "apis"
+      ]
+    },
+    {
+      "name": "Fidamy",
+      "ats": "ashby",
+      "slug": "fidamy",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "insurtech",
+        "fintech"
+      ]
+    },
+    {
+      "name": "Bol.com",
+      "ats": "greenhouse",
+      "slug": "bolcom",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "ecommerce"
+      ]
+    },
+    {
+      "name": "Picnic",
+      "ats": "smartrecruiters",
+      "slug": "picnic",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "ecommerce",
+        "logistics"
+      ]
+    },
+    {
+      "name": "Coolblue",
+      "ats": "smartrecruiters",
+      "slug": "coolblue",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "ecommerce"
+      ]
+    },
+    {
+      "name": "IMC",
+      "ats": "greenhouse",
+      "slug": "imc",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "fintech",
+        "trading"
+      ]
+    },
+    {
+      "name": "Fourthline",
+      "ats": "greenhouse",
+      "slug": "fourthline",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "fintech",
+        "identity"
+      ]
+    },
+    {
+      "name": "BUX",
+      "ats": "teamtailor",
+      "slug": "getbux",
+      "hubs": [
+        "NL"
+      ],
+      "tags": [
+        "netherlands",
+        "fintech"
+      ]
+    }
   ],
   "pinned_urls": [
     {
@@ -137,13 +2426,34 @@
       "url": "https://job-boards.greenhouse.io/monzo/jobs/5018066",
       "hub": "UK",
       "note": "User example listing (also covered by Greenhouse API)"
+    },
+    {
+      "name": "JOIN",
+      "url": "https://join.com/companies/join/17037461-engineering-manager",
+      "hub": "Spain",
+      "note": "Added via CLI"
+    },
+    {
+      "name": "Affirm",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8043027003",
+      "hub": "Spain",
+      "note": "Added via CLI"
     }
   ],
   "feeds": {
     "arbeitnow": {
       "enabled": true,
       "pages": 5,
-      "url": "https://www.arbeitnow.com/api/job-board-api"
+      "url": "https://www.arbeitnow.com/api/job-board-api",
+      "include_visa_endpoint": true
+    },
+    "jobtech_se": {
+      "enabled": true,
+      "url": "https://jobsearch.api.jobtechdev.se/search",
+      "queries": [
+        "\"engineering manager\"",
+        "\"senior engineering manager\""
+      ]
     }
   }
 }
